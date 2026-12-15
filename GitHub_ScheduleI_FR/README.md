@@ -4,10 +4,18 @@
 Menus, dialogues, quêtes, objets, effets, messages des clients… tout le jeu en français, avec un ton familier pour les dialogues et des menus clairs.
 
 Gratuit, avec un installateur automatique qui trouve le jeu tout seul.
+Marche avec le **jeu complet** et la **démo Free Sample**.
 
 ---
 
-## Installation (2 minutes)
+## Deux versions au choix
+
+| Version | Pour qui |
+|---|---|
+| `ScheduleI_FR_by_Patouuu_Setup.exe` | Le plus simple : il trouve le jeu et installe tout seul. |
+| `ScheduleI_FR_by_Patouuu_Portable.zip` | Sans installateur, donc sans l'alerte Windows : tu copies les fichiers toi-même. |
+
+## Installation avec le .exe (2 minutes)
 
 1. **Télécharge** `ScheduleI_FR_by_Patouuu_Setup.exe` (dans [Releases](../../releases) ou directement dans ce dépôt).
 2. **Ferme le jeu**, puis double-clique sur le fichier.
@@ -20,9 +28,17 @@ Ensuite, lance Schedule I depuis Steam comme d'habitude.
 
 > Pas besoin de relancer l'installateur à chaque partie : une fois installée, la traduction se charge toute seule.
 
+## Installation portable avec le .zip (sans alerte Windows)
+
+1. Ferme le jeu.
+2. Dans Steam : clic droit sur **Schedule I** (ou **Schedule I: Free Sample**) ▸ **Gérer ▸ Parcourir les fichiers locaux**.
+3. Ouvre le zip et copie **tout son contenu** (`AutoTranslator`, `MelonLoader`, `Mods`, `UserData`, `UserLibs`, `version.dll`) dans ce dossier. Si Windows demande de remplacer des fichiers, réponds **Oui**.
+4. Lance le jeu depuis Steam (le premier lancement prend 1 à 2 min).
+
 ## Désinstallation
 
-Windows ▸ **Paramètres ▸ Applications ▸ Applications installées** ▸ *Schedule I - Traduction FR (by Patouuu)* ▸ **Désinstaller**.
+- **Version .exe** : Windows ▸ **Paramètres ▸ Applications ▸ Applications installées** ▸ *Schedule I - Traduction FR (by Patouuu)* ▸ **Désinstaller**.
+- **Version portable** : supprime `AutoTranslator`, `MelonLoader`, `Mods`, `UserData`, `UserLibs` et `version.dll` du dossier du jeu.
 
 ## Problèmes fréquents
 
@@ -37,7 +53,8 @@ Windows ▸ **Paramètres ▸ Applications ▸ Applications installées** ▸ *S
 
 | Fichier | Rôle |
 |---|---|
-| `ScheduleI_FR_by_Patouuu_Setup.exe` | L'installateur, c'est le seul fichier dont tu as besoin. |
+| `ScheduleI_FR_by_Patouuu_Setup.exe` | L'installateur automatique. |
+| `ScheduleI_FR_by_Patouuu_Portable.zip` | La version portable, à copier à la main. |
 | `traduction/Translate.txt` | Le fichier de traduction (format XUnity.AutoTranslator). |
 | `installateur/installer.iss` | Le script Inno Setup qui génère l'installateur. |
 

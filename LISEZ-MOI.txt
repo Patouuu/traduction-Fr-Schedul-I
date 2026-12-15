@@ -1,0 +1,33 @@
+=====================================================
+  Schedule I - Traduction FR by Patouuu
+  VERSION PORTABLE (sans installateur)
+=====================================================
+
+Marche avec le jeu complet ET la démo "Free Sample".
+
+INSTALLATION (1 minute)
+-----------------------
+1. Ferme le jeu.
+2. Dans Steam : clic droit sur Schedule I (ou Schedule I: Free Sample)
+   > Gérer > Parcourir les fichiers locaux.
+   Un dossier s'ouvre (celui qui contient "Schedule I.exe").
+3. Copie TOUT le contenu de ce zip dans ce dossier :
+     - AutoTranslator
+     - MelonLoader
+     - Mods
+     - UserData
+     - UserLibs
+     - version.dll
+   Si Windows demande de remplacer des fichiers : Oui.
+4. Lance le jeu depuis Steam.
+   Le 1er lancement prend 1 à 2 minutes (MelonLoader se prépare), c'est normal.
+
+C'est tout : plus rien à faire ensuite, la trad se charge à chaque lancement.
+
+DÉSINSTALLATION
+---------------
+Supprime du dossier du jeu : AutoTranslator, MelonLoader, Mods, UserData,
+UserLibs et version.dll.
+
+Crédits : traduction Patouuu - MelonLoader (LavaGang) - XUnity.AutoTranslator (bbepis).
+Mod de fan non officiel, sans lien avec TVGS.

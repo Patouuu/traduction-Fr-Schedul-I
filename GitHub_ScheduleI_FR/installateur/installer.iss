@@ -35,7 +35,7 @@ Name: "fr"; MessagesFile: "compiler:Languages\French.isl"
 [Messages]
 fr.WelcomeLabel1=Bienvenue dans l'installation de Schedule I – Traduction FR
 fr.WelcomeLabel2=Cet assistant va installer la traduction française complète du jeu (menus, dialogues, quêtes).%n%nTraduction FR by Patouuu.%n%nFerme le jeu avant de continuer.
-fr.SelectDirLabel3=Schedule I a été cherché automatiquement via Steam. Vérifie que le dossier ci-dessous est bien celui du jeu (il doit contenir « Schedule I.exe »).
+fr.SelectDirLabel3=Schedule I a été cherché automatiquement via Steam. Vérifie que le dossier ci-dessous est bien celui du jeu (jeu complet ou démo Free Sample).
 fr.FinishedHeadingLabel=Installation terminée
 fr.FinishedLabel=La traduction FR by Patouuu est installée.%n%nLe premier lancement peut prendre 1 à 2 minutes : MelonLoader prépare ses fichiers, c'est normal.
 
@@ -43,7 +43,7 @@ fr.FinishedLabel=La traduction FR by Patouuu est installée.%n%nLe premier lance
 Source: "ScheduleI_FR_by_Patouuu\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Run]
-Filename: "steam://rungameid/{#SteamAppId}"; Description: "Lancer Schedule I maintenant"; Flags: shellexec postinstall nowait skipifsilent
+Filename: "steam://rungameid/{#SteamAppId}"; Description: "Lancer Schedule I maintenant"; Flags: shellexec postinstall nowait skipifsilent; Check: IsFullGame
 
 [UninstallDelete]
 Type: filesandordirs; Name: "{app}\MelonLoader"
@@ -53,9 +53,43 @@ Type: filesandordirs; Name: "{app}\AutoTranslator"
 const
   GameFolder = 'Schedule I';
 
+{ Jeu complet ("Schedule I.exe") ou démo Free Sample : tout dossier qui contient
+  un exe "Schedule I*.exe" avec son dossier "_Data" à côté. }
 function IsGameDir(const Dir: String): Boolean;
+var
+  FR: TFindRec;
+  Base: String;
 begin
-  Result := (Dir <> '') and FileExists(AddBackslash(Dir) + '{#GameExe}');
+  Result := False;
+  if Dir = '' then Exit;
+  if FileExists(AddBackslash(Dir) + '{#GameExe}') then begin Result := True; Exit; end;
+  if FindFirst(AddBackslash(Dir) + 'Schedule I*.exe', FR) then
+  try
+    repeat
+      Base := Copy(FR.Name, 1, Length(FR.Name) - 4);
+      if DirExists(AddBackslash(Dir) + Base + '_Data') then begin Result := True; Exit; end;
+    until not FindNext(FR);
+  finally
+    FindClose(FR);
+  end;
+end;
+
+{ Cherche dans un dossier steamapps\common : d'abord "Schedule I", puis tout "Schedule I*" (démo). }
+function FindInCommon(const Common: String; var Dir: String): Boolean;
+var
+  FR: TFindRec;
+begin
+  Result := False;
+  if IsGameDir(Common + GameFolder) then begin Dir := Common + GameFolder; Result := True; Exit; end;
+  if FindFirst(Common + 'Schedule I*', FR) then
+  try
+    repeat
+      if ((FR.Attributes and FILE_ATTRIBUTE_DIRECTORY) <> 0) and IsGameDir(Common + FR.Name) then
+      begin Dir := Common + FR.Name; Result := True; Exit; end;
+    until not FindNext(FR);
+  finally
+    FindClose(FR);
+  end;
 end;
 
 { Renvoie la valeur entre guillemets d'une ligne VDF du type  "path"  "D:\\SteamLibrary" }
@@ -97,15 +131,14 @@ begin
       Exit;
   StringChangeEx(SteamPath, '/', '\', True);
 
-  Cand := AddBackslash(SteamPath) + 'steamapps\common\' + GameFolder;
-  if IsGameDir(Cand) then begin Dir := Cand; Result := True; Exit; end;
+  if FindInCommon(AddBackslash(SteamPath) + 'steamapps\common\', Dir) then begin Result := True; Exit; end;
 
   if LoadStringsFromFile(AddBackslash(SteamPath) + 'steamapps\libraryfolders.vdf', Lines) then
     for i := 0 to GetArrayLength(Lines) - 1 do
       if Pos('"path"', Lines[i]) > 0 then
       begin
-        Cand := AddBackslash(VdfValue(Lines[i])) + 'steamapps\common\' + GameFolder;
-        if IsGameDir(Cand) then begin Dir := Cand; Result := True; Exit; end;
+        Cand := AddBackslash(VdfValue(Lines[i])) + 'steamapps\common\';
+        if FindInCommon(Cand, Dir) then begin Result := True; Exit; end;
       end;
 end;
 
@@ -116,11 +149,16 @@ begin
   Result := ExpandConstant('{autopf32}') + '\Steam\steamapps\common\' + GameFolder;
 end;
 
+function IsFullGame: Boolean;
+begin
+  Result := FileExists(ExpandConstant('{app}\{#GameExe}'));
+end;
+
 function NextButtonClick(CurPageID: Integer): Boolean;
 begin
   Result := True;
   if (CurPageID = wpSelectDir) and (not IsGameDir(WizardDirValue)) then
-    Result := MsgBox('« {#GameExe} » est introuvable dans ce dossier.' + #13#10 +
+    Result := MsgBox('Schedule I est introuvable dans ce dossier.' + #13#10 +
       'Ce n''est probablement pas le dossier du jeu.' + #13#10#13#10 +
       'Installer quand même ?', mbConfirmation, MB_YESNO) = IDYES;
 end;
