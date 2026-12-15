@@ -1,0 +1,300 @@
+r:"^(\d+) possession of low-severity drug$"
+r:"^(\d+) assault$"
+r:"^(\d+) evading arrest$"
+possession of low-severity drug
+possession of medium-severity drug
+possession of high-severity drug
+evading arrest
+violating curfew
+No plant
+Thanks for your purchase.
+Not enough cash
+Thanks for choosing Dan's Hardware.
+(Hold) Jump
+Dismount
+r:"^Hello, ([^ ]+)$"
+r:"^You have withdrawn ($\d{1,3}(?:,\d{3})*)$"
+Ow!
+Very Low standards.
+CAFE & BAKERY
+4G
+DAN'S HARDWARE
+HYLAND\nBANK
+r:CURFEW TONIGHT\n(.*)
+CURFEW TONIGHT\n9PM - 5AM
+THE BUTTER BOX
+Barn
+Lightweight Board\n$500
+Cruiser\n$500
+Golden Skateboard\n$1500
+Skateboard\n$250
+Golden Skateboard
+Cruiser
+Lightweight Skateboard
+Skateboard
+Cheap Skateboard
+Properties for sale
+Employee of \nthe month
+Cheap Skateboard\n$75
+That'll be <color\=#46CB4F>$75</color> for the Cheap Skateboard. Sound good?
+That'll be <color\=#46CB4F>$250</color> for the Skateboard. Sound good?
+That'll be <color\=#46CB4F>$500</color> for the Lightweight Skateboard. Sound good?
+That'll be <color\=#46CB4F>$500</color> for the Cruiser. Sound good?
+That'll be <color\=#46CB4F>$1,500</color> for the Golden Skateboard. Sound good?
+That'll be <color\=#46CB4F>$100</color> for the Frying Pan. We got a deal, partner?
+That'll be <color\=#46CB4F>$250</color> for the Machete. We got a deal, partner?
+That'll be <color\=#46CB4F>$1,000</color> for the Revolver. We got a deal, partner?
+That'll be <color\=#46CB4F>$2,500</color> for the M1911. We got a deal, partner?
+That'll be <color\=#46CB4F>$50</color> for the Revolver Ammo. We got a deal, partner?
+That'll be <color\=#46CB4F>$50</color> for the M1911 Magazine. We got a deal, partner?
+TOWN SQUARE
+Businesses for sale
+Choose Color
+Color
+Online balance only
+r:Total: <color\=#5AB95A>(.*)
+BETTER LUCK NEXT TIME...
+Exit Vehicle
+NEW REGION UNLOCKED!
+Get as close as possible to 21 without going bust.
+Open Hatch
+Insert Trash
+Press to Start
+Collect cash
+r:([0-9]+)/([0-9]+) XP
+Repaint vehicle
+CORRECT!
+BLACKJACK!
+WIN!
+BIG WIN!
+r:Players (.)/(.)
+Forfeit and collect $10,000
+Preset
+Answer 1
+Head
+Handbrake
+Waist
+PUSH
+Dealer
+r:"(?s)^(.)Property(.)$"
+r:([0-9]+) Customers\n([0-9]+) Suppliers\n([0-9]+) Dealer
+BET MULTIPLIER
+Headlights
+Eyewear
+Outerwear
+r:([0-9]+)km/h
+r:([0-9]+) km/h
+Predict the next card to multiply your winnings!
+You
+What will the next card be?
+Blackjack
+Eyes
+Feet
+r:Confirm (.*)
+Hands
+Move Camera
+Ride the Bus
+BUST!
+Stand
+Hit
+Your turn!
+Dealer's turn...
+Win!
+Blackjack!
+Black
+Red
+r:"^Forfeit and collect <color\=#54E717>$(\d{1,3}(?:,\d{3})*)</color>$"
+Higher
+Lower
+Will the next card be higher or lower?
+Will the next card be inside or outside?
+Inside
+Outside
+Spades
+Diamonds
+Clubs
+Hearts
+What will the suit of the next card be?
+Tattoo Shop
+Manor
+Motel Room
+Jorts
+Skirt
+Long Skirt
+Overalls
+Legend Sunglasses
+Rectangle Frame Glasses
+Small Round Glasses
+Speed Dealer Shades
+Combat Boots
+Flats
+Fingerless Gloves
+Gloves
+Saucepan
+Porkpie Hat
+Chef Hat
+Cowboy Hat
+Apron
+Blazer
+Collar Jacket
+Tactical Vest
+Vest
+Button-Up Shirt
+Belt
+Chest
+Left Arm
+Right Arm
+Hair Style
+Rectangular Frame Glasses
+Speed Dealer Sunglasses
+Low-Quality Pseudo
+High-Quality Pseudo
+Spiky
+Afro
+High Bun
+Double Top Knot
+Side-part Bob
+Acid
+Phosphorus
+Long-Life Soil
+Extra Long-Life Soil
+Moisture-Preserving Pot
+Air Pot
+Full Spectrum Grow Light
+Pot Sprinkler
+Soil Pourer
+Packaging Station Mk II
+Brick Press
+Mixing Station Mk2
+Chemistry Station
+Smug
+Agitated
+Cuke
+Banana
+Viagor
+[VIEW MORE OPTIONS]
+Do you have a sewer key?
+Paracetamol
+Donut
+Viagra
+Mouth Wash
+Flu Medicine
+Energy Drink
+Motor Oil
+Mega Bean
+Chili
+Battery
+Iodine
+Horse Semen
+Trash Bag
+AC Unit
+Freestanding air conditioning unit that can heat or cool its surroundings.
+Spray Paint
+Graffiti Cleaner
+Electric Plant Trimmers
+Coffee Table
+Wooden Square Table
+Metal Square Table
+Floor Lamp
+TV
+Body
+Small Storage Rack
+Large Storage Rack
+Display Cabinet
+Trash Grabber
+Trash Can
+Sweatshop
+OG Kush Test Test
+Products
+Dealers
+On the Grind
+Getting Started
+Dodgy Dealing
+Packin'
+Keeping it Fresh
+Money Management
+Mixing Mania
+Wretched Hive of Scum and Villainy
+Packagers
+Gearing Up
+Moving Up
+Needin' the Green
+Clean Cash
+Welcome to Hyland Point
+You haven't recruited any dealers
+Player Name
+Drop
+SCORE
+HIGH SCORE
+EGG RUN
+Start
+Snake
+Egg Run
+Ctrl
+Pong
+Open your phone (press Tab) and read your messages
+sr:"(.+)'s favourite drug: (.+)$"
+<color\=#4387B4>Cocaine</color>
+View Cart
+ALL ()
+EST. 1904
+N
+N.E
+E.S
+S
+S.W
+W.N
+A.H
+S.M
+H
+C
+V
+J
+T
+M
+F
+W
+r:([0-9]+) FPS
+r:"^(\d+)m$"
+I’ve heard you’re in some trouble. Best not to talk over your mobile phone. Go find a payphone.\n- U.N.
+Unknown
+Talk to 'U.N.' at a payphone
+You're in a new town with no cash and no product. Get in contact with a distant relative and get some advice.
+Collect the stash near the fountain
+Collect the stash near the canal
+Collect the stash behind the supermarket
+Head back to the RV
+Investigate the explosion
+Read the note
+Talk to Uncle Nelson at a payphone
+DEALER
+SUPPLIER
+Supplier
+CURFEW SOON
+r:CURFEW SOON\n([0-9]+) MINS
+Police curfew starting soon
+There is a <color\=#F86266>mandatory curfew</color> between 9PM and 5AM. Police will <color\=#F86266>arrest</color> you if you're seen outside.
+r:Police curfew in effect until ([0-9]+)AM
+Rank\n\n\nRequired for this region
+Unlock this dealer by reaching 'friendly' with one of their connections.
+Select a friend of an unlocked customer in your contacts app
+Wait for a message from a customer
+Open the map app to see your potential customers
+Schedule your first deal
+Complete your first deal
+Buy and place another grow tent
+Offer a free sample to a potential customer
+r:Complete 3 deals (.*)\/(.*)
+Purchase a lab oven from Oscar
+Cook liquid meth at the chemistry station
+Bake the liquid meth with the lab oven
+Assign a station to the chemist
+Place cash in the briefcase on the chemist's bed
+Rent a motel room
+Talk to the manager in the motel office
+Check out your motel room
+Recruit Benji Coleman as a dealer
+Collect the cash from Benji
+Assign at least 3 customers to Benji
+Talk to Benji Coleman in Motel Room #2
+Unlock Chloe, Ludwig, or Beth as customers

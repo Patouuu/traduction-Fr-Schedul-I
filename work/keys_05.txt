@@ -1,0 +1,300 @@
+Much appreciated homie
+Come on lets go
+Not too bad, I'll message you some time
+Actually, nevermind
+Ready when you are homie
+Thanks my man
+Okay
+Lets get this party started
+Awesome, thanks!
+Oh ok
+Finally
+Yeah??
+You got it?
+Ooooh yeah
+Lets get this over with
+Nice
+Don't worry about it
+Very nice!
+Sweet as my man
+Come on, let's do do this
+You finally ready?
+Ok fine. What time?
+I guess that's fine. When?
+Hey there 
+No thanks. I'll just look elsewhere
+Nope!! Nevermind
+Not what I like
+I don't really like that...
+Quit it!
+Oh damn, I need me more of that. I'll text you
+Not bad... I'll message you
+You insane?! No thanks
+You crazy? No thanks
+I don't think so. Nevermind
+hmmmmm FINE. When?
+NO!!! Nevermind
+Ok. What time you wanna meet?
+sr:"Good!! I'll see u <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+sr:"Good!! I'll see u <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+sr:"Good!! I'll see u <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+sr:"Good!! I'll see u <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+sr:"Great, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+sr:"Great, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+sr:"Great, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+sr:"Great, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+sr:"Alright cool, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+sr:"Alright cool, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+sr:"Alright cool, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+sr:"Alright cool, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+sr:"Ok, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+sr:"Ok, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+sr:"Ok, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+sr:"Ok, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+sr:"Sick as, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+sr:"Sick as, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+sr:"Sick as, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+sr:"Sick as, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+sr:"Hell yeah my friend, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+sr:"Hell yeah my friend, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+sr:"Hell yeah my friend, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+sr:"Hell yeah my friend, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+sr:"Cheers bro, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+sr:"Cheers bro, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+sr:"Cheers bro, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+sr:"Cheers bro, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+sr:"Sweet as homie, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM."
+sr:"Sweet as homie, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM."
+sr:"Sweet as homie, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM."
+sr:"Sweet as homie, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM."
+behind Thompson construction and demolition
+Behind Thompson construction and demolition
+Behind Sauerkraut Supreme Pizzeria
+behind Sauerkraut Supreme pizzeria
+Basketball court
+at the basketball court
+Behind Taco Ticklers
+behind taco ticklers
+Next to barbershop
+next to the barbershop
+Next to Bud's Bar
+next to Bud's bar
+In front of motel
+in front of the motel
+Behind Hyland Range
+behind Hyland gun range
+Shipping containers near Sauerkraut Supreme
+behind the shipping containers near Sauerkraut Supreme
+North waterfront
+at the north waterfront
+at the skatepark
+Under west bridge
+under the west bridge
+Behind the western Gas Mart
+behind the western Gas Mart
+in the west construction site
+Construction site
+Next to the statue in the west park
+next to the statue in the west park
+Behind the construction site
+behind the construction site
+Gazebo
+Behind bank
+behind bank
+behind the bank
+Alleyway behind Top Tattoo
+alleyway behind Top Tattoo
+Grey docks building
+Behind fire station
+behind fire station
+Western wharf
+western wharf
+Behind medical practice
+behind medical practice
+Outside brown apartment block room #2
+outside room #2 of the brown apartment block
+Alleyway behind grocery store
+on the east-exterior wall of Taco Ticklers
+On the east-exterior wall of Taco Ticklers
+on the west wharf
+On the west wharf
+on the wharf west of the warehouse
+On the wharf west of the warehouse
+on the wharf near the french restaurant
+behind the auto shop
+Behind the auto shop
+South Overpass
+underneath the south end of the overpass
+Taco Ticklers exterior wall
+in the central canal near the car wash
+You're under arrest!
+Behind Randy's bait & tackle
+in the alleyway behind top tattoo
+the alleyway behind top tattoo
+Behind diner
+behind the diner
+Brick warehouse at the docks
+brick warehouse at the docks
+Behind Crimson Canary
+behind the Crimson Canary
+behind the motel office
+Behind the motel office
+Next to Medical Center
+next to Medical Center
+Graveyard
+on the graveyard
+Next to parking garage
+next to parking garage
+Wharf near french restaurant
+wharf near french restaurant
+Behind the shipping containers at the docks
+behind the shipping containers at the docks
+Destroyed RV
+destroyed RV
+Behind Ray's Realty
+behind Ray's Realty
+Behind Thrifty Threads
+behind Thrifty threads
+Residential park
+residential park
+Behind green house
+behind green house
+Behind the casino
+Behind casino
+behind the casino
+Alleyway next to HAM legal services
+alleyway next to HAM legal services
+Behind the Post Office
+behind the Post Office
+Behind the dealership
+behind the dealership
+Next to the courthouse
+next to the courthouse
+in the parking garage next to the casino
+In the parking garage next to the casino
+Behind Handy Hanks's
+behind Handy Hanks's
+Behind pawn shop
+behind pawn shop
+Next to the destroyed RV
+at the residential park
+in the alleyway next to HAM legal services
+outside the brick warehouse at the docks
+at the grey building in the docks
+in the alleyway behind the grocery store
+Street Rat
+Hoodlum
+Peddler
+Hustler
+Enforcer
+Shot Caller
+Block Boss
+Underlord
+Baron
+Kingpin
+Bagman
+r:"^Street Rat ([IVX]+)$"
+r:"^Hoodlum ([IVX]+)$"
+r:"^Peddler ([IVX]+)$"
+r:"^Hustler ([IVX]+)$"
+r:"^Enforcer ([IVX]+)$"
+r:"^Bagman ([IVX]+)$"
+r:"^Shot Caller ([IVX]+)$"
+r:"^Block Boss ([IVX]+)$"
+r:"^Underlord ([IVX]+)$"
+r:"^Baron ([IVX]+)$"
+r:"^Kingpin ([IVX]+)$"
+r:"^Unlocks at <color\=#2DB92D>Street Rat ([IVX]+)</color>$"
+r:"^Unlocks at <color\=#2DB92D>Hoodlum ([IVX]+)</color>$"
+r:"^Unlocks at <color\=#2DB92D>Peddler ([IVX]+)</color>$"
+r:"^Unlocks at <color\=#2DB92D>Hustler ([IVX]+)</color>$"
+r:"^Unlocks at <color\=#2DB92D>Enforcer ([IVX]+)</color>$"
+r:"^Unlocks at <color\=#2DB92D>Bagman ([IVX]+)</color>$"
+r:"^Unlocks at <color\=#2DB92D>Shot Caller([IVX]+)</color>$"
+r:"^Unlocks at <color\=#2DB92D>Block Boss ([IVX]+)</color>$"
+r:"^Unlocks at <color\=#2DB92D>Underlord ([IVX]+)</color>$"
+r:"^Unlocks at <color\=#2DB92D>Baron ([IVX]+)</color>$"
+r:"^Unlocks at <color\=#2DB92D>Kingpin ([IVX]+)</color>$"
+r:"^Unlocks at Street Rat ([IVX]+)$"
+r:"^Unlocks at Hoodlum ([IVX]+)$"
+r:"^Unlocks at Peddler ([IVX]+)$"
+r:"^Unlocks at Hustler ([IVX]+)$"
+r:"^Unlocks at Enforcer ([IVX]+)$"
+r:"^Unlocks at Bagman ([IVX]+)$"
+r:"^Unlocks at Shot Caller ([IVX]+)$"
+r:"^Unlocks at Block Boss ([IVX]+)$"
+r:"^Unlocks at Underlord  ([IVX]+)$"
+r:"^Unlocks at Baron ([IVX]+)$"
+r:"^Unlocks at Kingpin ([IVX]+)$"
+r:"^AVAILABLE AT PEDDLER ([IVX]+)$"
+r:"^AVAILABLE AT ENFORCER ([IVX]+)$"
+r:"^AVAILABLE AT HUSTLER ([IVX]+)$"
+sr:"(.+)'s Inventory$"
+Hi boss, what do you need?
+How do I assign customers to you?
+You can assign customers to me with the dealer management app on your phone.
+r:"I need to collect the earnings <color\=#54E717>\(\$(\d{1,3}(?:,\d{3})*)\)</color>"
+I need to trade some items
+sr:"^Place <color\=#4CB0FF>packaged product</color> here and the dealer will sell it to assigned customers$"
+Use the <color\=#88CBFF>dealer management app</color> to assign customers to dealers.
+Thanks boss
+r:"^Alright, I'll be a dealer for you but there is a <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color> signing fee, and I'll take a <color\=#54E717>(\d+%)</color> cut of each sale\. We got a deal\?$"
+Deal (<color\=#54E717>$500</color>)
+Hey there, what can I do for you?
+I'd like to purchase a business
+I'd like to purchase a property
+Great idea! Which business are you interested in?
+The Laundromat
+The Post Office
+The Car Wash
+That's great to hear. Which property are you interested in?
+The Docks Warehouse
+The Barn
+The Bungalow
+The storage unit at Stash & Dash
+Storage Unit
+Okay, let me know if you change your mind.
+Congratulations! The business has been transferred to your name.
+Manage business
+Laundering Timeline
+Business Management
+12 Hrs
+24 Hrs
+Current total
+Launder
+All Active Laundering Operations
+Business
+Amount
+Time Remaining
+No Active Laundering Operations
+New Laundering Operation
+sr:"^(\d{1,2}) hours$"
+Outstanding, the property has been transferred to your name.
+taco ticklers? Payments are made from your online balance.
+car wash? Payments are made from your online balance.
+post office? Payments are made from your online balance.
+bungalow? Payments are made from your online balance.
+barn? Payments are made from your online balance.
+laundromat? Payments are made from your online balance.
+docks warehouse? Payments are made from your online balance.
+Taco Ticklers (Owned)
+Car Wash (Owned)
+Laundromat (Owned)
+Docks Warehouse (Owned)
+Bungalow (Owned)
+Barn (Owned)
+You need at least $10 cash to launder.
+You're coming with me!
+UNDER ARREST
+Police are nearby!
+WANTED
+WANTED DEAD OR ALIVE
+INVESTIGATING
+Cuffing...
+r:"^\$(\d+\.\d{2}) fine \(\$(\d+\.\d{2}) paid - insufficient cash\)$"
+r:"^$(\d+.\d{2}) fine (paid in cash)"
+r:"^(\d+) low-severity drugs confiscated$"
+r:"^(\d+) medium-severity drugs confiscated$"
+r:"^(\d+) high-severity drugs confiscated$"
+r:"^(\d+) possession of high-severity drug$"
+r:"^(\d+) possession of medium-severity drug$"

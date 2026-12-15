@@ -1,0 +1,300 @@
+Unlocks at Hoodlum IV
+Unlocks at Hoodlum II
+Unlocks at Street Rat IV
+Select items to order from Albert
+Select items to order from Salvador
+Albert Hoover's Stash
+Request Dead Drop
+Dead drops take time to fulfill, depending on the size of the order. The supplier will <color\=#88CBFF>message you</color> when it's ready.
+r:"^Copy. I'll message you when it's ready in about (\d+) mins.$"
+r:"^Copy. I'll message you when it's ready in about (\d+) hour (\d+) min.$"
+r:"^Copy. I'll message you when it's ready in about (\d+) hours (\d+) min.$"
+r:"^Copy. I'll message you when it's ready in about (\d+) hours.$"
+r:"^Got it. I'll let you know when it's ready. Should be about (\d+) hour (\d+) min$"
+r:"^Got it. I'll let you know when it's ready. Should be about (\d+) hours (\d+) min$"
+r:"^Got it. I'll let you know when it's ready. Should be about (\d+) mins$"
+r:"^Got it. I'll let you know when it's ready. Should be about (\d+) hour$"
+r:"^Got it. I'll let you know when it's ready. Should be about (\d+) hours$"
+r:"^Working on it. Should be ready in around (\d+) mins$"
+r:"^Working on it. Should be ready in around (\d+) hour$"
+r:"^Working on it. Should be ready in around (\d+) hour (\d+) min$"
+r:"^Working on it. Should be ready in around (\d+) hours (\d+) min$"
+r:"^Working on it. Should be ready in around (\d+) hours$"
+r:"^Wait for the dead drop (\d+)mins(\d+)mins$"
+Arghh fine. What time?
+Hmm ok. What time?
+Behind Thompson Construction
+behind Thompson Construction
+Alleyway behind the laundromat
+the alleyway behind the laundromat
+Collect Dead Drop
+Pawn shop west wall
+on the pawn shop west wall
+I've received <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> cash from you. Your debt is now paid off
+r:"^When you're ready please deposit <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> into my stash box - your debt is still unpaid.$"
+sr:"Your drop is ready. Grab it (.+)$"
+sr:"The drop is ready. You can find it in (.+)$"
+sr:"The drop is ready. You can find it(.+)$"
+sr:"The drop is ready. You can find (.+)$"
+sr:"Hey, that drop is ready (.+)$"
+sr:"Hey boss, I've heard there's a Benzies deal happening in (.+). Might be worth checking out.$"
+r:Push the plunger \((\d+)%\)
+Insert syringe into grain bag
+Remove syringe cap
+Behind Casino
+it behind the casino
+it under the west bridge
+sr:"Hey, that drop is ready in (.+)$"
+sr:"I need a dead drop:\n(\d+x) (.+)$"
+sr:"I need a dead drop:\n(\d+x) (.+)\n(\d+x) (.+)$"
+sr:"I need a dead drop:\n(\d+x) (.+)\n(\d+x) (.+)\n(\d+x) (.+)$"
+sr:"I need a dead drop:\n(\d+x) (.+)\n(\d+x) (.+)\n(\d+x) (.+)\n(\d+x) (.+)$"
+We need to meet up
+Waking up at 7:00 AM
+Behind Gas-Mart
+behind the western Gas-Mart
+Hey, that drop is ready behind the western Gas-Mart
+Behind motel office
+Watering can empty
+• Buy 10x baggies
+• Buy 1x plant trimmers
+• Buy 1x packaging station
+Time to clean some shit up.
+Learn the basics of growing and selling weed.
+Wood coffee table. Good for placing coffee on.
+A small sized, 4-tier storage rack.
+I'd like to buy a skateboard
+What's up homedog, what can I do for you?
+Wicked sick my man, which board are you looking for?
+INSUFFICIENT CASH
+sr:"^That'll be <color\=#54E717>$(\d{1,3}(?:,\d{3})*)</color> for the (.+). Sound good?$"
+No problem homie, see ya later.
+Cheers homedog, here's your board.
+Contains trash
+A standing floor lamp. Can be switched on and off.		
+Old wood with some wheels nailed to it. Not fancy but it rolls.
+(Hold) Mount
+1x1m metal table. You can place stuff on it.
+1x1m wooden table. You can place stuff on it.
+Can be used to either gather up trash or to bag the contents of a trash can.
+A can of spray paint. Can be used to draw graffiti.
+Can be used to clean graffiti off a surface.
+Great for treating altitude sickness, and some other stuff.
+A large sized, 4-tier storage rack.
+Wooden display cabinet for putting all your fancy stuff in.
+Metal trash can you can place trash in.
+Long-lasting soil that can be used to grow 2 plants before expiring.
+When activated, will water the adjacent pot or grow tent.
+A pair of electric plant trimmers. Simply click and drag to harvest.
+Used to mix product with ingredients to create unique new products.
+When activated, will fill the adjacent pot or grow tent with soil.
+Extra long-lasting soil that can be used to grow 3 plants before expiring.
+An upgraded version of the packaging station with a rotary packing tool. Allows for much faster packing of products.
+A medium sized, 4-tier storage rack.
+Use the <color\=#88CBFF>product manager app</color> on your phone to list products for sale.
+Get some deals done, and start expanding your network.
+Bag trash
+<color\=#FF6455>Deal Expired</color>
+BODY SEARCH
+Hold still while I search you
+On your way.
+Thank you.
+You've finished a few deals and made some decent cash, but if you're looking to make real money, you'll need to expand your operations - more <color\=#88CBFF>product</color> and more <color\=#88CBFF>customers</color>.
+The best way to gain new customers is to give a <color\=#88CBFF>free sample</color> to a friend of an existing customer.
+You can view all potential customers on your <color\=#88CBFF>map</color>. Grab some weed and give them a <color\=#88CBFF>free sample</color>. With a bit of luck, they'll agree to become a customer.
+To keep up with more customers, you'll need more product. The motel room isn't gonna cut it for much longer - time for an upgrade.
+There's a cheap room for sale above the Chinese restaurant just north of your motel room. Save <color\=#88CBFF>$800</color>, then go ask about buying the room.
+• Save $800 for a new property
+The purple area indicates the <color\=#88CBFF>approximate area</color> of the customer.
+You'll need more space if you're looking to get serious. Time to save for and purchase a new property.
+Turn on
+Turn off
+Thanks for your order!
+Do you want to work for me as a distributor?
+Hmm...
+Mmm not bad at all... I'll message you
+Thanks for shopping at Dan's Hardware.
+Contains items
+r:"^<color\=#54E717>(+$\d+)</color> Curfew Bonus$"
+r:"^(\d+) mins remaining$"
+r:"^(\d+) mins restantes$"
+What can I do for you?
+A refreshing can of Cuke that leaves you feeling energized. It's heaven in a can.
+Elongated yellow fruit, rich in potassium.
+Mild over-the-counter painkiller
+Yummy strawberry frosted donut.
+Medication that is used to get you chubbed-up.
+Antiseptic mouth wash for a minty fresh breath.
+Pain reliever and mild sedative used to alleviate flu symptoms.
+A jerry can full of gasoline.
+Tasty energy drink filled with lots of yummy chemicals to make you feel refreshed. Removes the effects of drugs when consumed.
+Specially formulated oil used for lubricating the moving stuff in an engine.
+An unusually large bean of mysterious origin.
+Yummy spicy chili.
+Small battery used to power stuff.
+Chemical element that is an essential nutrient in a healthy diet. It also has other purposes.
+Like meth except legal. Used to stimulate cognition.
+A big jug of ethically sourced horse semen.
+Hey! I'm really in need right now. Please tell me you've got something I can buy..?
+Get out of here
+Follow me, I need to grab it first
+[Make an offer]
+sr:"^Potential Dealer\n(.+)$"
+Where is my room?
+You're in room 1. It's the one closest to the motel office.
+Nope
+ALREADY RECENTLY OFFERED
+CUSTOMER ALREADY HAS A PENDING OFFER
+r:"^<color\=#54E717>(\+\$\d+)</color> Quick Delivery Bonus$"
+• Talk to Mrs. Ming at the Chinese restaurant
+Pick up Baseball Bat
+Metal bat made for whacking baseballs, but also works pretty well as a blunt weapon.
+• Purchase the room above the Chinese Restaurant
+I'd like to buy the room
+Oh yes very good! <color\=#46CB4F>$800</color> for room, yes?
+r:"^Just reminding you that you owe me <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>. Please deposit the amount into my stash box when you're ready.$"
+r:"I'm still currently waiting on a payment of <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>. Please deposit it into my stash box when you've got a chance."
+View Albert Hoover's stash
+r:"^You owe Albert Hoover <color\=#54E717>$(\d{1,3}(?:,\d{3})*)</color>. Insert cash and exit stash to pay off your debt$"
+r:"^You owe Shirley Watts <color\=#54E717>$(\d{1,3}(?:,\d{3})*)</color>. Insert cash and exit stash to pay off your debt$"
+Change Amount
+r:"^I've received \$(\d{1,3}(?:,\d{3})*) cash from you\. Your debt is now paid off\.$"
+r:"^I've received \$(\d{1,3}(?:,\d{3})*) cash from you\. Your debt is now \$(\d{1,3}(?:,\d{3})*)$"
+We've been working together for a while now, and you've proven to be quite reliable.
+If you're needing to order larger quantities of supplies, you can now organize an in-person meeting with me. Just send me a text.
+Okay. I'll be under the west bridge for the next 6 hours.
+Okay. I'll be under the north end of the overpass for the next 6 hours.
+Okay. I'll be next to the mayor's house for the next 6 hours.
+Agreed. I'll be under the west bridge for the next 6 hours.
+Agreed. I'll be next to the mayor's house for the next 6 hours.
+Agreed. I'll be in the west construction for the next 6 hours.
+Hello sir. Ready to peruse the supplies?
+Insufficient cash. Visit an ATM to withdraw cash.
+Good doing business with you, sir.
+I'm good thanks
+Thank you, very good! You can get to the room behind the restaurant, up the stairs.
+Close shutters
+Open shutters
+Cheers
+Click and hold <color\=#88CBFF>right mouse button</color> over an object to pick it up.
+Picking Objects Up
+Recruit and manage your first dealer to handle distribution for you.
+r:"^(\+\d+) more$"
+You've got a decent base of operations and a growing customer base. You'll be pulling in some proper cash now, but you'll need help to manage all your customers.
+Time to think about recruiting a <color\=#88CBFF>dealer</color>. There's a guy... hmm... <color\=#88CBFF>Benji Coleman</color> his name is, I think. He'll be the first dealer you can work with.
+You won't be able to hire a dealer until one of their friends has recommended you. Benji is friends with <color\=#88CBFF>Peggy, Beth,</color> and <color\=#88CBFF>Ludwig</color>. Focus on selling to them until one of them recommends you.
+Ok no problem
+K
+Ok then
+North arcade wall
+on the north exterior wall of the arcade
+Nvm dog
+Remember to list your new product for sale in the <color\=#88CBFF>product manager app</color>.
+Alright come on
+Yeah?
+An uplifting yet easy-going strain with mild cerebral effects.
+r:"^(\d+) hrs$"
+r:"^(\d+)h$"
+r:"^(\d+) min$"
+r:UNLOCK ONE OF (.*)'S CONNECTIONS FIRST
+r:REACH 'FRIENDLY' WITH ONE OF (.*)'S CONNECTIONS
+Hey there - what can I do for you?
+I'd like a hair cut
+Hex Value
+APPLY
+R
+G
+B
+Receding
+Side part bob
+Shoulder length
+Monk
+Buzz cut
+Mid fringe
+The Franklin
+Bowl cut
+Long curly
+Free
+High bun
+Bun
+Fringe ponytail
+Double top knot
+Messy bob
+Low bun
+Mohawk
+PREVIEW
+Damn
+Come on...
+Come on!!
+Activate sprinkler
+It is up the stairs behind my restaurant! Go around back and you'll see.
+Output slot is full!
+Inventory won't fit everything. Some items will be placed on the pallets.
+Sweatshop (Owned)
+Alright then. What time?
+Thanks. Hey, my friend Benji Coleman is a dealer and can help you move your product. You should go speak to them.
+Cheers. My friend Benji Coleman is a dealer and might be able to help you move your stuff. You should go speak to them.
+You can now hire <color\=#88CBFF>Benji Coleman</color> as a dealer.
+Thank you. Bring me some product and assign some customers to me, and I'll get to work.
+With Benji's help, you'll be able to move a good quantity of product. Now it's time to start manufacturing and selling <color\=#88CBFF>higher value</color> product.
+You might've noticed you can buy different weed seed strains from Albert, but you can create even more unique products with a <color\=#88CBFF>mixing station</color>.
+At a <color\=#88CBFF>mixing station</color>, you mix products with special <color\=#88CBFF>ingredients</color> to create new mixes with <color\=#88CBFF>unique effects</color>. Customers will pay more for these products.
+To get started, go purchase a <color\=#88CBFF>mixing station</color> from Dan's hardware. After that, you'll want to grab something to mix with your weed from the local Gas-Mart.
+Oh thank god
+Purchase a mixing station and make your first custom mix.
+The business is already at maximum laundering capacity.
+Looks like you've reached your <color\=#88CBFF>weekly deposit limit...</color> To avoid arousing suspicion, you can only deposit so much cash each week via ATMs.
+If you want to convert more cash to online balance, you're gonna need to start <color\=#88CBFF>laundering</color>.
+Laundering involves using a legal business to conceal the origin of your less-than-legal cash.
+First thing's first, you're gonna need a business. Go check out <color\=#88CBFF>Rays Realty</color>. You're probably not gonna be buying out the casino any time soon, but there should be a cheap business for sale.
+START
+Use Mixing Station
+Insert unpackaged product and mixing ingredient
+CUSTOMER IS WAITING FOR A DEALER
+Many different items can be used as a mixer. Consider buying a few different mixing ingredients for experimenting.
+Hi boss, just letting you know I'm out of product.
+Hey boss, I've run out of product.
+Drag packaged product into output
+UNPACK
+r:Combine ingredients in bowl (.*)\/(.*)
+Start mixing machine
+Mixing in progress...
+r:"^Market Value: <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color>$"
+Collect output
+Recipe(s)
+That's your first mix done! There's a wide range of different <color\=#88CBFF>ingredients</color> with <color\=#88CBFF>unique effects</color>. Each one will affect the value of your product differently.
+Keep trying different mix recipes, and you'll be able to make some seriously valuable product.
+You know everything you need to get yourself established. I'll call you later when you're ready to start manufacturing some harder stuff...
+• Talk to the mechanic
+• Talk to the real estate agent
+• Talk to the dealership manager
+Talk to the mechanic
+Talk to the real estate agent
+Talk to the dealership manager
+Explore Hyland Point and talk to some people of interest.
+Huh?
+Low-weight plastic skateboard with increased jump height.
+sr:"(.+)\n\(Dealer\)$"
+VEHICLE MUST BE PARKED INSIDE THE SHOP
+I'd like to repaint my vehicle
+Time to make some MONEY!!!!!
+Play Ride the Bus
+Good evening
+Play Blackjack
+Decrease bet
+Increase bet
+Pull handle
+Place your bet and press 'ready'
+Ready
+Bet Amount
+r:"No worries, here you are"
+A potent, highly energizing strain that leaves you with a focussed buzz.
+Welcome to Gas-Mart
+sr:"^(.+) is out dealing$"
+Motel Room 1
+r:"^Waiting for players\.{3} \((\d+/\d+)\)$"
+West Warehouse Wharf
+10K in earnings - not bad at all! Soon you'll have the capital needed to start manufacturing <color\=#88CBFF>meth</color>. But first, you're gonna need to purchase some equipment.
+Your best bet for getting the tools you need is the <color\=#4CB0FF>warehouse.</color> It's the local spot where you can do business with... like-minded individuals. Weapons, specialized equipment, workers for hire - all the good stuff.
+It's the big brick building behind the liquor store. Head down there and see if you can mosey your way in. Just keep in mind they'll only let you in once you've built a solid rep for yourself.
+Acquaint yourself with the inhabitants of the warehouse, the local place of business for people in your line of work.

@@ -1,0 +1,300 @@
+1|$1 possession de drogue de faible gravité
+2|$1 agression
+3|$1 délit de fuite
+4|possession de drogue de faible gravité
+5|possession de drogue de gravité moyenne
+6|possession de drogue de forte gravité
+7|délit de fuite
+8|non-respect du couvre-feu
+9|Pas de plante
+10|Merci pour votre achat.
+11|Pas assez de liquide
+12|Merci d'avoir choisi Dan's Hardware.
+13|(Maintenir) Sauter
+14|Descendre
+15|Salut, $1
+16|Tu as retiré $1
+17|Aïe !
+18|Exigences très basses.
+19|CAFÉ & BOULANGERIE
+20|4G
+21|DAN'S HARDWARE
+22|BANQUE\nDE HYLAND
+23|COUVRE-FEU CE SOIR\n$1
+24|COUVRE-FEU CE SOIR\n21 h - 5 h
+25|THE BUTTER BOX
+26|Grange
+27|Planche légère\n500 $
+28|Cruiser\n500 $
+29|Skate doré\n1 500 $
+30|Skate\n250 $
+31|Skate doré
+32|Cruiser
+33|Skate léger
+34|Skate
+35|Skate pas cher
+36|Propriétés à vendre
+37|Employé \ndu mois
+38|Skate pas cher\n75 $
+39|Ça fera <color=#46CB4F>75 $</color> pour le skate pas cher. Ça te va ?
+40|Ça fera <color=#46CB4F>250 $</color> pour le skate. Ça te va ?
+41|Ça fera <color=#46CB4F>500 $</color> pour le skate léger. Ça te va ?
+42|Ça fera <color=#46CB4F>500 $</color> pour le cruiser. Ça te va ?
+43|Ça fera <color=#46CB4F>1 500 $</color> pour le skate doré. Ça te va ?
+44|Ça fera <color=#46CB4F>100 $</color> pour la poêle. Marché conclu, l'ami ?
+45|Ça fera <color=#46CB4F>250 $</color> pour la machette. Marché conclu, l'ami ?
+46|Ça fera <color=#46CB4F>1 000 $</color> pour le revolver. Marché conclu, l'ami ?
+47|Ça fera <color=#46CB4F>2 500 $</color> pour le M1911. Marché conclu, l'ami ?
+48|Ça fera <color=#46CB4F>50 $</color> pour les munitions de revolver. Marché conclu, l'ami ?
+49|Ça fera <color=#46CB4F>50 $</color> pour le chargeur de M1911. Marché conclu, l'ami ?
+50|PLACE DE LA VILLE
+51|Commerces à vendre
+52|Choisir la couleur
+53|Couleur
+54|Solde en ligne uniquement
+55|Total : <color=#5AB95A>$1
+56|PLUS DE CHANCE LA PROCHAINE FOIS...
+57|Sortir du véhicule
+58|NOUVELLE ZONE DÉBLOQUÉE !
+59|Approche-toi le plus possible de 21 sans dépasser.
+60|Ouvrir la trappe
+61|Insérer les déchets
+62|Appuie pour commencer
+63|Récupérer le liquide
+64|$1/$2 XP
+65|Repeindre le véhicule
+66|BIEN VU !
+67|BLACKJACK !
+68|GAGNÉ !
+69|GROS GAIN !
+70|Joueurs $1/$2
+71|Abandonner et récupérer 10 000 $
+72|Préréglage
+73|Réponse 1
+74|Tête
+75|Frein à main
+76|Taille
+77|ÉGALITÉ
+78|Croupier
+79|$1Propriété$2
+80|$1 clients\n$2 fournisseurs\n$3 dealer
+81|MULTIPLICATEUR DE MISE
+82|Phares
+83|Lunettes
+84|Veste
+85|$1 km/h
+86|$1 km/h
+87|Devine la prochaine carte pour multiplier tes gains !
+88|Toi
+89|Quelle sera la prochaine carte ?
+90|Blackjack
+91|Yeux
+92|Pieds
+93|Confirmer $1
+94|Mains
+95|Bouger la caméra
+96|Ride the Bus
+97|PERDU, T'AS DÉPASSÉ !
+98|Rester
+99|Carte
+100|À toi !
+101|Au tour du croupier...
+102|Gagné !
+103|Blackjack !
+104|Noir
+105|Rouge
+106|Abandonner et récupérer <color=#54E717>$1</color>
+107|Plus haute
+108|Plus basse
+109|La prochaine carte sera plus haute ou plus basse ?
+110|La prochaine carte sera dedans ou dehors ?
+111|Dedans
+112|Dehors
+113|Pique
+114|Carreau
+115|Trèfle
+116|Cœur
+117|Quelle sera la couleur de la prochaine carte ?
+118|Salon de tatouage
+119|Manoir
+120|Chambre de motel
+121|Short en jean
+122|Jupe
+123|Jupe longue
+124|Salopette
+125|Lunettes de soleil Legend
+126|Lunettes à monture rectangulaire
+127|Petites lunettes rondes
+128|Lunettes Speed Dealer
+129|Rangers
+130|Ballerines
+131|Mitaines
+132|Gants
+133|Casserole
+134|Chapeau pork pie
+135|Toque de chef
+136|Chapeau de cow-boy
+137|Tablier
+138|Blazer
+139|Veste à col
+140|Gilet tactique
+141|Gilet
+142|Chemise boutonnée
+143|Ceinture
+144|Torse
+145|Bras gauche
+146|Bras droit
+147|Coiffure
+148|Lunettes à monture rectangulaire
+149|Lunettes de soleil Speed Dealer
+150|Pseudo de mauvaise qualité
+151|Pseudo de haute qualité
+152|En pics
+153|Afro
+154|Chignon haut
+155|Double chignon
+156|Carré raie sur le côté
+157|Acide
+158|Phosphore
+159|Terreau longue durée
+160|Terreau extra longue durée
+161|Pot anti-dessèchement
+162|Pot aéré
+163|Lampe de culture spectre complet
+164|Arroseur de pot
+165|Verseur de terreau
+166|Station d'emballage Mk II
+167|Presse à briques
+168|Station de mélange Mk2
+169|Station de chimie
+170|Suffisant
+171|Agité
+172|=
+173|Banane
+174|=
+175|[VOIR PLUS D'OPTIONS]
+176|T'as une clé des égouts ?
+177|Paracétamol
+178|Donut
+179|Viagra
+180|Bain de bouche
+181|Médicament contre la grippe
+182|Boisson énergisante
+183|Huile moteur
+184|=
+185|Piment
+186|Pile
+187|Iode
+188|Sperme de cheval
+189|Sac poubelle
+190|Climatiseur
+191|Climatiseur mobile qui peut chauffer ou rafraîchir les alentours.
+192|Bombe de peinture
+193|Nettoyant anti-graffiti
+194|Sécateur électrique
+195|Table basse
+196|Table carrée en bois
+197|Table carrée en métal
+198|Lampadaire
+199|Télé
+200|Corps
+201|Petite étagère de rangement
+202|Grande étagère de rangement
+203|Vitrine
+204|Pince à déchets
+205|Poubelle
+206|Atelier clandestin
+207|=
+208|Produits
+209|Dealers
+210|Au charbon
+211|Les débuts
+212|Deals louches
+213|On emballe
+214|Toujours frais
+215|Gestion de l'argent
+216|Folie des mélanges
+217|Repaire de racailles et de voyous
+218|Emballeurs
+219|On s'équipe
+220|On monte en grade
+221|Besoin de fric
+222|Argent propre
+223|Bienvenue à Hyland Point
+224|T'as recruté aucun dealer
+225|Nom du joueur
+226|Lâcher
+227|SCORE
+228|MEILLEUR SCORE
+229|EGG RUN
+230|Démarrer
+231|Snake
+232|Egg Run
+233|Ctrl
+234|Pong
+235|Ouvre ton téléphone (appuie sur Tab) et lis tes messages
+236|Drogue préférée de $1 : $2
+237|<color=#4387B4>Cocaïne</color>
+238|Voir le panier
+239|TOUT ()
+240|FONDÉ EN 1904
+241|N
+242|N.E
+243|E.S
+244|S
+245|S.O
+246|O.N
+247|=
+248|=
+249|=
+250|=
+251|=
+252|=
+253|=
+254|=
+255|=
+256|=
+257|$1 IPS
+258|$1 m
+259|J'ai entendu dire que t'avais des ennuis. Vaut mieux pas parler au téléphone. Trouve une cabine.\n- O.N.
+260|Inconnu
+261|Parle à « O.N. » depuis une cabine
+262|T'es dans une nouvelle ville sans thunes ni came. Contacte un parent éloigné pour avoir quelques conseils.
+263|Récupère la planque près de la fontaine
+264|Récupère la planque près du canal
+265|Récupère la planque derrière le supermarché
+266|Retourne au camping-car
+267|Va voir ce qui a explosé
+268|Lis le mot
+269|Parle à Oncle Nelson depuis une cabine
+270|DEALER
+271|FOURNISSEUR
+272|Fournisseur
+273|COUVRE-FEU BIENTÔT
+274|COUVRE-FEU BIENTÔT\n$1 MIN
+275|Le couvre-feu commence bientôt
+276|Il y a un <color=#F86266>couvre-feu obligatoire</color> entre 21 h et 5 h. Les flics vont t'<color=#F86266>arrêter</color> s'ils te voient dehors.
+277|Couvre-feu en vigueur jusqu'à $1 h
+278|Rang\n\n\nrequis pour cette zone
+279|Débloque ce dealer en devenant « amical » avec un de ses contacts.
+280|Choisis un ami d'un client débloqué dans ton appli Contacts
+281|Attends le message d'un client
+282|Ouvre l'appli Carte pour voir tes clients potentiels
+283|Programme ton premier deal
+284|Conclus ton premier deal
+285|Achète et installe une autre tente de culture
+286|Propose un échantillon gratuit à un client potentiel
+287|Conclus 3 deals $1/$2
+288|Achète un four de labo à Oscar
+289|Cuisine de la meth liquide à la station de chimie
+290|Fais cuire la meth liquide au four de labo
+291|Assigne une station au chimiste
+292|Mets du liquide dans la mallette sur le lit du chimiste
+293|Loue une chambre de motel
+294|Parle au gérant à l'accueil du motel
+295|Va voir ta chambre de motel
+296|Recrute Benji Coleman comme dealer
+297|Récupère le liquide auprès de Benji
+298|Assigne au moins 3 clients à Benji
+299|Parle à Benji Coleman dans la chambre n° 2 du motel
+300|Débloque Chloe, Ludwig ou Beth comme clients

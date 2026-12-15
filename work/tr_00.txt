@@ -1,0 +1,300 @@
+1|TVGS n'approuve pas la fabrication, le commerce ou la consommation de drogues illégales.\n\nLes procédés de production montrés dans ce jeu sont purement fictifs et ne reflètent pas la réalité. N'essaie pas de les reproduire : tu ne fabriqueras pas de drogue, mais tu pourrais gravement te blesser.\n\nNe te drogue pas, s'il te plaît.\n\n<color=#FFD700><b>Traduction FR by Patouuu</b></color>\n\n
+2|Retour
+3|Échap
+4|BÊTA
+5|Quitter
+6|Crédits
+7|Paramètres
+8|Nouvelle partie
+9|Continuer
+10|<Message de chargement>
+11|Chargement...
+12|Tu joueras le prologue en solo\net tu rejoindras tes potes une fois terminé.
+13|Prologue
+14|Quitter
+15|Salon ($1/$2)
+16|Inviter des amis
+17|=
+18|Doubleurs
+19|Musique par
+20|=
+21|=
+22|Graffitis par
+23|=
+24|Créé par
+25|=
+26|=
+27|=
+28|=
+29|Interagir
+30|Voir l'avatar
+31|Droite
+32|Messages
+33|Ctrl
+34|Sprint
+35|Lampe torche
+36|Journal
+37|Graphismes
+38|Sensibilité de la caméra
+39|Inverser l'axe Y
+40|Espace
+41|Sauter
+42|Utiliser/Glisser/Attaquer
+43|Ramasser
+44|Commandes
+45|Sensibilité de la souris
+46|Avancer
+47|Téléphone
+48|Reculer
+49|Audio
+50|Autre
+51|Sauvegardes de secours auto
+52|Mode sprint
+53|Carte
+54|Gauche
+55|Affichage
+56|S'accroupir
+57|Appuyer
+58|Images/s cible
+59|Résolution
+60|Taille de l'interface
+61|VSync
+62|Balancement de la caméra
+63|Mode d'affichage
+64|Plein écran fenêtré
+65|Appliquer
+66|Annuler
+67|Garder ces paramètres ?
+68|Confirmer
+69|Retour en arrière dans $1 secondes
+70|Ultra
+71|Écran actif
+72|Écran $1
+73|SMAA
+74|Champ de vision
+75|Anticrénelage
+76|Rayons de lumière
+77|SSAO
+78|Qualité
+79|Élevée
+80|Moyenne
+81|Basse
+82|Très basse
+83|Option A
+84|FXAA
+85|Désactivé
+86|Activé
+87|Si activé, charger une sauvegarde existante sur une nouvelle version du jeu créera automatiquement une copie de secours.
+88|Les copies de secours sont stockées dans ce dossier :\n%USERPROFILE%\\AppData\\LocalLow\\TVGS\\Schedule I\\Saves\\<STEAM_ID>\\Backups
+89|Exporter Player.log
+90|Exporter Player-prev.log
+91|Musique
+92|Bruits de pas
+93|Ambiance
+94|Météo
+95|Volume général
+96|Dialogues
+97|Interface
+98|Effets sonores
+99|Maintenir
+100|Tab
+101|Maj
+102|Plein écran exclusif
+103|Fenêtré
+104|Créée le
+105|Valeur nette
+106|Choisir un emplacement
+107|Organisation
+108|Aujourd'hui
+109|Il y a plus d'un an
+110|Dernière partie
+111|Tu es sûr de vouloir\nécraser cette sauvegarde ?
+112|Commencer
+113|Entrer un nom...
+114|Passer le prologue
+115|Création de l'organisation
+116|Donne un nom à ton organisation
+117|Déconseillé aux nouveaux joueurs
+118|Hier
+119|Choisir une catégorie
+120|Joindre la sauvegarde ?
+121|Bugs - Plantages
+122|Bugs - Sauvegarde/Chargement
+123|Bugs - Multijoueur
+124|Bugs - Général
+125|Bugs - Employés
+126|Bugs - Clients
+127|Bugs - Interface
+128|Envoi du retour...
+129|Merci pour ton retour !
+130|$0
+131|Problème de permissions
+132|Schedule I n'a pas pu vérifier l'accès en écriture aux fichiers, ce qui peut causer des erreurs de sauvegarde. C'est généralement Windows qui bloque les permissions d'écriture.\n\n\nSi la sauvegarde a l'air de marcher quand même, tu peux ignorer ce message.
+133|Voir comment corriger
+134|Modifie l'argent liquide du joueur du montant indiqué
+135|Donne l'objet indiqué au joueur. Quantité facultative.
+136|=
+137|=
+138|Règle l'heure sur l'heure indiquée (format 24 h)
+139|=
+140|=
+141|Force une sauvegarde
+142|=
+143|=
+144|Active/désactive la caméra libre
+145|=
+146|Vide l'inventaire du joueur
+147|=
+148|=
+149|=
+150|=
+151|Modifie le solde bancaire du joueur du montant indiqué
+152|=
+153|=
+154|Ajoute le nombre de points d'expérience indiqué.
+155|=
+156|=
+157|Fait apparaître un véhicule à la position du joueur
+158|=
+159|=
+160|Règle le multiplicateur de vitesse de déplacement du joueur
+161|=
+162|=
+163|Règle le multiplicateur de force de saut du joueur
+164|=
+165|=
+166|Téléporte le joueur au lieu indiqué
+167|=
+168|=
+169|Définit la propriété ou le commerce indiqué comme possédé
+170|=
+171|=
+172|Emballe le produit équipé avec l'emballage indiqué
+173|=
+174|=
+175|Règle la réserve d'endurance du joueur (100 par défaut) sur la valeur indiquée.
+176|=
+177|Augmente le niveau de recherche du joueur
+178|=
+179|Baisse le niveau de recherche du joueur
+180|=
+181|Efface le niveau de recherche du joueur
+182|=
+183|=
+184|Règle la santé du joueur sur la valeur indiquée
+185|=
+186|=
+187|Règle la vitesse du temps. 1 par défaut
+188|=
+189|=
+190|Définit la valeur de la variable indiquée
+191|=
+192|=
+193|Définit l'état de la quête indiquée
+194|=
+195|=
+196|Définit l'état de l'étape de quête indiquée
+197|=
+198|=
+199|Définit l'expression du visage de l'avatar du joueur.
+200|=
+201|=
+202|Débloque le PNJ indiqué
+203|=
+204|=
+205|Définit le niveau de relation avec le PNJ indiqué. De 0 à 5.
+206|=
+207|=
+208|Ajoute un employé du type indiqué à la propriété choisie.
+209|=
+210|=
+211|Marque le produit indiqué comme découvert
+212|=
+213|Fait pousser TOUTES les plantes du monde à fond
+214|=
+215|=
+216|Règle l'intensité des forces de l'ordre sur une échelle de 0 à 10.
+217|=
+218|=
+219|Définit la qualité de l'objet actuellement équipé.
+220|=
+221|=
+222|Associe la touche indiquée à la commande indiquée.
+223|=
+224|=
+225|Supprime le raccourci indiqué.
+226|=
+227|Supprime TOUS les raccourcis.
+228|=
+229|Masque toute l'interface à l'écran.
+230|=
+231|=
+232|Désactive le GameObject indiqué
+233|=
+234|=
+235|Active le GameObject indiqué
+236|=
+237|Force la fin du tutoriel immédiatement (seulement si le joueur est vraiment dans le tutoriel).
+238|=
+239|=
+240|Désactive l'élément indiqué sur tous les PNJ
+241|=
+242|Affiche le compteur d'IPS.
+243|=
+244|Masque le compteur d'IPS.
+245|T'as la flemme d'être généreux ? Les clients ne remarquent pas toujours quand tu leur files un peu moins que prévu.
+246|Tu ne pourras pas entrer dans ta propriété si t'es recherché et que les flics te voient.
+247|Pendant le couvre-feu, tous les citoyens doivent légalement rester chez eux de 21 h à 5 h.
+248|Chaque propriété a un nombre maximum d'employés.
+249|Tu peux repeindre tes véhicules à la carrosserie.
+250|Véhicule coincé ? Passe à la carrosserie pour le faire remorquer.
+251|Besoin de thunes en plus ? Ramasse des déchets et apporte-les à une machine « Trash for Cash ».
+252|Fais gaffe à ce qui t'entoure quand tu deales ! Les flics remarquent quand tu files de la came ou des échantillons aux clients.
+253|Fais gaffe quand tu cuisines de la meth : trop chauffer le mélange peut le faire exploser.
+254|Un plant de coca porte des baies rouges bien visibles quand il est prêt à être récolté.
+255|Passe voir les gens sympas de Dan's Hardware pour tous tes besoins en « bricolage » !
+256|Besoin de te planquer des autorités ? Essaie un buisson, une benne ou un gros arbre.
+257|Tes employés se tournent les pouces ? Essaie de leur mettre une droite !
+258|Plein de distributeurs sont éparpillés dans Hyland Point, pour ton confort.
+259|Tu peux voir et suivre/ne plus suivre toutes tes quêtes et contrats en cours dans ton Journal.
+260|Les dealers découpent automatiquement les briques/bocaux quand il faut.
+261|Hyland Point a été fondée en 1903 grâce aux efforts de P.P. Hyland.
+262|Si tu meurs en solo, tu reviens à ta dernière sauvegarde. Si tu meurs en multi, tu te payes une visite hors de prix à la clinique.
+263|Si tu t'es fait fouiller récemment à un barrage, tu peux le repasser plusieurs fois sans nouvelle fouille.
+264|Va faire un tour au cimetière et médite sur ta mortalité !
+265|Va chez Ray's Realty pour acheter des propriétés et des commerces.
+266|Les dealers vendent tout ce qu'ils ont dans leur inventaire, que ce soit mis en vente ou pas.
+267|Ta progression est sauvegardée automatiquement quand tu dors. Tu peux aussi sauvegarder à la main au panneau de sauvegarde de n'importe laquelle de tes propriétés.
+268|Fais gaffe quand tu cuisines de la meth : trop chauffer le mélange peut le faire exploser.
+269|Le personnel ne bosse pas gratos ! Ils prennent leur paye du jour dans la mallette sur leur lit. Si elle est vide au début d'un service, ils ne bossent pas.
+270|Si tu résistes à l'arrestation, les flics sortent le taser. Continue de résister et ils finiront par passer aux armes létales.
+271|Chargement du monde...
+272|Chargement des données...
+273|Apparition du joueur...
+274|Initialisation...
+275|Texte
+276|COMMENCER
+277|En attente des autres joueurs
+278|En attente des autres joueurs...
+279|En attente de l'hôte...
+280|En attente que l'hôte finisse de charger...
+281|Pot
+282|Ingrédients
+283|Résultat
+284|Personnage
+285|Glisse l'emballage + le produit dans les emplacements
+286|Entrée
+287|Appuie sur « Terminé » pour valider l'apparence de ton perso
+288|Suivant
+289|Terminé
+290|Catégorie
+291|Personnaliser l'apparence
+292|Camping-car
+293|Déplacer une quantité perso
+294|RAT DES RUES I
+295|Produits vendus
+296|Choisis qui convoquer
+297|Lumières
+298|+$1 $ de bonus
+299|DISPO MAINTENANT :
+300|Conclure le deal

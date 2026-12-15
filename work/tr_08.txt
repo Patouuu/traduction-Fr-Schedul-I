@@ -1,0 +1,300 @@
+1|Se débloque au rang Voyou IV
+2|Se débloque au rang Voyou II
+3|Se débloque au rang Rat des rues IV
+4|Choisis les articles à commander à Albert
+5|Choisis les articles à commander à Salvador
+6|Planque d'Albert Hoover
+7|Demander un point de dépôt
+8|Les points de dépôt prennent du temps à préparer selon la taille de la commande. Le fournisseur t'<color=#88CBFF>enverra un message</color> quand ce sera prêt.
+9|Reçu. Je t'envoie un message quand c'est prêt, dans environ $1 min.
+10|Reçu. Je t'envoie un message quand c'est prêt, dans environ $1 h $2 min.
+11|Reçu. Je t'envoie un message quand c'est prêt, dans environ $1 h $2 min.
+12|Reçu. Je t'envoie un message quand c'est prêt, dans environ $1 heures.
+13|Compris. Je te préviens quand c'est prêt. Ça devrait prendre environ $1 h $2 min
+14|Compris. Je te préviens quand c'est prêt. Ça devrait prendre environ $1 h $2 min
+15|Compris. Je te préviens quand c'est prêt. Ça devrait prendre environ $1 min
+16|Compris. Je te préviens quand c'est prêt. Ça devrait prendre environ $1 heure
+17|Compris. Je te préviens quand c'est prêt. Ça devrait prendre environ $1 heures
+18|Je m'en occupe. Ça devrait être prêt dans environ $1 min
+19|Je m'en occupe. Ça devrait être prêt dans environ $1 heure
+20|Je m'en occupe. Ça devrait être prêt dans environ $1 h $2 min
+21|Je m'en occupe. Ça devrait être prêt dans environ $1 h $2 min
+22|Je m'en occupe. Ça devrait être prêt dans environ $1 heures
+23|Attends le colis au point de dépôt $1 min $2 min
+24|Rhaaa, bon OK. À quelle heure ?
+25|Hmm OK. À quelle heure ?
+26|Derrière Thompson Construction
+27|derrière Thompson Construction
+28|Ruelle derrière la laverie
+29|la ruelle derrière la laverie
+30|Récupérer le colis
+31|Mur ouest du prêteur sur gages
+32|sur le mur ouest du prêteur sur gages
+33|J'ai bien reçu <color=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> en liquide de ta part. Ta dette est maintenant remboursée
+34|Quand t'es prêt, dépose <color=#46CB4F>$1 $</color> dans ma planque : ta dette n'est toujours pas réglée.
+35|Ton colis est prêt. Récupère-le $1
+36|Le colis est prêt. Tu le trouveras $1
+37|Le colis est prêt. Tu le trouveras $1
+38|Le colis est prêt. Tu le trouveras $1
+39|Hé, le colis est prêt $1
+40|Hé patron, j'ai entendu dire qu'un deal des Benzies se prépare à $1. Ça vaut peut-être le coup d'aller voir.
+41|Appuie sur le piston ($1 %)
+42|Plante la seringue dans le sac de grains
+43|Enlève le capuchon de la seringue
+44|Derrière le casino
+45|derrière le casino
+46|sous le pont ouest
+47|Hé, le colis est prêt $1
+48|Il me faut un point de dépôt :\n$1 $2
+49|Il me faut un point de dépôt :\n$1 $2\n$3 $4
+50|Il me faut un point de dépôt :\n$1 $2\n$3 $4\n$5 $6
+51|Il me faut un point de dépôt :\n$1 $2\n$3 $4\n$5 $6\n$7 $8
+52|Faut qu'on se voie
+53|Réveil à 7 h
+54|Derrière le Gas-Mart
+55|derrière le Gas-Mart ouest
+56|Hé, le colis est prêt derrière le Gas-Mart ouest
+57|Derrière l'accueil du motel
+58|Arrosoir vide
+59|• Achète 10 sachets
+60|• Achète 1 sécateur
+61|• Achète 1 station d'emballage
+62|C'est l'heure de faire le ménage.
+63|Apprends les bases de la culture et de la vente de weed.
+64|Table basse en bois. Parfaite pour y poser ton café.
+65|Petite étagère de rangement à 4 niveaux.
+66|Je voudrais acheter un skate
+67|Quoi de neuf mon pote, qu'est-ce que je peux faire pour toi ?
+68|Trop stylé mon gars, tu cherches quelle planche ?
+69|LIQUIDE INSUFFISANT
+70|Ça fera <color=#54E717>$1</color> pour le $2. Ça te va ?
+71|Pas de souci poto, à plus.
+72|Merci mon pote, voilà ta planche.
+73|Contient des déchets
+74|Un lampadaire sur pied. Peut être allumé et éteint.		
+75|Du vieux bois avec des roues clouées dessus. C'est pas classe, mais ça roule.
+76|(Maintenir) Monter
+77|Table en métal de 1 x 1 m. Tu peux poser des trucs dessus.
+78|Table en bois de 1 x 1 m. Tu peux poser des trucs dessus.
+79|Sert à ramasser les déchets ou à mettre le contenu d'une poubelle en sac.
+80|Une bombe de peinture. Sert à taguer des graffitis.
+81|Sert à effacer les graffitis d'une surface.
+82|Super contre le mal des montagnes, et d'autres trucs.
+83|Grande étagère de rangement à 4 niveaux.
+84|Vitrine en bois pour exposer tous tes trucs stylés.
+85|Poubelle en métal où tu peux mettre des déchets.
+86|Terreau longue durée qui permet de faire pousser 2 plantes avant d'être épuisé.
+87|Une fois activé, arrose le pot ou la tente de culture d'à côté.
+88|Un sécateur électrique. Clique et glisse pour récolter, c'est tout.
+89|Sert à mélanger des produits avec des ingrédients pour créer des produits uniques.
+90|Une fois activé, remplit de terreau le pot ou la tente de culture d'à côté.
+91|Terreau extra longue durée qui permet de faire pousser 3 plantes avant d'être épuisé.
+92|Une version améliorée de la station d'emballage, avec un outil d'emballage rotatif. Permet d'emballer les produits bien plus vite.
+93|Étagère de rangement moyenne à 4 niveaux.
+94|Utilise l'<color=#88CBFF>appli de gestion des produits</color> sur ton téléphone pour mettre des produits en vente.
+95|Conclus quelques deals et commence à agrandir ton réseau.
+96|Mettre les déchets en sac
+97|<color=#FF6455>Deal expiré</color>
+98|FOUILLE CORPORELLE
+99|Bouge pas pendant que je te fouille
+100|Circulez.
+101|Merci.
+102|T'as conclu quelques deals et t'as fait pas mal de thunes, mais si tu veux te faire du vrai fric, faut agrandir ton business : plus de <color=#88CBFF>came</color> et plus de <color=#88CBFF>clients</color>.
+103|Le meilleur moyen d'avoir de nouveaux clients, c'est de filer un <color=#88CBFF>échantillon gratuit</color> à un pote d'un client existant.
+104|Tu peux voir tous les clients potentiels sur ta <color=#88CBFF>carte</color>. Prends un peu de weed et file-leur un <color=#88CBFF>échantillon gratuit</color>. Avec un peu de chance, ils accepteront de devenir clients.
+105|Pour suivre la demande, il va te falloir plus de came. La chambre de motel va pas suffire longtemps : il est temps de passer à la vitesse supérieure.
+106|Il y a une chambre pas chère à vendre au-dessus du restaurant chinois, juste au nord de ta chambre de motel. Mets <color=#88CBFF>800 $</color> de côté, puis va demander pour l'acheter.
+107|• Mets 800 $ de côté pour une nouvelle propriété
+108|La zone violette indique la <color=#88CBFF>zone approximative</color> du client.
+109|Il te faut plus de place si tu veux passer aux choses sérieuses. Il est temps d'économiser et d'acheter une nouvelle propriété.
+110|Allumer
+111|Éteindre
+112|Merci pour ta commande !
+113|Tu veux bosser pour moi comme distributeur ?
+114|Hmm...
+115|Mmm, pas mal du tout... Je t'envoie un message
+116|Merci d'avoir fait tes courses chez Dan's Hardware.
+117|Contient des objets
+118|<color=#54E717>$1</color> bonus couvre-feu
+119|$1 min restantes
+120|$1 min restantes
+121|Qu'est-ce que je peux faire pour toi ?
+122|Une canette de Cuke rafraîchissante qui te donne un coup de boost. Le paradis en canette.
+123|Fruit jaune allongé, riche en potassium.
+124|Antidouleur léger en vente libre
+125|Délicieux donut glacé à la fraise.
+126|Médicament pour avoir la trique.
+127|Bain de bouche antiseptique pour une haleine fraîche à la menthe.
+128|Antidouleur et sédatif léger pour soulager les symptômes de la grippe.
+129|Un jerrican plein d'essence.
+130|Boisson énergisante bourrée de bons produits chimiques pour te remettre d'aplomb. Annule les effets des drogues quand tu la bois.
+131|Huile spéciale pour lubrifier les pièces mobiles d'un moteur.
+132|Un haricot anormalement gros, d'origine mystérieuse.
+133|Délicieux piment qui arrache.
+134|Petite pile pour alimenter des trucs.
+135|Élément chimique, nutriment essentiel d'une alimentation saine. Il sert aussi à d'autres trucs.
+136|Comme la meth, mais en légal. Sert à stimuler les fonctions cognitives.
+137|Un gros bidon de sperme de cheval issu d'une filière éthique.
+138|Hé ! J'en ai grave besoin, là. Dis-moi que t'as un truc à me vendre..?
+139|Dégage
+140|Suis-moi, faut que j'aille le chercher d'abord
+141|[Faire une offre]
+142|Dealer potentiel\n$1
+143|Elle est où, ma chambre ?
+144|T'es dans la chambre 1. C'est la plus proche de l'accueil du motel.
+145|Nan
+146|DÉJÀ PROPOSÉ RÉCEMMENT
+147|LE CLIENT A DÉJÀ UNE OFFRE EN ATTENTE
+148|<color=#54E717>$1</color> bonus livraison rapide
+149|• Parle à Mme Ming au restaurant chinois
+150|Ramasser la batte de baseball
+151|Batte en métal faite pour frapper des balles de baseball, mais qui marche aussi très bien comme arme contondante.
+152|• Achète la chambre au-dessus du restaurant chinois
+153|Je voudrais acheter la chambre
+154|Oh oui, très bien ! <color=#46CB4F>800 $</color> pour la chambre, oui ?
+155|Petit rappel : tu me dois <color=#46CB4F>$1 $</color>. Dépose le montant dans ma planque quand t'es prêt.
+156|J'attends toujours un paiement de <color=#46CB4F>$1 $</color>. Dépose-le dans ma planque dès que tu peux.
+157|Voir la planque d'Albert Hoover
+158|Tu dois <color=#54E717>$1</color> à Albert Hoover. Mets du liquide et quitte la planque pour rembourser ta dette
+159|Tu dois <color=#54E717>$1</color> à Shirley Watts. Mets du liquide et quitte la planque pour rembourser ta dette
+160|Changer le montant
+161|J'ai bien reçu $1 $ en liquide de ta part. Ta dette est maintenant remboursée.
+162|J'ai bien reçu $1 $ en liquide de ta part. Ta dette est maintenant de $2 $
+163|Ça fait un moment qu'on bosse ensemble, et t'as prouvé que t'étais plutôt fiable.
+164|Si t'as besoin de commander de plus grosses quantités, tu peux maintenant organiser un rendez-vous en personne avec moi. Envoie-moi juste un texto.
+165|OK. Je serai sous le pont ouest pendant les 6 prochaines heures.
+166|OK. Je serai sous l'extrémité nord de la passerelle pendant les 6 prochaines heures.
+167|OK. Je serai à côté de la maison du maire pendant les 6 prochaines heures.
+168|Entendu. Je serai sous le pont ouest pendant les 6 prochaines heures.
+169|Entendu. Je serai à côté de la maison du maire pendant les 6 prochaines heures.
+170|Entendu. Je serai sur le chantier ouest pendant les 6 prochaines heures.
+171|Bonjour monsieur. Prêt à jeter un œil à la marchandise ?
+172|Liquide insuffisant. Passe à un distributeur pour retirer du liquide.
+173|Un plaisir de faire affaire avec vous, monsieur.
+174|Ça va, merci
+175|Merci, très bien ! La chambre est derrière le restaurant, en haut de l'escalier.
+176|Fermer les volets
+177|Ouvrir les volets
+178|Merci
+179|Clique et maintiens le <color=#88CBFF>bouton droit de la souris</color> sur un objet pour le ramasser.
+180|Ramasser des objets
+181|Recrute et gère ton premier dealer pour qu'il s'occupe de la distribution.
+182|$1 de plus
+183|T'as une base d'opérations correcte et une clientèle qui grandit. Tu vas commencer à te faire du vrai fric, mais il va te falloir de l'aide pour gérer tous tes clients.
+184|Il est temps de penser à recruter un <color=#88CBFF>dealer</color>. Il y a un gars... hmm... <color=#88CBFF>Benji Coleman</color>, je crois qu'il s'appelle. Ce sera le premier dealer avec qui tu pourras bosser.
+185|Tu pourras pas embaucher un dealer tant qu'un de ses potes t'aura pas recommandé. Benji est pote avec <color=#88CBFF>Peggy, Beth</color> et <color=#88CBFF>Ludwig</color>. Concentre-toi sur eux jusqu'à ce que l'un d'eux te recommande.
+186|OK, pas de souci
+187|OK
+188|Bon, OK
+189|Mur nord de la salle d'arcade
+190|sur le mur extérieur nord de la salle d'arcade
+191|Laisse tomber mec
+192|N'oublie pas de mettre ton nouveau produit en vente dans l'<color=#88CBFF>appli de gestion des produits</color>.
+193|Allez, viens
+194|Ouais ?
+195|Une variété qui donne la pêche tout en restant posée, avec de légers effets cérébraux.
+196|$1 h
+197|$1 h
+198|$1 min
+199|DÉBLOQUE D'ABORD UN DES CONTACTS DE $1
+200|DEVIENS « AMICAL » AVEC UN DES CONTACTS DE $1
+201|Salut, qu'est-ce que je peux faire pour toi ?
+202|Je voudrais une coupe
+203|Valeur hexa
+204|APPLIQUER
+205|=
+206|=
+207|=
+208|Dégarni
+209|Carré raie sur le côté
+210|Mi-longs
+211|Moine
+212|Coupe rase
+213|Frange mi-longue
+214|=
+215|Coupe au bol
+216|Longs bouclés
+217|Lâchés
+218|Chignon haut
+219|Chignon
+220|Queue de cheval à frange
+221|Double chignon
+222|Carré décoiffé
+223|Chignon bas
+224|Crête
+225|APERÇU
+226|Merde
+227|Allez...
+228|Allez quoi !!
+229|Activer l'arroseur
+230|C'est en haut de l'escalier derrière mon restaurant ! Fais le tour par l'arrière, tu verras.
+231|L'emplacement de sortie est plein !
+232|L'inventaire peut pas tout contenir. Certains objets seront posés sur les palettes.
+233|Atelier clandestin (à toi)
+234|Bon, OK. À quelle heure ?
+235|Merci. Hé, mon pote Benji Coleman est dealer et peut t'aider à écouler ta came. Tu devrais aller lui parler.
+236|Merci. Mon pote Benji Coleman est dealer, il pourra peut-être t'aider à écouler ta came. Tu devrais aller lui parler.
+237|Tu peux maintenant embaucher <color=#88CBFF>Benji Coleman</color> comme dealer.
+238|Merci. Ramène-moi de la came et assigne-moi des clients, et je me mets au boulot.
+239|Avec l'aide de Benji, tu vas pouvoir écouler une bonne quantité de came. Maintenant, il est temps de fabriquer et de vendre des produits qui <color=#88CBFF>rapportent plus</color>.
+240|T'as peut-être remarqué que tu peux acheter différentes variétés de graines à Albert, mais tu peux créer des produits encore plus uniques avec une <color=#88CBFF>station de mélange</color>.
+241|Avec une <color=#88CBFF>station de mélange</color>, tu mélanges tes produits avec des <color=#88CBFF>ingrédients</color> spéciaux pour créer de nouveaux mélanges aux <color=#88CBFF>effets uniques</color>. Les clients paieront plus cher pour ces produits.
+242|Pour commencer, va acheter une <color=#88CBFF>station de mélange</color> chez Dan's Hardware. Ensuite, prends un truc à mélanger avec ta weed au Gas-Mart du coin.
+243|Oh, Dieu merci
+244|Achète une station de mélange et crée ton premier mélange perso.
+245|Le commerce est déjà au maximum de sa capacité de blanchiment.
+246|On dirait que t'as atteint ton <color=#88CBFF>plafond de dépôt hebdo...</color> Pour pas éveiller les soupçons, tu peux déposer qu'une certaine somme par semaine aux distributeurs.
+247|Si tu veux convertir plus de liquide en solde en ligne, va falloir commencer à <color=#88CBFF>blanchir</color>.
+248|Blanchir, c'est utiliser un commerce légal pour cacher l'origine de ton argent pas très légal.
+249|Avant tout, il te faut un commerce. Va faire un tour chez <color=#88CBFF>Rays Realty</color>. Tu vas sûrement pas racheter le casino tout de suite, mais il devrait y avoir un commerce pas cher à vendre.
+250|DÉMARRER
+251|Utiliser la station de mélange
+252|Insère le produit non emballé et l'ingrédient de mélange
+253|LE CLIENT ATTEND UN DEALER
+254|Plein d'objets différents peuvent servir d'additif. Achète quelques ingrédients différents pour faire des tests.
+255|Salut patron, je te préviens, j'ai plus de came.
+256|Hé patron, je suis à court de came.
+257|Glisse le produit emballé dans la sortie
+258|DÉBALLER
+259|Mélange les ingrédients dans le bol $1/$2
+260|Lancer la machine à mélanger
+261|Mélange en cours...
+262|Valeur marchande : <color=#54E717>$1 $</color>
+263|Récupérer le résultat
+264|Recette(s)
+265|Et voilà ton premier mélange ! Il existe plein d'<color=#88CBFF>ingrédients</color> différents aux <color=#88CBFF>effets uniques</color>. Chacun influe différemment sur la valeur de ton produit.
+266|Continue d'essayer différentes recettes, et tu pourras créer des produits qui valent un paquet de fric.
+267|Tu sais tout ce qu'il faut pour t'installer. Je t'appellerai plus tard, quand tu seras prêt à fabriquer des trucs plus durs...
+268|• Parle au mécano
+269|• Parle à l'agent immobilier
+270|• Parle au gérant du concessionnaire
+271|Parle au mécano
+272|Parle à l'agent immobilier
+273|Parle au gérant du concessionnaire
+274|Explore Hyland Point et parle à quelques personnes intéressantes.
+275|Hein ?
+276|Skate léger en plastique qui permet de sauter plus haut.
+277|$1\n(Dealer)
+278|LE VÉHICULE DOIT ÊTRE GARÉ DANS L'ATELIER
+279|Je voudrais repeindre mon véhicule
+280|C'est l'heure de se faire du FRIC !!!!!
+281|Jouer à Ride the Bus
+282|Bonsoir
+283|Jouer au blackjack
+284|Baisser la mise
+285|Augmenter la mise
+286|Tirer le levier
+287|Place ta mise et appuie sur « Prêt »
+288|Prêt
+289|Montant de la mise
+290|T'inquiète, tiens
+291|Une variété puissante et hyper énergisante qui te laisse un buzz bien concentré.
+292|Bienvenue au Gas-Mart
+293|$1 est parti dealer
+294|Chambre de motel 1
+295|En attente des joueurs... ($1)
+296|Quai de l'entrepôt ouest
+297|10 000 $ de gains, pas mal du tout ! Bientôt, t'auras le capital pour commencer à fabriquer de la <color=#88CBFF>meth</color>. Mais d'abord, va falloir acheter du matos.
+298|Ton meilleur plan pour trouver les outils qu'il te faut, c'est l'<color=#4CB0FF>entrepôt.</color> C'est l'endroit du coin où tu peux faire affaire avec... des gens qui pensent comme toi. Armes, matos spécialisé, main-d'œuvre à louer : que du bon.
+299|C'est le grand bâtiment en briques derrière le magasin d'alcool. Va là-bas et vois si tu peux te faufiler à l'intérieur. Mais garde en tête qu'ils te laisseront entrer qu'une fois que tu te seras fait une solide réputation.
+300|Fais connaissance avec les habitués de l'entrepôt, le lieu de business des gens de ton milieu.

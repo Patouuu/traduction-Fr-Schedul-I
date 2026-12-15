@@ -1,0 +1,300 @@
+1|Concentré
+2|Euphorique
+3|Apaisant
+4|Lumineux
+5|HORAIRES D'OUVERTURE
+6|21 h - 5 h\n$1
+7|Matin
+8|6 h - 12 h
+9|Après-midi
+10|12 h - 18 h
+11|Soir
+12|18 h - 0 h
+13|Nuit
+14|0 h - 6 h
+15|Heure actuelle
+16|01:$2
+17|02:$2
+18|03:$2
+19|04:$2
+20|05:$2
+21|06:$2
+22|07:$2
+23|08:$2
+24|09:$2
+25|10:$2
+26|11:$2
+27|12:$2
+28|13:$2
+29|14:$2
+30|15:$2
+31|16:$2
+32|17:$2
+33|18:$2
+34|19:$2
+35|20:$2
+36|21:$2
+37|22:$2
+38|23:$2
+39|00:$2
+40|01:$2 Lundi
+41|02:$2 Lundi
+42|03:$2 Lundi
+43|04:$2 Lundi
+44|05:$2 Lundi
+45|06:$2 Lundi
+46|07:$2 Lundi
+47|08:$2 Lundi
+48|09:$2 Lundi
+49|10:$2 Lundi
+50|11:$2 Lundi
+51|12:$2 Lundi
+52|13:$2 Lundi
+53|14:$2 Lundi
+54|15:$2 Lundi
+55|16:$2 Lundi
+56|17:$2 Lundi
+57|18:$2 Lundi
+58|19:$2 Lundi
+59|20:$2 Lundi
+60|21:$2 Lundi
+61|22:$2 Lundi
+62|23:$2 Lundi
+63|00:$2 Lundi
+64|01:$2 Mardi
+65|02:$2 Mardi
+66|03:$2 Mardi
+67|04:$2 Mardi
+68|05:$2 Mardi
+69|06:$2 Mardi
+70|07:$2 Mardi
+71|08:$2 Mardi
+72|09:$2 Mardi
+73|10:$2 Mardi
+74|11:$2 Mardi
+75|12:$2 Mardi
+76|13:$2 Mardi
+77|14:$2 Mardi
+78|15:$2 Mardi
+79|16:$2 Mardi
+80|17:$2 Mardi
+81|18:$2 Mardi
+82|19:$2 Mardi
+83|20:$2 Mardi
+84|21:$2 Mardi
+85|22:$2 Mardi
+86|23:$2 Mardi
+87|00:$2 Mardi
+88|01:$2 Mercredi
+89|02:$2 Mercredi
+90|03:$2 Mercredi
+91|04:$2 Mercredi
+92|05:$2 Mercredi
+93|06:$2 Mercredi
+94|07:$2 Mercredi
+95|08:$2 Mercredi
+96|09:$2 Mercredi
+97|10:$2 Mercredi
+98|11:$2 Mercredi
+99|12:$2 Mercredi
+100|13:$2 Mercredi
+101|14:$2 Mercredi
+102|15:$2 Mercredi
+103|16:$2 Mercredi
+104|17:$2 Mercredi
+105|18:$2 Mercredi
+106|19:$2 Mercredi
+107|20:$2 Mercredi
+108|21:$2 Mercredi
+109|22:$2 Mercredi
+110|23:$2 Mercredi
+111|00:$2 Mercredi
+112|01:$2 Jeudi
+113|02:$2 Jeudi
+114|03:$2 Jeudi
+115|04:$2 Jeudi
+116|05:$2 Jeudi
+117|06:$2 Jeudi
+118|07:$2 Jeudi
+119|08:$2 Jeudi
+120|09:$2 Jeudi
+121|10:$2 Jeudi
+122|11:$2 Jeudi
+123|12:$2 Jeudi
+124|13:$2 Jeudi
+125|14:$2 Jeudi
+126|15:$2 Jeudi
+127|16:$2 Jeudi
+128|17:$2 Jeudi
+129|18:$2 Jeudi
+130|19:$2 Jeudi
+131|20:$2 Jeudi
+132|21:$2 Jeudi
+133|22:$2 Jeudi
+134|23:$2 Jeudi
+135|00:$2 Jeudi
+136|01:$2 Vendredi
+137|02:$2 Vendredi
+138|03:$2 Vendredi
+139|04:$2 Vendredi
+140|05:$2 Vendredi
+141|06:$2 Vendredi
+142|07:$2 Vendredi
+143|08:$2 Vendredi
+144|09:$2 Vendredi
+145|10:$2 Vendredi
+146|11:$2 Vendredi
+147|12:$2 Vendredi
+148|13:$2 Vendredi
+149|14:$2 Vendredi
+150|15:$2 Vendredi
+151|16:$2 Vendredi
+152|17:$2 Vendredi
+153|18:$2 Vendredi
+154|19:$2 Vendredi
+155|20:$2 Vendredi
+156|21:$2 Vendredi
+157|22:$2 Vendredi
+158|23:$2 Vendredi
+159|00:$2 Vendredi
+160|01:$2 Samedi
+161|02:$2 Samedi
+162|03:$2 Samedi
+163|04:$2 Samedi
+164|05:$2 Samedi
+165|06:$2 Samedi
+166|07:$2 Samedi
+167|08:$2 Samedi
+168|09:$2 Samedi
+169|10:$2 Samedi
+170|11:$2 Samedi
+171|12:$2 Samedi
+172|13:$2 Samedi
+173|14:$2 Samedi
+174|15:$2 Samedi
+175|16:$2 Samedi
+176|17:$2 Samedi
+177|18:$2 Samedi
+178|19:$2 Samedi
+179|20:$2 Samedi
+180|21:$2 Samedi
+181|22:$2 Samedi
+182|23:$2 Samedi
+183|00:$2 Samedi
+184|01:$2 Dimanche
+185|02:$2 Dimanche
+186|03:$2 Dimanche
+187|04:$2 Dimanche
+188|05:$2 Dimanche
+189|06:$2 Dimanche
+190|07:$2 Dimanche
+191|08:$2 Dimanche
+192|09:$2 Dimanche
+193|10:$2 Dimanche
+194|11:$2 Dimanche
+195|12:$2 Dimanche
+196|13:$2 Dimanche
+197|14:$2 Dimanche
+198|15:$2 Dimanche
+199|16:$2 Dimanche
+200|17:$2 Dimanche
+201|18:$2 Dimanche
+202|19:$2 Dimanche
+203|20:$2 Dimanche
+204|21:$2 Dimanche
+205|22:$2 Dimanche
+206|23:$2 Dimanche
+207|00:$2 Dimanche
+208|$1 (non emballé)
+209|Meth (non emballée)
+210|Cocaïne (non emballée)
+211|Le produit doit être emballé
+212|=
+213|=
+214|=
+215|=
+216|Graine de coca
+217|Graines de coca
+218|Graine d'OG Kush
+219|Graine de Sour Diesel
+220|Graine de Green Crack
+221|Graine de Granddaddy Purple
+222|Une graine de marijuana « OG Kush ».
+223|Une graine de marijuana « Sour Diesel ».
+224|Une graine de marijuana « Green Crack ».
+225|Une graine de marijuana « Granddaddy Purple ».
+226|Marijuana standard
+227|Marijuana médiocre
+228|Marijuana premium
+229|Marijuana divine
+230|Divine
+231|Meth
+232|De la méthamphétamine classique. Un stimulant puissant, avec une forte addiction physique et mentale.
+233|Méthamphétamine standard
+234|Méthamphétamine médiocre
+235|Méthamphétamine premium
+236|Meth (liquide)
+237|De la méthamphétamine sous forme liquide. Passe-la au four de séchage pour la solidifier.
+238|Médiocre
+239|Pseudoéphédrine en comprimés de mauvaise qualité. Un précurseur courant de la meth.
+240|MDMA
+241|Champis
+242|Héroïne
+243|Une graine de coca. Donne un plant de coca, qui donne des feuilles de coca, qu'on peut transformer en un autre truc qui commence par coca.
+244|Feuille de coca
+245|Une feuille de plant de coca. L'ingrédient principal de la cocaïne.
+246|Base de cocaïne brute, prête à être cuisinée en cocaïne.
+247|Base de cocaïne
+248|Cocaïne standard
+249|Cocaïne médiocre
+250|Cocaïne premium
+251|(Maintenir) Sniffer
+252|$1 a demandé une livraison de $2x OG Kush $3 pour $4 $.
+253|$1 a demandé une livraison de $2x Sour Diesel $3 pour $4 $.
+254|$1 a demandé une livraison de $2x Green Crack $3 pour $4 $.
+255|$1 a demandé une livraison de $2x Granddaddy Purple $3 pour $4 $.
+256|Non
+257|[Contre-offre]
+258|Pas de souci
+259|Et pour $1 $2 à $3 $ ?
+260|Ouais bon, comme tu veux. À quelle heure ?
+261|[Programmer le deal]
+262|Merde
+263|Deal
+264|Deal pour $1
+265|Salut, je cherche $1 $2. Je peux payer <color=#46CB4F>$3 $</color> pour ça.
+266|Je cherche $1 $2. Je peux payer <color=#46CB4F>$3 $</color> pour ça. Deal ??
+267|T'as $1 $2 ? Je te file <color=#46CB4F>$3 $</color> pour ça
+268|Hé, il me faut $1 $2. Je paie <color=#46CB4F>$3 $</color>. Deal ?
+269|IL ME FAUT $1 $2. J'AI <color=#46CB4F>$3 $</color>. DEAL ?
+270|Hé, je peux avoir $1 $2 ? Je paie <color=#46CB4F>$3 $</color>
+271|Wesh frérot, t'aurais $1 $2 ? Je te file <color=#46CB4F>$3 $</color> pour ça
+272|Hé, si t'as $1 $2, je te file <color=#46CB4F>$3 $</color> pour ça. Deal ?
+273|Quoi de neuf frérot, je cherche $1 $2. Je peux payer <color=#46CB4F>$3 $</color> pour ça.
+274|Hé, il me faut $1 $2. Je paie <color=#46CB4F>$3 $</color>. Deal ?
+275|Il me faut $1 $2 ! Je paie <color=#46CB4F>$3 $</color>, ça marche ??
+276|Hé, t'aurais $1 $2 ? Je te file <color=#46CB4F>$3 $</color> pour ça
+277|Hé mon gars, il me faut $1 $2. Je paie <color=#46CB4F>$3 $</color>. Deal ?
+278|Wesh mon reuf, si t'as $1 $2 je te file <color=#46CB4F>$3 $</color> pour ça. Deal ?
+279|Yo poto, je peux avoir $1 $2 ? Je paie <color=#46CB4F>$3 $</color>
+280|T'as $1 $2 ??? Je te file <color=#46CB4F>$3 $</color> pour ça. DEAL ?
+281|Ça marche frérot, une prochaine fois
+282|Ça marche poto. À quelle heure tu veux qu'on se voie ?
+283|$1 $2, $3
+284|Pas maintenant
+285|Deal pour $1<color=#c0c0c0ff> (commence dans $2 h)</color>
+286|Deal pour $1<color=#c0c0c0ff> (commence dans $2 min)</color>
+287|Deal pour $1<color=green> (expire dans $2 h)</color>
+288|Deal pour $1<color=green> (expire dans $2 min)</color>
+289|Deal pour $1<color=#FF5555FF> (expire dans $2 h)</color>
+290|Deal pour $1<color=#FF5555FF> (expire dans $2 min)</color>
+291|<color=#FFB43C>Le deal expire bientôt</color>
+292|Nan, laisse tomber mec
+293|laisse tomber
+294|Laisse tomber
+295|Allô ?? Bon, laisse tomber alors
+296|Oublie !
+297|$1 % de chances que le client accepte
+298|Le client n'est pas satisfait
+299|Grave, frérot
+300|Prêt à y aller ?

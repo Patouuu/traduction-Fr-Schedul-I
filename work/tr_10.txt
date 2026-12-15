@@ -1,0 +1,300 @@
+1|Non merci frérot
+2|T'as été un bon client : je peux maintenant te voir en personne si tu veux acheter de plus grosses quantités.
+3|Envoie-moi un message quand tu veux qu'on se voie.
+4|Si tu veux passer aux choses sérieuses, je peux livrer des graines direct dans n'importe laquelle de tes propriétés. Passe commande dans ton appli Livraisons, et je te les apporte en un rien de temps.
+5|Salut, si tu veux te simplifier la vie, je fais maintenant des livraisons. Passe commande dans ton appli Livraisons et je te livre au plus vite.
+6|Putain, c'est trop bon, ça !! Je t'envoie un message plus tard
+7|Salutations. Tu peux maintenant te faire livrer tes fournitures direct dans tes propriétés. Utilise l'appli Livraisons sur ton téléphone pour passer commande.
+8|Choisis une destination
+9|La destination choisie n'a pas de quai de chargement
+10|Nan, c'est pas pour moi mec
+11|Je crois pas, non...
+12|Pas intéressé
+13|ÉCHANTILLON DÉJÀ PROPOSÉ AUJOURD'HUI
+14|Beurk, non.
+15|Une seconde frérot...
+16|Pas encore
+17|Salut mec
+18|Salut
+19|Beurk ! C'est dégueu
+20|OK...
+21|Allez, il me le faut maintenant !
+22|T'es prêt ??
+23|Prêt ??
+24|Dis-moi que t'es prêt, s'il te plaît...
+25|Putain de merde !!
+26|Casse-toi !
+27|Oh merde !
+28|Stop !
+29|Merci. Hé, je connais un gars qui s'appelle Salvador, il peut te dégoter des graines de coca. Je lui ai filé ton numéro.
+30|Tu peux maintenant commander des <color=#88CBFF>graines de coca</color> à Salvador. Les plants de coca donnent des <color=#88CBFF>feuilles de coca</color>, le principal précurseur de la <color=#88CBFF>cocaïne</color>.
+31|Clique et maintiens sur les feuilles pour récolter $1/$2
+32|Clique sur les feuilles pour récolter $1/$2
+33|Un plaisir de faire affaire
+34|Utiliser le séchoir
+35|Mélange les feuilles et l'essence dans le chaudron
+36|Allume le chaudron
+37|Stimulant puissant qu'on sniffe généralement pour un high euphorique mais de courte durée.
+38|Verse le produit dans le moule $1/$2
+39|Tourne vite la poignée pour presser le produit
+40|Bouge pas, t'es en état d'arrestation !
+41|Aucune recette indiquée
+42|Plutôt bien. Je t'envoie un message bientôt
+43|Merci. Ma pote Molly Presley est dealeuse, elle pourra peut-être t'aider à écouler ta came. Tu devrais aller lui parler.
+44|Batte de baseball
+45|Fusil à pompe
+46|Fusil à pompe à canon court. Mortel à bout portant.
+47|Cartouche de fusil
+48|Une cartouche de calibre 12.
+49|Utilisé par des employés
+50|Hé ! J'ai grave besoin de ta came, là... t'as quelque chose ?
+51|Hé, c'est top de bosser avec toi, donc je veux bien qu'on se voie en personne. Lors d'un rendez-vous, tu achètes autant de pseudo que tu peux porter, sans limite de commande.
+52|Envoie-moi juste un texto si tu veux qu'on se voie.
+53|Véhicule possédé\n$1
+54|La poubelle est pleine
+55|Aucun problème.
+56|J'ai bientôt fini
+57|Coffre : $1
+58|Reste là pendant que je fouille ton véhicule
+59|Ah ouais, le boss m'a parlé de toi. Entre.
+60|Des armes de mêlée, contondantes et tranchantes, et bien sûr des armes à feu. Des munitions aussi. Je reçois du nouveau stock de temps en temps.
+61|Ces armes sont légales ?
+62|Ouaiiis, plus ou moins. La plupart sont sûrement pas complètement pas illégales… pourquoi tu demandes, au fait ?
+63|Ça fera <color=#54E717>$1</color> pour le $2. Marché conclu, l'ami ?
+64|Je cherche des armes.
+65|Bonsoir l'ami, qu'est-ce que je peux faire pour toi ?
+66|Bonne idée, mon ami. Tu cherches quoi ?
+67|Munitions
+68|Distance
+69|Mêlée
+70|=
+71|Machette
+72|Poêle
+73|Voilà les armes à distance, dis-moi ce qui te branche.
+74|M1911
+75|Pistolet M1911. Un vrai classique américain.
+76|Revolver
+77|Voilà mes munitions, il te faut quoi ?
+78|Chargeur de M1911
+79|Munitions de revolver
+80|Salut l'ami. Si tu cherches de quoi te protéger, t'es au bon endroit.
+81|Tu vends quoi ?
+82|Voilà ma sélection d'armes de mêlée, dis-moi ce qui te tape dans l'œil.
+83|Ça fera <color=#54E717>$1</color> pour le $2. Marché conclu, l'ami ?
+84|Bon, d'accord. Tu sais où me trouver si tu changes d'avis.
+85|Merci, l'ami.
+86|Bonjour toi, tu sens bon...
+87|Casse-toi
+88|Héhé, rien... Oscar est juste sympa. Si t'as besoin de matos ou de fournitures spéciales, Oscar a ce qu'il te faut.
+89|Tu vends quel genre de trucs ?
+90|Oscar vend du matos et des fournitures spéciales.
+91|Ouais OK, merci...
+92|Bonsoir, qu'est-ce que je peux faire pour toi ?
+93|Un ingrédient courant utilisé dans une station de chimie.
+94|Ingrédient chimique courant sous forme de poudre. Utilisé dans les allumettes et la meth.
+95|Un pot en métal spécial qui garde l'humidité. Le terreau perd son humidité 40 % moins vite.
+96|Station de chimie polyvalente pour mélanger et cuisiner.
+97|Four de labo spécial pour cuire/sécher des substances.
+98|Suspends-y des produits organiques (weed, feuilles de coca) pour améliorer leur qualité.
+99|Presse à briques industrielle pour compacter des trucs en briques.
+100|Chaudron industriel pour faire bouillir plein de trucs d'un coup.
+101|Un modèle amélioré de la station de mélange, avec insertion automatique des ingrédients et des mélanges plus rapides.
+102|Pot en tissu tissé main bien classe qui garde les racines aérées. Accélère la pousse de 15 %, mais augmente aussi la perte d'humidité de 30 %.
+103|Lampe de culture spectre complet très haut de gamme. Fait pousser les plantes 30 % plus vite que l'halogène. Doit être posée sur un support suspendu.
+104|Ouvrir le coffre-fort
+105|Coffre-fort
+106|C'est toi le petit nouveau en ville ?
+107|Possible
+108|Haha, trop mignon. Moi c'est Manny. Je suis l'arrangeur du coin. Si tu veux embaucher des employés, c'est à moi qu'il faut parler.
+109|Ça coûte combien d'embaucher quelqu'un ?
+110|Ça dépend du talent qu'il te faut. Les agents d'entretien et les emballeurs sont pas chers, les botanistes un peu plus, et les chimistes sont les plus chers.
+111|Bonsoir. Il te faut quoi ?
+112|Rien
+113|Je veux embaucher un employé
+114|Je peux t'aider. Tu cherches quel genre d'employé ?
+115|Agent d'entretien (ramasse les déchets, vide les poubelles)
+116|Botaniste (plantation, entretien des plantes, récolte)
+117|Manutentionnaire (emballage, déplacement d'objets)
+118|Chimiste (station de chimie, four de labo, chaudron, station de mélange)
+119|Tu le veux où ? N'oublie pas qu'il faudra fournir un lit à cet employé.
+120|Ça fera une prime d'embauche de <color=#54E717>$1</color>, et le salaire quotidien de l'employé sera de <color=#54E717>$2</color>.
+121|Merci. J'envoie ton nouvel employé à ta propriété. Je te donne aussi une tablette, pour gérer tes employés et ton matos.
+122|Merci. J'envoie ton nouvel employé à ta propriété.
+123|LIMITE D'EMPLOYÉS ATTEINTE $1/$2
+124|Employés
+125|Agents d'entretien
+126|• Ramassent les déchets\n\n• Mettent en sac les \n  poubelles pleines\n\n• Jettent les sacs \n  poubelle pleins
+127|Manutentionnaires
+128|• Emballent le produit\n\n• Transportent les objets\n  entre stations,\n  étagères, quais\n  de chargement, etc.
+129|Botanistes
+130|• Sèment les graines\n\n• Arrosent les plantes\n\n• Appliquent les additifs\n\n• Récoltent les plantes\n\n• Utilisent les séchoirs
+131|Chimistes
+132|• Utilisent les stations \n  de chimie\n\n• Utilisent les fours de labo\n\n• Utilisent les chaudrons\n\n• Utilisent les stations de mélange
+133|Salaire quotidien :
+134|Ça fera une prime d'embauche de <color=#54E717>1 000 $</color>, et le salaire quotidien de l'employé sera de <color=#54E717>200 $</color>.
+135|Tu le veux où ? N'oublie pas qu'il faudra fournir un lit à cet employé.
+136|Bien. Moi c'est Manny. Je suis l'arrangeur du coin. Si tu veux embaucher des employés, c'est à moi qu'il faut parler.
+137|Tablette de gestion
+138|Tablette pour gérer le matos et les employés.
+139|Tout désélectionner
+140|Sélectionner/Désélectionner
+141|Rien de sélectionné
+142|Botaniste
+143|Gérer le botaniste
+144|Pots assignés
+145|Fournitures
+146|Ouvrir le casier
+147|Gérer le rangement
+148|Renommer
+149|Assigné
+150|Apprends à gérer les botanistes.
+151|Utilise la tablette de gestion pour assigner un lit au botaniste
+152|Utilise la tablette de gestion pour assigner un casier au botaniste
+153|Utilise la tablette de gestion pour assigner un casier à l'agent d'entretien
+154|Utilise la tablette de gestion pour assigner un casier au chimiste
+155|Utilise la tablette de gestion pour assigner un casier au manutentionnaire
+156|Assigne une source de fournitures au botaniste
+157|Assigne un pot ou une tente de culture au botaniste
+158|Définis la destination du pot/de la tente de culture.
+159|Mets du liquide dans la mallette sur le lit du botaniste
+160|Apprends à gérer les chimistes.
+161|Utilise la tablette de gestion pour assigner un lit au chimiste
+162|Apprends à gérer les agents d'entretien.
+163|Utilise la tablette de gestion pour assigner un lit à l'agent d'entretien
+164|Assigne une poubelle à l'agent d'entretien
+165|Mets du liquide dans la mallette sur le lit de l'agent d'entretien
+166|Apprends à gérer les emballeurs.
+167|Utilise la tablette de gestion pour assigner un lit à l'emballeur
+168|Assigne une station d'emballage à l'emballeur.
+169|Mets du liquide dans la mallette sur le lit de l'emballeur
+170|Pots/Séchoirs $1
+171|Sélectionner
+172|Choisir la source de fournitures
+173|Sélectionne un objet ou un employé pour le gérer
+174|(Maintenir) Sélection multiple
+175|Assigner des pots/séchoirs
+176|Assigner des pots/séchoirs $1
+177|Gérer la station d'emballage
+178|Gérer la station de mélange
+179|Gérer le pot
+180|Gérer $1 stations d'emballage
+181|Gérer $1 stations de mélange
+182|Gérer $1 pots
+183|Assigner un lit
+184|Ouvrir la mallette
+185|Mallette
+186|Assigné à $1
+187|Mallette de $1
+188|$1 prendra son salaire quotidien de <color=#54E717>$2 $</color> dans cette mallette.
+189|$1 prendra son salaire quotidien de <color=#54E717>$2 $</color> dans cette mallette.
+190|$1 prendra son salaire quotidien de <color=#54E717>$2 $</color> dans ce casier
+191|$1 prendra son salaire quotidien de <color=#54E717>$2 $</color> dans ce casier
+192|Casier de $1
+193|N'importe
+194|^Le produit récolté sera automatiquement déplacé vers la destination par le botaniste assigné
+195|Additif 3
+196|Additif 2
+197|Additif 1
+198|Graine
+199|Choisir la destination
+200|^Le résultat sera automatiquement déplacé vers la destination par le chimiste assigné
+201|^La station de mélange doit contenir au moins cette quantité de produit/additif avant de commencer
+202|Seuil
+203|^Le résultat sera automatiquement déplacé vers la destination par l'emballeur assigné
+204|Agent d'entretien
+205|Gérer l'agent d'entretien
+206|Poubelles assignées
+207|Poubelles assignées $1/$2
+208|Assigner des poubelles
+209|Assigner des poubelles $1/$2
+210|Manutentionnaire
+211|Gérer le manutentionnaire
+212|Stations d'emballage assignées
+213|=
+214|Ajouter
+215|Sélectionne un seul élément pour utiliser ça
+216|Modification multiple non prise en charge
+217|Source
+218|Vers
+219|De
+220|Trajets
+221|Stations assignées $1/$2
+222|Choisir la source
+223|Assigner des stations d'emballage
+224|Assigner des stations d'emballage $1/$2
+225|Gérer le chimiste
+226|Chimiste
+227|Stations assignées
+228|Assigner des stations
+229|Assigner des stations $1/$2
+230|On n'a plus besoin de tes services.
+231|Pourquoi tu bosses pas ?
+232|Faut que je te mute dans une autre propriété
+233|Salut patron
+234|Désolé patron, faut qu'on m'assigne un lit avant que je puisse bosser.
+235|Comment je t'assigne ton lit ?
+236|OK
+237|Tu peux utiliser ta tablette de gestion pour ça.
+238|Ah, d'accord... Je finis ma tâche en cours et je m'en vais après. T'es sûr de vouloir que j'arrête de bosser pour toi ?
+239|Désolé patron, mon service finit à 4 h.
+240|Désolé patron, j'ai pas été payé pour bosser aujourd'hui.
+241|Comment je te paie ?
+242|Tu peux mettre du liquide dans la mallette sur mon lit.
+243|Il y a un pot prêt à être semé, mais j'ai pas de graines pour.
+244|Comment je règle ça ?
+245|Vérifie que j'ai les bonnes graines dans ma réserve de fournitures.
+246|J'ai rien à faire pour l'instant.
+247|Il faut qu'une de mes stations assignées ait assez de produit et d'emballages pour que je bosse.
+248|On m'a assigné aucune station.
+249|Tu peux utiliser tes tablettes de gestion pour m'assigner des stations.
+250|Définis la destination du pot/de la tente de culture
+251|Je voudrais mettre un truc en gage
+252|(Blanc)
+253|(Rose vif)
+254|(Rose éclatant)
+255|(Magenta)
+256|(Violet)
+257|(Violet foncé)
+258|(Bleu marine)
+259|(Bleu foncé)
+260|(Bleu)
+261|(Bleu ciel)
+262|(Cyan)
+263|(Vert foncé)
+264|(Vert clair)
+265|(Citron vert)
+266|(Jaune)
+267|(Beige)
+268|(Corail)
+269|(Marron)
+270|(Fauve)
+271|(Orange)
+272|(Cramoisi)
+273|(Rouge)
+274|(Rouge clair)
+275|(Noir)
+276|(Anthracite)
+277|(Gris foncé)
+278|(Gris clair)
+279|Blanc
+280|Rose vif
+281|Rose éclatant
+282|Magenta
+283|Violet
+284|Violet foncé
+285|Bleu marine
+286|Bleu foncé
+287|Bleu
+288|Bleu ciel
+289|Cyan
+290|Vert foncé
+291|Vert clair
+292|Citron vert
+293|Jaune
+294|Beige
+295|Corail
+296|Marron
+297|Fauve
+298|Orange
+299|Cramoisi
+300|Rouge clair

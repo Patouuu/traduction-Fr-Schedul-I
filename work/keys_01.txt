@@ -1,0 +1,300 @@
+Product
+Agriculture
+CLOSE
+Thanks for playing!
+Report Type
+Insert ingredient
+Cauldron
+full game on Steam.\n
+Console Commands
+Grab the trimmers from the storage rack and harvest the fully-grown weed plant
+Multiplayer is in beta, there may be bugs.
+NPC Name
+r:Market Value: \$(\d{1,3}(?:,\d{3})*)
+Speed Up Search
+Pickpocket
+Dismiss
+Ingredient
+• More drug types and ingredients\n• 8+ purchasable properties\n• Employees (chemists, botanists, etc)\n• Firearms and melee weapons\n• Full map access\n• Vehicles\n• Purchasable businesses\n• Money laundering\n• 60+ NPCs/customers\n• Upgraded equipment and tools\n• Full character customization\n• Much more!
+Stop Arrow
+Female
+Nevermind
+Uncle Nelson
+Item Name
+PAUSED
+Insert \nweed
+Drying Rack
+Manage Drying Rack
+Target Quality
+Mixing Station
+Basic system information will be sent with your report.
+Include Screenshot?
+Sleep
+Email (Optional)
+Stop the arrow in the green area to unlock item
+Packaging
+Provide ingredients then select recipe
+CONSOLE >
+View Commands
+Eyeball Color
+Skin Color
+Hair Color
+Male
+Click and hold items to conceal
+FirstName\nLastName
+Tools
+DONE
+Game Saved!
+Fancy hand woven fabric pot that keeps roots ventilated. Boosts plant growth speed by 15%, but also increases moisture drain by 30%
+Gender
+Command/Example Usage
+Load Into Vehicle
+Resume
+Coca Leaves
+Console
+LEVEL UP!
+Quantity
+Gasoline
+Test test
+PACKAGE
+Insert bud/leaf into input and press 'dry'\n
+Lorem ipsum
+Hardware Store
+Description
+Purchase
+Submit
+Player Earnings
+BUSTED
+Move All
+Bottom
+Headwear
+Top
+Facial Details
+Hair
+Shoes
+Insert \nmixer
+Unlocks at Street Rat II
+Body Search
+Eyebrow Thickness
+Upper Eyelid Resting Position
+Facial Detail Intensity
+Pupil Dilation
+Eyebrow Resting Angle
+Lower Eyelid Resting Position
+Eyebrow Scale
+Weight
+DRY
+r:"^(\d{1,2})h (\d{1,2})m until next tier$"
+r:"^(\d{1,2})m until next tier$"
+I'm Stuck
+Cart
+END OF THE LINE
+Waking up at
+Bug Report/Feedback
+Lab Oven
+Submit Feedback
+Game
+r:(\d+)% chance of success
+XP Earned
+Summary
+Required
+Are you sure?
+Subtitle
+Insert product and mixing ingredient
+Game settings can only be configured by the host
+Storage Entity
+Quick Move
+Weekly Deposit Limit
+Hello, Player
+ATM
+Cash
+None
+Cargo Pants
+Goatee
+Neutral
+Slight Smile
+Pout
+Sneakers
+Dress Shoes
+Sandals
+Hiking Boots
+Buzz Cut
+Bowl Cut
+Peaked
+Balding
+Messy Bob
+Low Bun
+Fringe Bob
+Long Curly
+Wrinkles
+Freckles
+Cap
+T-Shirt
+Button Shirt
+V-Neck
+Flannel Shirt
+What would you like to do?
+Online Balance
+DEPOSIT
+Liquid Meth
+WITHDRAW
+MESSAGE
+Alright then, fuck off.
+Plastic Pot
+Mushroom Bed
+Square garden bed. Perfect for growing mushrooms in.
+Mushroom Spawn Station
+Provides a sterile environment to inocculate grain bags with spore syringes.
+Add to Cart
+Soil
+Must be filled with soil
+Fertilizer
+Speed Grow
+PGR
+Grow Tent
+Suspension Rack
+Suspension Rack is supporting another item
+Won't fit in inventory
+Halogen Grow Light
+LED Grow Light
+Watering Can
+Spray Bottle
+Plastic Table
+Small Storage Closet
+Medium Storage Closet
+Large Storage Closet
+Huge Storage Closet
+Locker
+Small metal storage closet with 6 slots.
+Medium metal storage closet with 8 slots.
+Large metal storage closet with 12 slots.
+Huge metal storage closet with 20 slots.
+Plant Trimmers
+Baggie
+Jar
+Packaging Station
+Bed
+Messages
+Hover a task to view details
+Task Details
+Tasks
+Recipe
+Select seed
+Name
+Request dead drop
+Order Total
+Order Limit
+Debt
+Place Order
+Customer Receives
+You Receive
+r:Fair price: \$(\d{1,3}(?:,\d{3})*)
+Send
+Product Manager
+Select a product to view details
+Asking Price
+r:Suggested: \$(\d{1,3}(?:,\d{3})*)
+List For Sale?
+Addictiveness
+Favourites
+Methamphetamine
+Cocaine
+Northtown
+Westville
+Downtown
+Docks
+Suburbia
+Uptown
+NORTHTOWN
+WESTVILLE
+DOWNTOWN
+DOCKS
+SUBURBIA
+UPTOWN
+Customer
+Relationship
+Friendly
+Addiction
+Standards
+Favourite Effects
+Parking Garage
+Casino
+The Butter\nBox
+The Crimson \nCanary
+Hyland \nTower 1
+Hyland \nTower 2
+HAM\nLegal
+Hyland \nMedical
+Slop Shop
+Hyland Police Station
+Hyland Bank
+Fire Station
+Church
+Handy Hank's\nHardware
+Courthouse
+Bleuball\nBoutique
+Rays Realty
+Post \nOffice
+Gas-Mart
+Car Wash
+Hyland Auto
+Hyland Manor
+Docks \nWarehouse
+Randy's\nBait & Tackle
+Suburbia Park
+Dan's\nHardware
+Chinese \nRestaurant
+Motel
+Thompson\nConstruction & Demo
+Taco\nTicklers
+Skatepark
+Koyama Chemical\nCompany
+Laundromat
+Thrifty \nThreads
+Barbershop
+Pawn shop
+Liquor \nStore
+Top\n Tattoo
+Community\nCenter
+Shred \nShack
+Bud's\nBar
+Pharmacy
+Arcade
+Basketball\nCourt
+Sauerkraut\nSupreme
+Dealer Management
+Benji Coleman
+Cut
+Inventory
+r:Assigned Customers \((\d+\/\d+)\)
+Assign Customer
+Customer Name
+Deliveries
+General (legal) supplies
+Item Total
+Delivery Fee
+Destination
+Bungalow
+Loading Dock
+Note
+Gas-Mart (West)
+Ingredients and packaging
+Gas-Mart (Central)
+Oscar's Store
+General illegal supplies
+Weed Seeds
+Order Submitted
+Active Deliveries
+There are no active deliveries
+Contacts
+Wrapping Up
+Making the Rounds
+Item Limit
+NEEDS WATER
+Incompatible game version
+Close
+Garbage Gas
+Sexy Gas
+Regular Gas
+Mega Gas
+sr:"^Potential Customer\n(.+)$"

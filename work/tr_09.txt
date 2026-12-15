@@ -1,0 +1,300 @@
+1|Je peux entrer ?
+2|Atteins le rang <color=#4CB0FF>Voyou V</color> pour accéder à cette zone.
+3|T'es qui, toi ? Casse-toi.
+4|Les objets non emballés rentrent pas !
+5|Ruelle derrière le Slop Shop
+6|Dans la ruelle derrière le Slop Shop (le diner)
+7|La ruelle derrière le Slop Shop (le diner)
+8|Oooh ouais, pas mal ! Je t'envoie un texto
+9|LÂCHER
+10|L'objet rentre pas dans l'inventaire
+11|Insérer du terreau
+12|Distribuer le terreau
+13|Utiliser la station d'emballage Mk II
+14|Mets le produit dans l'emballage
+15|Tourner le tapis roulant
+16|Lâcher le produit
+17|Ah ouais, le boss m'a parlé de toi. Tu peux entrer, mais faudra attendre 18 h.
+18|Un grand classique puissant, aux effets sédatifs et euphoriques intenses.
+19|• Parle au marchand
+20|• Parle à l'arrangeur
+21|• Parle au marchand d'armes
+22|Parle au marchand
+23|Parle à l'arrangeur
+24|Parle au marchand d'armes
+25|Trip à la psilocybine
+26|• Achète un sac de grains à Fungal Phil
+27|• Achète une seringue de spores à Fungal Phil
+28|• Achète une station d'inoculation à Oscar
+29|Utilise la station d'inoculation pour inoculer un sac de grains
+30|Récolte les champis une fois arrivés à maturité
+31|Utiliser
+32|Mélange le mycélium dans un bac à champignons
+33|Mets le sac de grains + la seringue de spores dans les emplacements
+34|Ça fait trop longtemps que j'ai pas eu ma dose, il me faut un truc là, frérot. T'as quelque chose à me vendre ??
+35|Une grosse poêle en fonte. Parfaite pour cuisiner et pour défoncer la gueule des gens (mais pas en même temps).
+36|Salut, moi c'est Marco. Si tu veux un coup de peinture neuf ou faire remorquer ta caisse, je suis ton homme.
+37|Entrer un prix...
+38|Qu'est-ce que t'as à vendre ?
+39|Salut, moi c'est Ray, le meilleur agent immobilier de Hyland Point. Viens me voir si tu cherches à acheter quelque chose.
+40|Tu peux voir toutes les annonces dispo sur le tableau blanc à ta gauche.
+41|Si tu veux passer par ici, je vais devoir fouiller ton véhicule.
+42|Faut que tu gares ta voiture à côté pour que je la fouille.
+43|Je suis en manque ! T'as quelque chose à me vendre ??
+44|Ça fait trop longtemps que j'ai pas eu ma dose, il me faut un truc là. T'as quelque chose à me vendre ??
+45|Salut, l'ami. T'as besoin de quelque chose ?
+46|Je voudrais vendre un truc
+47|Insère des objets à faire estimer (objets légaux uniquement)
+48|Laisse-moi réfléchir...
+49|Qu'est-ce que tu dis de $1 $ ?
+50|Je peux t'en donner $1 $
+51|Laisse-moi réfléchir...
+52|$1 $, ça te va ?
+53|Je peux faire $1 $. Marché conclu ?
+54|Et pour $1 $ ?
+55|Marché conclu. À la prochaine, l'ami.
+56|Disons $1 $. Marché conclu ?
+57|Patience de Mick
+58|ACCEPTER
+59|CONTRE-OFFRE
+60|Accepte l'offre ou fais une contre-offre
+61|OK, marché conclu
+62|C'est non, l'ami.
+63|Arrête de me faire perdre mon temps !
+64|J'en ai fini avec toi. Pas de deal.
+65|MICK VEUT PAS FAIRE AFFAIRE AVEC TOI POUR L'INSTANT.
+66|Bonjour, que puis-je faire pour vous ?
+67|Panneau en bois
+68|Panneau en métal
+69|Étagère murale
+70|Coffre-fort
+71|Applique murale ancienne
+72|Applique murale moderne
+73|Horloge de grand-père
+74|=
+75|=
+76|Montre en argent
+77|Montre en or
+78|Chaîne en argent
+79|Chaîne en or
+80|Lingot d'or
+81|Tableau (Journée à la plage)
+82|Tableau (Menace)
+83|Tableau (Offre)
+84|Tableau (Lignes)
+85|Tableau (Vaurien)
+86|Tableau (Millie)
+87|Toilettes en or
+88|Toilettes (d'occasion)
+89|Pièce unique
+90|Ton message ici
+91|En rupture de stock
+92|Un panneau en bois à accrocher au mur, sur lequel tu peux écrire.
+93|Un panneau en métal à accrocher au mur, sur lequel tu peux écrire.
+94|Une étagère murale à 2 niveaux sur laquelle tu peux poser des objets.
+95|Un gros coffre-fort en métal pour ranger tous tes trucs de valeur.
+96|Une lampe ancienne à accrocher au mur. Sert à rien pour faire pousser des plantes, mais c'est top pour y voir clair.
+97|Une lampe minimaliste à accrocher au mur. Sert à rien pour faire pousser des plantes, mais c'est top pour y voir clair.
+98|Horloge de grand-père ancienne en noyer, ornée d'or.
+99|Whisky du Tennessee vieilli, de première qualité.
+100|Château La Peepee 1969 Cabernet Sauvignon, extrêmement rare.
+101|Champagne français haut de gamme dans une bouteille plaquée or.
+102|Montre en argent massif pour afficher avec goût ta petite aisance.
+103|Montre en or massif pour afficher ta richesse avec goût.
+104|Indispensable pour le frimeur à petit budget.
+105|Indispensable pour tout frimeur.
+106|Un lingot d'or massif. Extrêmement lourd et précieux.
+107|Une journée sympa à la plage pour tout le monde.
+108|Y'a des gens avec qui on peut pas discuter...
+109|Ça fait toujours plaisir d'aider un ami dans le besoin.
+110|Qu'est-ce que tout ça veut dire ?
+111|Ce gars a l'air enthousiaste.
+112|Une très bonne chienne.
+113|Toilettes plaquées or pour les chieurs les plus exigeants.
+114|Des toilettes en céramique pour évacuer tes déchets.
+115|Hein !?
+116|Salut, je peux t'aider ?
+117|Je voudrais voir ton stock
+118|Merci !
+119|La commande rentre pas dans l'inventaire
+120|Appliquer le PGR
+121|Recouvre le terreau de PGR $1
+122|Contient déjà du PGR
+123|Appliquer le Speed Grow
+124|Recouvre le terreau de Speed Grow $1
+125|Contient déjà du Speed Grow
+126|Appliquer l'engrais
+127|Recouvre le terreau d'engrais $1
+128|Contient déjà de l'engrais
+129|Ouvert seulement après 18 h
+130|Voir le panier (3 articles)
+131|Ne correspond pas au type requis
+132|Rendez-vous fournisseur
+133|Oui ?
+134|Bon, OK
+135|Hé !
+136|Ce mélange existe déjà
+137|Tu fournis plus d'objets que nécessaire.
+138|Skatepark
+139|C'est quoi ton problème ?
+140|Aïïïe...
+141|Bouge pas, t'es en état d'arrestation.
+142|Merci mon gars
+143|Allez, allez !
+144|Ouiii !!!
+145|Inventaire plein
+146|(Maintenir) Vider le contenu
+147|Le deal est annulé. C'est pas ce que je voulais.
+148|Nan mec
+149|Ramasser $1
+150|Ramasser le Cuke
+151|Oh non !
+152|Aïe aïe !
+153|C'est quoi ce bordel, frérot ?
+154|Salut mec
+155|Pas intéressé, désolé
+156|Immeuble marron
+157|Derrière le garage auto
+158|C'est quoi ce bordel ?
+159|Quoi !?
+160|Merde !
+161|Putain !
+162|Aïe !
+163|Bordel !
+164|Nom de Dieu !
+165|Dégage !
+166|Fait chier !
+167|Ouf !
+168|Putain de merde !
+169|Mec !
+170|Wouah mec...
+171|Merci, on a fini.
+172|C'est quoi ce délire ?
+173|Frérot...
+174|Encore ?!...
+175|Glisse 20 produits dans les emplacements d'entrée
+176|Insère <color=#FFC73D>$1</color> feuilles de coca et <color=#FFC73D>$2</color> d'essence
+177|Utiliser le chaudron
+178|Utiliser la presse à briques
+179|De rien, l'ami. Si t'as besoin de matos ou de fournitures spéciales, Oscar a ce qu'il te faut.
+180|T'as atteint ton plafond de dépôt quotidien aux distributeurs. Si tu veux convertir plus de liquide en solde en ligne, va falloir blanchir ton argent via un commerce.
+181|INVENTAIRE PLEIN
+182|Skate popsicle classique à double kick. Pour te déplacer plus vite qu'à pied.
+183|Cruiser conçu pour la vitesse en ligne droite. Pas très maniable.
+184|Skate plaqué or plein de goût. Grosse vitesse de pointe, mais accélération lente.
+185|<color=#16F01C>$1</color> blanchis
+186|<color=#16F01C>$1 $</color> blanchis
+187|Choisis les articles à commander à $1
+188|Merci. Au fait, ma pote Shirley peut te dégoter de la pseudo. Je lui ai filé ton numéro.
+189|Tu peux maintenant commander de la <color=#88CBFF>pseudo</color> à Shirley. La pseudo est le principal précurseur de la <color=#88CBFF>méthamphétamine</color>.
+190|Salut, moi c'est Shirley. Je bosse dans l'industrie pharmaceutique, et il paraît que t'as une sale toux...
+191|Si t'as besoin de pseudo, je suis ta meuf. Envoie-moi un message et on trouvera un arrangement
+192|Salut, moi c'est Sal. T'as besoin de graines de coca ? C'est à moi qu'il faut parler.
+193|Envoie-moi un message si tu veux commander un point de dépôt.
+194|Tu peux rembourser ta dette en mettant du liquide dans ma planque. Elle est sur la façade ouest de l'entrepôt.
+195|Tu peux rembourser ta dette en mettant du liquide dans ma planque. Elle est derrière l'église.
+196|Tu peux rembourser ta dette en mettant du liquide dans ma planque. Elle est derrière le Gas-Mart de Downtown.
+197|Si tu veux te lancer dans l'art de la culture des champis magiques, t'as de la chance !
+198|Spores, sacs de grains, substrat... T'as besoin d'un truc, tu me dis.
+199|Planque de Shirley Watts
+200|Planque de Salvador Moreno
+201|Tu dois <color=#54E717>$1</color> à Salvador Moreno. Mets du liquide et quitte la planque pour rembourser ta dette
+202|Voir la planque de Salvador Moreno
+203|Voir la planque de Shirley Watts
+204|CUISINER
+205|Prêt à cuisiner
+206|Ouvre la porte du four
+207|Verse le liquide dans le plateau
+208|Ferme la porte du four
+209|Allume le four
+210|Pose les objets sur le plateau
+211|Produit prêt à être récupéré
+212|Utilise le marteau pour casser le produit
+213|RÉCUPÉRER
+214|Utiliser la station de mélange Mk2
+215|Utiliser le four de labo
+216|Utiliser la station de chimie
+217|Mets un objet à cuisiner dans l'emplacement d'ingrédient
+218|Ouvrir la table basse
+219|Débloque ce fournisseur en devenant « amical » avec un de ses contacts.
+220|Putain, c'est vraiment pas mal. Je te recontacte bientôt
+221|Ça roule, mon gars ?
+222|Je voudrais me faire tatouer
+223|Bureau de poste (à toi)
+224|Laisse tomber !
+225|TROP LONG !! Laisse tomber
+226|Mon véhicule est coincé
+227|Merci l'ami
+228|Bon, je l'ai déplacé juste devant. Essaie de pas recommencer...
+229|Putain, bon OK. À quelle heure ?
+230|Attends
+231|Un instant, s'il te plaît
+232|Stop ! T'es en état d'arrestation
+233|Qu'est-ce qui va pas chez toi ?
+234|T'es aveugle ou quoi ??
+235|Viser
+236|Armer/Tirer
+237|agression à main armée
+238|coups de feu dans un lieu public
+239|Barillet de revolver
+240|Revolver 6 coups de merde, sûrement fabriqué par des cocos dans les années 70. Doit être armé à la main avant chaque tir.
+241|Une grosse machette bien tranchante.
+242|Contient 6 balles pour le revolver.
+243|Oscar te dit merci
+244|STOP
+245|$1 min restantes
+246|Chargeur 7 coups pour le pistolet M1911.
+247|Glisse $1 produits dans les emplacements d'entrée
+248|$1 M$
+249|$1 k$
+250|Mélange les ingrédients dans le bécher
+251|Remue le mélange $1
+252|Abaisse le ballon
+253|Verse le mélange dans le ballon
+254|Lève le ballon au-dessus du brûleur
+255|Allume le brûleur $1
+256|Cuisson en cours...
+257|Faut qu'on cuisine
+258|Accords défavorables
+259|Lis le message du contact inconnu
+260|Retrouve l'inconnu sur le parking à côté de Taco Ticklers
+261|Tu voulais me voir ?
+262|Ah, c'est toi... Je m'appelle Thomas. Je crois qu'on fait à peu près le même métier.
+263|Je tiens à m'excuser pour le petit incident de tout à l'heure avec ton camping-car. On mène une affaire plutôt florissante ici à Hyland Point, et on n'aime pas trop partager le marché.
+264|Vas-y
+265|Cela dit, j'aimerais te faire une proposition. Tu vas nous vendre de la came régulièrement, 2 à 3 fois par semaine. Grosses quantités, prix de gros.
+266|En plus, tu ne dealeras plus avec des clients en dehors de Northtown et Westville. Le reste de Hyland Point, c'est notre territoire, point final.
+267|Et moi, j'y gagne quoi ?
+268|En échange, on ne fera plus sauter tes biens et on ne te harcèlera plus d'aucune façon. Tu restes libre de bosser dans ton coin du marché, tant que tu respectes ta part du marché.
+269|Vous allez me payer combien ?
+270|Certainement pas le prix du marché, ça c'est sûr. À peu près la moitié de ce que tu toucherais d'habitude. Faut bien qu'on se fasse de l'argent, non ?
+271|Autre chose ?
+272|Il vous faut combien de came ?
+273|10-15 g quelques fois par semaine. Une fois qu'on saura que t'es fiable, la quantité augmentera.
+274|[ACCEPTER LE DEAL]
+275|Bon choix. Continue de nous fournir, reste hors de notre territoire, et on s'entendra très bien. Tu auras bientôt de nos nouvelles.
+276|Et au fait, fais un seul faux pas, et t'es fini. Prends soin de toi...
+277|[REFUSER LE DEAL]
+278|Je me suis peut-être mal exprimé : tu VAS bosser avec nous. Et si tu refuses, on va te rendre la vie très, très difficile. C'est clair ?
+279|OK, marché conclu.
+280|Limpide. Maintenant, dégage.
+281|Très bien. À la prochaine...
+282|J'ai une proposition d'affaires à te soumettre. Retrouve-moi sur le parking à côté de Taco Ticklers. Je serai dans le SUV noir.
+283|Tu vas pas aller bien loin si tu vends que de la weed. Il est temps de passer à un truc un peu plus dur.
+284|Oscar vend tout ce qu'il faut pour faire de la meth, sauf la <color=#4CB0FF>pseudo</color>. Pour ça, va falloir te trouver un fournisseur.
+285|Je connais aucun fournisseur de pseudo, donc là, tu te débrouilles. Il devrait y avoir quelqu'un à <color=#4CB0FF>Westville</color> qui peut te trouver ce qu'il te faut.
+286|Ouvre ton appli Contacts et cherche un fournisseur à Westville. Continue de débloquer des clients dans ce coin, et il te remarquera en un rien de temps.
+287|• Débloque le fournisseur de pseudo à Westville (voir l'appli Contacts pour plus d'infos)
+288|• Achète une station de chimie à Oscar
+289|• Achète un four de labo à Oscar
+290|• Envoie un message à Shirley pour acheter de la pseudo
+291|• Achète du phosphore à Oscar
+292|• Achète de l'acide à Oscar
+293|Débloque le fournisseur de pseudo à Westville (voir l'appli Contacts pour plus d'infos)
+294|Achète une station de chimie à Oscar
+295|Envoie un message à Shirley pour acheter de la pseudo
+296|Achète du phosphore à Oscar
+297|Achète de l'acide à Oscar
+298|Non, pas maintenant
+299|Merci d'avoir fait tes achats chez Oscar
+300|Salut

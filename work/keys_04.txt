@@ -1,0 +1,300 @@
+Focused
+Euphoric
+Calming
+Glowing
+OPENING HOURS
+r:9PM - 5AM\n(.*)
+Morning
+6AM-12PM
+Afternoon
+12PM-6PM
+Night
+6PM-12AM
+Late Night
+12AM-6AM
+Current Time
+r:"^(1:(\d{2}) AM)"
+r:"^(2:(\d{2}) AM)"
+r:"^(3:(\d{2}) AM)"
+r:"^(4:(\d{2}) AM)"
+r:"^(5:(\d{2}) AM)"
+r:"^(6:(\d{2}) AM)"
+r:"^(7:(\d{2}) AM)"
+r:"^(8:(\d{2}) AM)"
+r:"^(9:(\d{2}) AM)"
+r:"^(10:(\d{2}) AM)"
+r:"^(11:(\d{2}) AM)"
+r:"^(12:(\d{2}) PM)"
+r:"^(1:(\d{2}) PM)"
+r:"^(2:(\d{2}) PM)"
+r:"^(3:(\d{2}) PM)"
+r:"^(4:(\d{2}) PM)"
+r:"^(5:(\d{2}) PM)"
+r:"^(6:(\d{2}) PM)"
+r:"^(7:(\d{2}) PM)"
+r:"^(8:(\d{2}) PM)"
+r:"^(9:(\d{2}) PM)"
+r:"^(10:(\d{2}) PM)"
+r:"^(11:(\d{2}) PM)"
+r:"^(12:(\d{2}) AM)"
+r:"^(1:(\d{2}) AM)\sMonday*"
+r:"^(2:(\d{2}) AM)\sMonday*"
+r:"^(3:(\d{2}) AM)\sMonday*"
+r:"^(4:(\d{2}) AM)\sMonday*"
+r:"^(5:(\d{2}) AM)\sMonday*"
+r:"^(6:(\d{2}) AM)\sMonday*"
+r:"^(7:(\d{2}) AM)\sMonday*"
+r:"^(8:(\d{2}) AM)\sMonday*"
+r:"^(9:(\d{2}) AM)\sMonday*"
+r:"^(10:(\d{2}) AM)\sMonday*"
+r:"^(11:(\d{2}) AM)\sMonday*"
+r:"^(12:(\d{2}) PM)\sMonday*"
+r:"^(1:(\d{2}) PM)\sMonday*"
+r:"^(2:(\d{2}) PM)\sMonday*"
+r:"^(3:(\d{2}) PM)\sMonday*"
+r:"^(4:(\d{2}) PM)\sMonday*"
+r:"^(5:(\d{2}) PM)\sMonday*"
+r:"^(6:(\d{2}) PM)\sMonday*"
+r:"^(7:(\d{2}) PM)\sMonday*"
+r:"^(8:(\d{2}) PM)\sMonday*"
+r:"^(9:(\d{2}) PM)\sMonday*"
+r:"^(10:(\d{2}) PM)\sMonday*"
+r:"^(11:(\d{2}) PM)\sMonday*"
+r:"^(12:(\d{2}) AM)\sMonday*"
+r:"^(1:(\d{2}) AM)\sTuesday*"
+r:"^(2:(\d{2}) AM)\sTuesday*"
+r:"^(3:(\d{2}) AM)\sTuesday*"
+r:"^(4:(\d{2}) AM)\sTuesday*"
+r:"^(5:(\d{2}) AM)\sTuesday*"
+r:"^(6:(\d{2}) AM)\sTuesday*"
+r:"^(7:(\d{2}) AM)\sTuesday*"
+r:"^(8:(\d{2}) AM)\sTuesday*"
+r:"^(9:(\d{2}) AM)\sTuesday*"
+r:"^(10:(\d{2}) AM)\sTuesday*"
+r:"^(11:(\d{2}) AM)\sTuesday*"
+r:"^(12:(\d{2}) PM)\sTuesday*"
+r:"^(1:(\d{2}) PM)\sTuesday*"
+r:"^(2:(\d{2}) PM)\sTuesday*"
+r:"^(3:(\d{2}) PM)\sTuesday*"
+r:"^(4:(\d{2}) PM)\sTuesday*"
+r:"^(5:(\d{2}) PM)\sTuesday*"
+r:"^(6:(\d{2}) PM)\sTuesday*"
+r:"^(7:(\d{2}) PM)\sTuesday*"
+r:"^(8:(\d{2}) PM)\sTuesday*"
+r:"^(9:(\d{2}) PM)\sTuesday*"
+r:"^(10:(\d{2}) PM)\sTuesday*"
+r:"^(11:(\d{2}) PM)\sTuesday*"
+r:"^(12:(\d{2}) AM)\sTuesday*"
+r:"^(1:(\d{2}) AM)\sWednesday*"
+r:"^(2:(\d{2}) AM)\sWednesday*"
+r:"^(3:(\d{2}) AM)\sWednesday*"
+r:"^(4:(\d{2}) AM)\sWednesday*"
+r:"^(5:(\d{2}) AM)\sWednesday*"
+r:"^(6:(\d{2}) AM)\sWednesday*"
+r:"^(7:(\d{2}) AM)\sWednesday*"
+r:"^(8:(\d{2}) AM)\sWednesday*"
+r:"^(9:(\d{2}) AM)\sWednesday*"
+r:"^(10:(\d{2}) AM)\sWednesday*"
+r:"^(11:(\d{2}) AM)\sWednesday*"
+r:"^(12:(\d{2}) PM)\sWednesday*"
+r:"^(1:(\d{2}) PM)\sWednesday*"
+r:"^(2:(\d{2}) PM)\sWednesday*"
+r:"^(3:(\d{2}) PM)\sWednesday*"
+r:"^(4:(\d{2}) PM)\sWednesday*"
+r:"^(5:(\d{2}) PM)\sWednesday*"
+r:"^(6:(\d{2}) PM)\sWednesday*"
+r:"^(7:(\d{2}) PM)\sWednesday*"
+r:"^(8:(\d{2}) PM)\sWednesday*"
+r:"^(9:(\d{2}) PM)\sWednesday*"
+r:"^(10:(\d{2}) PM)\sWednesday*"
+r:"^(11:(\d{2}) PM)\sWednesday*"
+r:"^(12:(\d{2}) AM)\sWednesday*"
+r:"^(1:(\d{2}) AM)\sThursday*"
+r:"^(2:(\d{2}) AM)\sThursday*"
+r:"^(3:(\d{2}) AM)\sThursday*"
+r:"^(4:(\d{2}) AM)\sThursday*"
+r:"^(5:(\d{2}) AM)\sThursday*"
+r:"^(6:(\d{2}) AM)\sThursday*"
+r:"^(7:(\d{2}) AM)\sThursday*"
+r:"^(8:(\d{2}) AM)\sThursday*"
+r:"^(9:(\d{2}) AM)\sThursday*"
+r:"^(10:(\d{2}) AM)\sThursday*"
+r:"^(11:(\d{2}) AM)\sThursday*"
+r:"^(12:(\d{2}) PM)\sThursday*"
+r:"^(1:(\d{2}) PM)\sThursday*"
+r:"^(2:(\d{2}) PM)\sThursday*"
+r:"^(3:(\d{2}) PM)\sThursday*"
+r:"^(4:(\d{2}) PM)\sThursday*"
+r:"^(5:(\d{2}) PM)\sThursday*"
+r:"^(6:(\d{2}) PM)\sThursday*"
+r:"^(7:(\d{2}) PM)\sThursday*"
+r:"^(8:(\d{2}) PM)\sThursday*"
+r:"^(9:(\d{2}) PM)\sThursday*"
+r:"^(10:(\d{2}) PM)\sThursday*"
+r:"^(11:(\d{2}) PM)\sThursday*"
+r:"^(12:(\d{2}) AM)\sThursday*"
+r:"^(1:(\d{2}) AM)\sFriday*"
+r:"^(2:(\d{2}) AM)\sFriday*"
+r:"^(3:(\d{2}) AM)\sFriday*"
+r:"^(4:(\d{2}) AM)\sFriday*"
+r:"^(5:(\d{2}) AM)\sFriday*"
+r:"^(6:(\d{2}) AM)\sFriday*"
+r:"^(7:(\d{2}) AM)\sFriday*"
+r:"^(8:(\d{2}) AM)\sFriday*"
+r:"^(9:(\d{2}) AM)\sFriday*"
+r:"^(10:(\d{2}) AM)\sFriday*"
+r:"^(11:(\d{2}) AM)\sFriday*"
+r:"^(12:(\d{2}) PM)\sFriday*"
+r:"^(1:(\d{2}) PM)\sFriday*"
+r:"^(2:(\d{2}) PM)\sFriday*"
+r:"^(3:(\d{2}) PM)\sFriday*"
+r:"^(4:(\d{2}) PM)\sFriday*"
+r:"^(5:(\d{2}) PM)\sFriday*"
+r:"^(6:(\d{2}) PM)\sFriday*"
+r:"^(7:(\d{2}) PM)\sFriday*"
+r:"^(8:(\d{2}) PM)\sFriday*"
+r:"^(9:(\d{2}) PM)\sFriday*"
+r:"^(10:(\d{2}) PM)\sFriday*"
+r:"^(11:(\d{2}) PM)\sFriday*"
+r:"^(12:(\d{2}) AM)\sFriday*"
+r:"^(1:(\d{2}) AM)\sSaturday*"
+r:"^(2:(\d{2}) AM)\sSaturday*"
+r:"^(3:(\d{2}) AM)\sSaturday*"
+r:"^(4:(\d{2}) AM)\sSaturday*"
+r:"^(5:(\d{2}) AM)\sSaturday*"
+r:"^(6:(\d{2}) AM)\sSaturday*"
+r:"^(7:(\d{2}) AM)\sSaturday*"
+r:"^(8:(\d{2}) AM)\sSaturday*"
+r:"^(9:(\d{2}) AM)\sSaturday*"
+r:"^(10:(\d{2}) AM)\sSaturday*"
+r:"^(11:(\d{2}) AM)\sSaturday*"
+r:"^(12:(\d{2}) PM)\sSaturday*"
+r:"^(1:(\d{2}) PM)\sSaturday*"
+r:"^(2:(\d{2}) PM)\sSaturday*"
+r:"^(3:(\d{2}) PM)\sSaturday*"
+r:"^(4:(\d{2}) PM)\sSaturday*"
+r:"^(5:(\d{2}) PM)\sSaturday*"
+r:"^(6:(\d{2}) PM)\sSaturday*"
+r:"^(7:(\d{2}) PM)\sSaturday*"
+r:"^(8:(\d{2}) PM)\sSaturday*"
+r:"^(9:(\d{2}) PM)\sSaturday*"
+r:"^(10:(\d{2}) PM)\sSaturday*"
+r:"^(11:(\d{2}) PM)\sSaturday*"
+r:"^(12:(\d{2}) AM)\sSaturday*"
+r:"^(1:(\d{2}) AM)\sSunday*"
+r:"^(2:(\d{2}) AM)\sSunday*"
+r:"^(3:(\d{2}) AM)\sSunday*"
+r:"^(4:(\d{2}) AM)\sSunday*"
+r:"^(5:(\d{2}) AM)\sSunday*"
+r:"^(6:(\d{2}) AM)\sSunday*"
+r:"^(7:(\d{2}) AM)\sSunday*"
+r:"^(8:(\d{2}) AM)\sSunday*"
+r:"^(9:(\d{2}) AM)\sSunday*"
+r:"^(10:(\d{2}) AM)\sSunday*"
+r:"^(11:(\d{2}) AM)\sSunday*"
+r:"^(12:(\d{2}) PM)\sSunday*"
+r:"^(1:(\d{2}) PM)\sSunday*"
+r:"^(2:(\d{2}) PM)\sSunday*"
+r:"^(3:(\d{2}) PM)\sSunday*"
+r:"^(4:(\d{2}) PM)\sSunday*"
+r:"^(5:(\d{2}) PM)\sSunday*"
+r:"^(6:(\d{2}) PM)\sSunday*"
+r:"^(7:(\d{2}) PM)\sSunday*"
+r:"^(8:(\d{2}) PM)\sSunday*"
+r:"^(9:(\d{2}) PM)\sSunday*"
+r:"^(10:(\d{2}) PM)\sSunday*"
+r:"^(11:(\d{2}) PM)\sSunday*"
+r:"^(12:(\d{2}) AM)\sSunday*"
+r:"^(.+) \(Unpackaged\)$"
+Meth (Unpackaged)
+Cocaine (Unpackaged)
+Product must be packaged
+OG Kush
+Sour Diesel
+Green Crack
+Granddaddy Purple
+Coca Seed
+Coca Seeds
+OG Kush Seed
+Sour Diesel Seed
+Green Crack Seed
+Granddaddy Purple Seed
+One 'OG Kush' marijuana seed.
+One 'Sour Diesel' marijuana seed.
+One 'Green Crack' marijuana seed.
+One 'Granddaddy Purple' marijuana seed.
+Standard Marijuana
+Poor Marijuana
+Premium Marijuana
+Heavenly Marijuana
+Heavenly
+Meth
+Classic methamphetamine. A powerful stimulant with intense physical and mental addictiveness.
+Standard Methamphetamine
+Poor Methamphetamine
+Premium Methamphetamine
+Meth (Liquid)
+Methamphetamine in liquid form. Use a drying oven to bake into solid form.
+Poor
+Low-quality pseudoephedrine in tablet form. A common precursor for meth.
+MDMA
+Shrooms
+Heroin
+A single coca seed. Grows into a coca plant, which provides coca leaves, which can be turned into something else starting with coca.
+Coca Leaf
+A single leaf from a coca plant. The main ingredient in cocaine.
+Raw cocaine base ready to be cooked into cocaine.
+Cocaine Base
+Standard Cocaine
+Poor Cocaine
+Premium Cocaine
+(Hold) Snort
+sr:"^(.+) has requested a delivery of ([0-9]+)x OG Kush (.+) for \$(\d{1,3}(?:,\d{3})*)\.$"
+sr:"^(.+) has requested a delivery of ([0-9]+)x Sour Diesel (.+) for \$(\d{1,3}(?:,\d{3})*)\.$"
+sr:"^(.+) has requested a delivery of ([0-9]+)x Green Crack (.+) for \$(\d{1,3}(?:,\d{3})*)\.$"
+sr:"^(.+) has requested a delivery of ([0-9]+)x Granddaddy Purple (.+) for \$(\d{1,3}(?:,\d{3})*)\.$"
+No
+[Counter-offer]
+Sure thing
+r:"How about (\d+x) (.+) for \$(\d{1,3}(?:,\d{3})*)\?"
+Ok whatever. What time?
+[Schedule Deal]
+Shit
+Deal
+sr:"Deal for (.+)"
+sr:"Hello, I'm after (\d+x) (.+)\. I can pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it."
+sr:"I'm after (\d+x) (.+)\. I can pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it Deal\?\?"
+sr:"You got (\d+x) (.+)\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it"
+sr:"Hey, I need (\d+x) (.+)\. I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>. Deal?"
+sr:"I NEED (\d+x) (.+)\. I GOT <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>\. DEAL\?"
+sr:"Hey, can I get (\d+x) (.+)\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>"
+sr:"Ay bro you got (\d+x) (.+)\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it"
+sr:"Hey, if you got (\d+x) (.+) I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it\. Deal\?"
+sr:"Whats up bro, I'm after (\d+x) (.+)\. I can pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it\."
+sr:"Hey, I need (\d+x) (.+)\. I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>\. Deal\?"
+sr:"Need me (\d+x) (.+)\! I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> yeah\?\?"
+sr:"Hey, have you got (\d+x) (.+)\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it"
+sr:"Hey dog\, I need (\d+x) (.+)\. I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>\. Deal\?"
+sr:"Ayo dawg\, if you got (\d+x) (.+) I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it\. Deal\?"
+sr:"Yo homie\, can I get (\d+x) (.+)\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>"
+sr:"U got (\d+x) (.+)\?\?\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it\. DEAL\?"
+Aight bro maybe next time
+Aight homie. What time you wanna meet?
+sr:"(\d+x) (.*)\, (.+)"
+Not right now
+sr:"^Deal for (.+)<color\=#c0c0c0ff> \(Begins in (\d+) hrs\)</color>$"
+sr:"^Deal for (.+)<color\=#c0c0c0ff> \(Begins in (\d+) min\)</color>$"
+sr:"^Deal for (.+)<color\=green> \(Expires in (\d+) hrs\)</color>$"
+sr:"^Deal for (.+)<color\=green> \(Expires in (\d+) min\)</color>$"
+sr:"^Deal for (.+)<color\=#FF5555FF> \(Expires in (\d+) hrs\)</color>$"
+sr:"^Deal for (.+)<color\=#FF5555FF> \(Expires in (\d+) min\)</color>$"
+<color\=#FFB43C>Deal Expiring Soon</color>
+Nah nevermind man
+nvm
+Nvm
+Hello?? Nevermind then
+Forget it!
+r:"^(\d+)% chance of customer accepting$"
+Customer expectations not met
+Hell yeah brotha
+Ready to roll?

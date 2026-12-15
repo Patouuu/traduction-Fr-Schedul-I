@@ -1,0 +1,300 @@
+Pre-release roadmap
+Monday 10th\nCo-op & deliveries\n\nMonday 17th\nCasino\n\nSaturday 22nd\nBoutique store, wall decorations, pawn shop\n\nMonday 24th - Release!\n\n\n
+This is a beta version of the game - save files may get corrupted. \nDon't load any saves that are important to you.
+Action can only be performed by host
+Press key...
+Enter
+Suggestions
+Chelsey
+Another Day in Paradise
+OR
+r:\+ (\d+) Others
+Bugs
+Mixer
+Thank you for playing the pre-release version of Schedule I.\n\nI'm still polishing everything up for release so I apologize if you encounter any bugs or confusion.\n\nIf you have any issues or questions, feel free to shoot me an email at \n<color\=#00ADEF>tyler@tvgs-games.com</color>\n\n- Tyler,\n  Schedule I Developer
+Schedule I pre-release
+Wishlist on
+Releasing on <color\=#7FFD63>March 24th</color> \n\n
+• More drug types and ingredients\n• 8+ purchasable properties\n• Employees (chemists, botanists, etc)\n• Firearms and melee weapons\n• Full map access\n• Vehicles\n• Purchasable businesses\n• Money laundering\n• 70+ NPCs/customers\n• Upgraded equipment and tools\n• Full character customization\n• Much more!
+Full Game Features\n
+Join local as client
+Coming January 2025
+Multiplayer
+r:Last save was (\d+) minutes ago
+r:Last save was (\d+) minute ago
+r:Last save was (\d+) seconds ago
+r:Last save was (\d+) second ago
+r:(\d+) seconds since last save
+r:"^(\d+) days ago$"
+r:"^(\d+) day ago$"
+New Customer Unlocked!
+Bug
+Dealer Earnings
+Drag product into slots
+UNPACKAGE
+Schedule I will be releasing in <color\=#5DD642>March 2025.</color> \n\nIf you've enjoyed this demo, please consider wishlisting the <color\=#000000>                                      <size\=0>.</size>\n\n<color\=#5DD642>Full Game Features</color>\n
+New Mix Discovered!
+Press ~ (tilde) to toggle
+Satisfaction
+Face
+Facial Hair
+Eyebrow Resting Height
+Furniture
+Storage
+Deal Completed for Jimmy Bimbo
+All
+Place the expected products here.
+Jeans
+Flat Cap
+Nothing to do for now...
+Select Deal Time
+You can complete the deal any time within the window
+Albert Hoover (Weed Supplier)
+Counter-offer
+Effects
+Marijuana
+Les Ordures\nPuantes \n
+Supermarket
+Town\nHall
+Body\nShop
+Canal
+Motel\nOffice
+Warehouse
+Bridge
+Brown Apartment\nBlock
+Construction Site
+Pseudo
+Use trimmers to harvest
+Use tap
+r:Click and hold tap to fill \((\d+)%\)
+r:(\d+)% grown
+Discard
+Reverting in 30s
+Contains plant
+Switch off
+Switch on
+Open
+Use Packaging Station
+Access storage
+Medium Storage Rack
+Exit
+EXIT
+r:(\d+)L
+A pair of plant trimmers. Necessity for harvesting plants.
+Holds water.
+Holds a small amount of water. Used to mist mushroom beds.
+Big metal locker, can be assigned to employees or used for general storage.
+Plastic folding table.
+Cold hard cash.
+Harvest
+Rotate Pot
+Input Hints
+CONTINUE
+If you're wondering how to do something, \nthere's usually input hints in the bottom left corner.
+r:Click buds to harvest (.*)\/(.*)
+r:Click and hold over buds to harvest (.*)\/(.*)
+A
+D
+E
+BUY
+Drag product + packaging into slots
+PACK
+Package all the weed at the packaging station
+No plant in this pot
+(Hold) Smoke
+No soil
+Old school OG Kush. Offers a balanced, relaxing high with subtle physical effects.
+A small plastic baggie. Holds 1x unit of any product.
+Place product into packaging
+Drag Multiple
+Interact / Drag
+Click baggie to seal
+Place packaging in hopper
+<color\=#A0A0A0FF>No recent purchases</color>
+Total Spent <color\=#A0A0A0>(Weekly)</color>
+Most Purchased Product <color\=#A0A0A0>(Weekly)</color>
+Drag the OG Kush into your inventory
+Grab the watering can from the storage rack
+Fill up the watering can at the sink and water the other weed plant
+Fill watering can
+Click and hold tap to refill watering can
+Pour water
+While dragging an item, press <color\=#88CBFF>A</color> or <color\=#88CBFF>D</color> to rotate it.
+Rotate Held Item
+Move
+Pour water over target
+Press <color\=#88CBFF>Tab</color> to open your phone.
+Respond to your customers in the messages app
+Park the car
+Drive into town
+Inactive
+Talk to Uncle Nelson outside
+Active
+Completed
+Show on map
+Yep
+Moderate standards.
+Yes
+Loyal
+You can complete deals any time within the window you choose. For now, choose the morning window.
+r:(.*), Behind gas station
+r:(.*), Blue house
+r:(.*), Behind pawn shop
+r:(.*), Behind the Crimson Canary
+r:(.*), West Warehouse Wharf
+behind the gas station
+outside the blue house
+behind the pawn shop
+Change Quantity
+Moderate
+Unlock this customer by giving them a free sample. Use your map to see their approximate location.
+Talk to Uncle Nelson
+Morning bud, come talk to me after you've got everything done in the RV.
+Morning buddy, lovely day ain't it?
+Sure is
+If you're heading in to town for some deals, would you mind grabbing something for me?
+I've got some business with some fellas staying down at the motel, tell them you're here for Nelson's package. No need to pay for anything.
+[SPACEBAR]
+If you're lookin' to pick up any supplies for yourself, just throw 'em on my tab.
+Cheers buddy. Feel free to take my truck.
+Enter vehicle
+Access trunk
+Trunk
+sr:"^Talk to (.+)$"
+You got the stuff?
+[Complete Deal]
+sr:"^(.+) is paying <color\=#50E65A>\$(\d{1,3}(?:,\d{3})*)\</color> for:$"
+Item Splitting
+To move a custom amount, <color\=#62BDFF> right-click</color> drag an item and <color\=#62BDFF>scroll</color> to change the amount.
+Place the expected products here
+Much appreciated
+sr:"^Deal completed for (.+)$" 
+Good morning
+CUSTOMER RECENTLY COMPLETED A DEAL
+You wanna buy something? [Offer a deal]
+You wanna buy something?
+Knock
+Hi
+Hello
+Purchase Cuke
+You ready?
+Thanks!
+Ready?
+Vehicle
+This is the vehicle you last drove.\nMust be within 20 meters.
+Very nice. Chelsey might be interested. You should go talk to them.
+Thank you. You should go talk to Chelsey - I think she'll like your stuff
+Thank you. You should go talk to Benji Coleman - they might be able to help you move your stuff.
+This dealer is ready to be hired. Go to them and pay their signing free to recruit them.
+Open the contacts app
+Use ATM
+Can I interest you in a free sample?
+Give Free Sample
+sr:"^(.+)'s favourite effects:$"
+sr:"^Place a product here for (.+) to try$"
+Let's see...
+Wow that's pretty good, I'll message you
+Offer Deal
+Place product here
+sr:"^Cheers. My friend (.+) might like your stuff. Go check them out$"
+sr:"^Thanks. Hey my friend (.+) might be interested in your stuff. You should go talk to them.$"
+sr:"^Much appreciated. Maybe go talk to (.+). I think they'd like your product$"
+Good afternoon
+Give me a sec...
+Oh very nice! You'll be hearing from me 
+This is your <color\=#88CBFF>contacts web</color>. This is where you can view all your customers and potential customers.
+sr:"^You've unlocked (.+) as a customer. She will now start sending you deal offers.$"
+sr:"^You've unlocked (.+) as a customer. He will now start sending you deal offers.$"
+Provide a sample to Chelsey near the doctor's office
+You are being searched
+Purchase 2x soil from the hardware store
+The fastest way to unlock new customers is to give a <color\=#88CBFF>free sample</color> to a friend of an existing customer.
+Every customer has their own preferences for drug type and effects.
+Uncle Nelson's contact at the motel
+Time to expand your customer base, grab some supplies and talk to Uncle Nelson's contact at the motel.
+Select amount to withdraw
+CANCEL
+r:"^DEPOSIT (\$\d{1,3}(?:,\d{3})*)$"
+r:"^WITHDRAW (\$\d{1,3}(?:,\d{3})*)$"
+r:MAX (.*)
+Select amount to deposit
+I'M DONE
+6AM-6PM
+RETURN TO MENU
+r:You have deposited (.*)
+Success!
+Please wait while we process the transaction
+Processing...
+Morning mate, what can I get ya?
+I'd like to purchase something
+Do you know where I can get a sewer key?
+Hmm... Oscar seen one lying around somewhere in <color\=#62BDFF>uptown</color> I think...
+Oh! and I remember hearing <color\=#62BDFF>the blonde guy with the jacket</color> has one! Sorry, Oscar isn't very good with names. Hope this helps.
+r:Total: <color\=#5AB95AFF>(.*)</color>
+Basic potting soil to grow stuff in.
+Provides a clean surface to place product into packaging.
+All-natural fertilizer which will increase the quality of your plants.
+A small grow tent with built-in lighting and pot. Plants will grow faster but smaller.
+Used to hang grow lights above pots.
+Plant growth regulator (PGR) will increase the yields of your plants, at the cost of quality.
+A simple LED grow light. Emits a purple light that stimulates plant growth 15% faster than halogen. Must be placed on a suspension rack.
+Cheap and simple halogen grow light. Must be placed on a suspension rack.
+A clear glass jar to keep various substances in. Holds 5x units of any product.
+Flimsy plastic pot made in China.
+A cozy single bed to slumber in.
+Instantly grows the plant by 50%, but reduces plant quality.
+sr:"^([0-9]+)x (.+)$"
+Insufficient online balance. Visit an ATM to deposit cash.
+Thanks mate!
+Talk to Uncle Nelson's contact at the motel
+Stand still. You're being searched
+BODY SEARCH IN PROGRESS
+The officer will search your inventory from <color\=#62BDFF>left to right</color>.\n\n<color\=#62BDFF>Click and hold</color> an item to <color\=#62BDFF>conceal</color> it. You can only conceal one item at a time.
+Officer 
+Fine, you're clean. Lucky this time, I guess. But I know you and your Uncle are up to something on that ranch.
+You better watch your back - this town won't tolerate scum like you for much longer...
+The law will be your foremost obstacle. You'll have to deal with patrols, body searches, vehicle checkpoints, curfews, and more.
+Talk to Nelson's contact
+What do you want?
+I'm here for Nelson's package
+Oh yeah? And you gonna pay for it?
+It's already paid for
+No it ain't. Infact, ol' Nellie already owes us some serious cash...
+Lucky for you, he's been good on his word so far. But you let him know he better close that tab real soon...
+I also need some weed seeds
+Ballsy today, huh? Fine, but if Nelson doesn't pay up, you'll be next in line.
+Return to Uncle Nelson
+Evenin', you'd you get on in town?
+All good. Got your package but those guys were pretty antsy
+Oh yeah? Eh don't worry about 'em. I'll settle with them soon enough. Thanks for grabbing that for me.
+Well I'll let you get on with it. See ya tomorrow, bud.
+Plant a weed seed in the empty pot
+Pour soil
+Click and drag to cut soil bag
+Click and drag to cut bag
+r:Pour into pot \((\d+)%\)
+r:Pour soil into pot (.*)
+Pot already full
+Already full
+Insert product + packaging into slots
+Sow seed
+Click cap to remove
+Drop seed into hole
+r:Click soil chunks to bury seed (.*)\/(.*)
+Already contains seed
+Water the seed
+Head to bed when you're ready
+sr:"(.+), Day ([0-9]+)$"
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+Sunday
+Drive back to the ranch
+Stubble
+Clothing
+Finalize
+Player
+Eyebrows

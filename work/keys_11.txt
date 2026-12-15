@@ -1,0 +1,169 @@
+Charcoal
+DarkGrey
+LightGrey
+Dull Red
+Bucket Hat
+V-Neck Shirt
+Button-Up Shirt (Rolled)
+VNeck
+Shirt with a v-shaped neck.
+sr:"Vest (.+)$"
+Warm chest, cold arms.
+sr:"T-Shirt (.+)$"
+It's a t-shirt.
+TacticalVest
+sr:"Tactical Vest (.+)$"
+Very tough looking vest. It doesn't actually block bullets, though.
+SpeedDealerShades
+sr:"Speed Dealer Shades (.+)$"
+Shady looking shades.
+sr:"Sneakers (.+)$"
+Laced sneakers.
+SmallRoundGlasses
+sr:"Small Round Glasses (.+)$"
+For when you only want to use 20% of your vision.
+sr:"Skirt (.+)$"
+Tubular fabric.
+It's stylish AND functional!
+sr:"Sandals (.+)$"
+Very stylish and versatile footwear.
+RectangleFrameGlasses
+sr:"Rectangle Frame Glasses (.+)$"
+Rectangle frame glasses.
+PorkpieHat
+sr:"Porkpie Hat (.+)$"
+A must-have for an aspiring kingpin.
+sr:"Overalls (.+)$"
+Pants that go over your shoulders.
+LongSkirt
+sr:"Long Skirt (.+)$"
+Long tubular fabric. A truly racy garment if you're Mormon.
+LegendSunglasses
+sr:"Legend Sunglasses (.+)$"
+Sunglasses that can only be worn by legends.
+sr:"Shorts Jeans (.+)$"
+Shorts Jeans
+Abhorrent abomination.
+sr:"Jeans (.+)$"
+The classic pant.
+sr:"Gloves (.+)$"
+Gloves.
+sr:"Flats (.+)$"
+Flats, typically worn by women, but you can also hear them as a man too.
+FlatCap
+sr:"Flat Cap (.+)$"
+A cap that somebody drove over.
+FlannelShirt
+sr:"Flannel Shirt (.+)$"
+The shirt of choice for internet music critics.
+FingerlessGloves
+sr:"Fingerless Gloves (.+)$"
+Fingerless gloves.
+DressShoes
+sr:"Dress Shoes (.+)$"
+Fancy shiny dress shoes.
+CowboyHat
+sr:"Cowboy Hat (.+)$"
+Rootin' tootin' cowboy hat.
+CombatBoots
+sr:"Combat Boots (.+)$"
+Big ol heavy duty stompers.
+CollarJacket
+sr:"Collar Jacket (.+)$"
+Jacket with an upturned collar.
+ChefHat
+sr:"Chef Hat (.+)$"
+Traditional headwear for a Chef. Perfect for concealing a rodent in.
+CargoPants
+sr:"Cargo Pants (.+)$"
+Cargo pants with lots of pockets (decorative pockets).
+sr:"Cap (.+)$"
+Classic and timeless cap.
+ButtonUp_Rolled
+sr:"Button-Up Shirt (Rolled) (.+)$"
+A button-up shirt featuring permanently rolled sleeves.
+ButtonUp
+sr:"Button-Up Shirt (.+)$"
+Sophisticated choice for covering up your disgusting body.
+BucketHat
+sr:"Bucket Hat (.+)$"
+Not actually shaped like a bucket.
+sr:"Blazer (.+)$"
+Blazer/sports jacket/suit - who knows the difference.
+sr:"Belt (.+)$"
+Very useful for holding up your pants.
+sr:"Apron (.+)$"
+Apron.
+Heart
+Web
+Weed
+Peace
+Alien
+Sword
+Bird
+Egg
+Dead face
+Teardrop
+Forehead cross
+Tribal
+r:(.*), Behind Thompson construction and demolition
+r:(.*), Behind Sauerkraut Supreme Pizzeria
+r:(.*), Basketball court
+r:(.*), Behind Taco Ticklers
+r:(.*), Next to barbershop
+r:(.*), Next to Bud's Bar
+r:(.*), In front of motel
+r:(.*), Behind Hyland Range
+r:(.*), Shipping containers near Sauerkraut Supreme
+r:(.*), North waterfront
+r:(.*), Under west bridge
+r:(.*), Behind the western Gas Mart
+r:(.*), Construction site
+r:(.*), Next to the statue in the west park
+r:(.*), Behind the construction site
+r:(.*), Gazebo
+r:(.*), Behind bank
+r:(.*), Alleyway behind Top Tattoo
+r:(.*), Grey docks building
+r:(.*), Behind fire station
+r:(.*), Western wharf
+r:(.*), Behind medical practice
+r:(.*), Outside brown apartment block room #2
+r:(.*), Alleyway behind grocery store
+r:(.*), On the east-exterior wall of Taco Ticklers
+r:(.*), On the west wharf
+r:(.*), On the wharf west of the warehouse
+r:(.*), Behind the auto shop
+r:(.*), South Overpass
+r:(.*), Taco Ticklers exterior wall
+r:(.*), Behind Randy's bait & tackle
+r:(.*), Behind diner
+r:(.*), Brick warehouse at the docks
+r:(.*), Behind the motel office
+r:(.*), Next to Medical Center
+r:(.*), Graveyard
+r:(.*), Next to parking garage
+r:(.*), Wharf near french restaurant
+r:(.*), Behind the shipping containers at the docks
+r:(.*), Behind Ray's Realty
+r:(.*), Behind Thrifty Threads
+r:(.*), Residential park
+r:(.*), Behind green house
+r:(.*), Behind the casino
+r:(.*), Behind casino
+r:(.*), Alleyway next to HAM legal services
+r:(.*), Behind the Post Office
+r:(.*), Behind the dealership
+r:(.*), Next to the courthouse
+r:(.*), Behind Handy Hanks's
+r:(.*), Central canal
+r:(.*), In the parking garage next to the casino
+r:(.*), Next to the destroyed RV
+r:(.*), at the residential park
+r:(.*), in the alleyway next to HAM legal services
+r:(.*), outside the brick warehouse at the docks
+r:(.*)Docks, outside the brick warehouse at the docks
+r:(.*), at the grey building in the docks
+r:(.*), in the alleyway behind the grocery store
+r:(.*), it in the alleyway behind the grocery store
+r:(.*), in Downtown, behind the diner.

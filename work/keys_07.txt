@@ -1,0 +1,300 @@
+Reach 'friendly' relationship status with Chloe, Ludwig, or Beth
+Wait for Benji to complete a deal
+Place the packaging station in the motel room
+Place the soil bag and seed vial in the motel room trash can
+Buy a trash bag from the hardware store
+Bag the contents of the trash can
+Dispose of the trash bag
+Deposit cash at an ATM
+the real estate agent
+the dealership manager
+the mechanic
+Purchase at least one mixing ingredient
+Wait for the mix to complete
+Mix a strain worth at least $60
+Place the mixing station
+Start a new mix at the mixing station
+Go to Gas-Mart
+Collect the new product
+Purchase a mixing station from the hardware store
+the arms dealer
+the fixer
+the merchant
+Gain access to the warehouse
+Place the grow tent and fill it with soil
+Head back to the motel room
+List OG Kush for sale in the product manager app
+Go to the hardware store
+Collect the dead drop
+Water the weed plant
+Sow a weed seed
+Harvest the weed plant once fully grown
+Wait for the dead drop
+r:Unlock 10 customers (.*)\/(.*)
+Save $800 for a new property
+Move the grow tents and packaging station to the new room
+Mrs. Ming at the Chinese restaurant
+Purchase the room above the Chinese Restaurant
+(.∗)\/(.∗)(.∗)\/(.∗)
+Purchase a business at Ray's Realty
+Use the laundering station to start a new laundering operation
+Wait for the laundering operation to complete
+Go to your new business
+Greetings mate, welcome to Hyland Auto. Come talk to me if you're interested in acquiring one of my fine automobiles.
+Welcome to Hyland Auto. What can I do for you?
+Bye
+I'd like to purchase a vehicle
+Fantastic! Which model are you interested in?
+The Cheetah
+The Hounddog
+The Dinkler
+The Bruiser
+The Veeper
+The Shitbox
+the Cheetah?
+the Hounddog?
+the Dinkler?
+the Bruiser?
+the Veeper?
+the Shitbox?
+Cheetah
+Hounddog
+Dinkler
+Bruiser
+Veeper
+Shitbox
+sr:"So you'd like to purchase (.+)?$"
+So you'd like to purchase storage unit? Payments are made from your online balance.
+Good doing business with ya! Your new ride is waiting outisde.
+Actually, nevermind.
+INSUFFICIENT BALANCE
+Oh okay, I'll be here if you change your mind.
+Answer phone
+Goddamn, good to hear your voice, buddy! Looks like our luck finally ran out - the feds have got me locked up while I wait for a trial. Glad to hear you managed to slip out, though.
+Back before I moved to Serena Flats, I used to live out there in Hyland Point. Not the nicest town around, but plenty of opportunity for a dru-... someone in your line of work.
+If memory serves, I've got some cash stashed out there. It ain't much, but it'll be enough to get you back on your feet.
+You can find it stashed near the <color\=#88CBFF>town hall fountain, in the canal,</color> and <color\=#88CBFF>behind the supermarket</color>. Go grab it, head back to the RV, and we'll go from there.
+• Collect the stash behind the supermarket
+• Collect the stash near the fountain
+• Collect the stash near the canal
+Stand still while you are searched
+All clear.
+sr:"'(.+)' REGION MUST BE UNLOCKED?$"
+View dead drop
+Dead Drop
+Town hall fountain
+Central canal
+Behind the supermarket
+View note
+Access delivery bay
+Delivery Bay
+Use spray can
+Unlock next region
+Cartel influence in Westville
+Cartel influence in Downtown
+Cartel influence in Docks
+Cartel influence in Uptown
+Cartel influence in Suburbia
+Benzies' Influence in Docks
+Benzies' Influence in Downtown
+Benzies' Influence in Uptown
+Benzies' Influence in Suburbia
+Finishing the Job
+Well, sounds like you've been busy! You've got influence over nearly every corner of Hyland Point. I couldn't have done better myself, buddy. Well done.
+You've hurt the Benzies pretty bad, but they ain't dealt with yet. They'll keep pestering you until they're wiped out.
+Thomas and the last of his goons are holed up in Hyland Manor. It's a well fortified old place, so attacking them head on is a death wish. Luckily, there might be another way...
+There's an old <color\=#4CB0FF>escape tunnel</color> that runs from the manor down to the cliff face beneath it. It's sealed up from the inside, but if you could get access to it, you could get real close to them without their knowing...
+I say you treat these clowns to a taste of their own medicine. If you could plant a <color\=#4CB0FF>bomb</color> in that tunnel... well, safe to say they won't be a problem no more.
+A bomb of that size won't be easy to come by - go ask around <color\=#4CB0FF>Koyama Chemical Company</color> and see if someone can sneak you some raw explosives. After that, <color\=#4CB0FF>Stan</color>, the weapons dealer, should be able to wire it up to a usable bomb for you.
+You'll also need to get into that tunnel. <color\=#4CB0FF>Sam</color>, the local construction and demolition guy can probably help you out for the right price.
+Time to take out the trash. Godspeed, buddy.
+• Talk to Billy at the chemical plant about buying explosives
+Talk to Billy at the chemical plant about buying explosives
+• Get Sam to dig access to the tunnel under Hyland Manor
+Get Sam to dig access to the tunnel under Hyland Manor
+• Trade Billy 20x cocaine in return for RDX
+Trade Billy 20x cocaine in return for RDX
+• Wait for Sam to dig access to the tunnel
+Wait for Sam to dig access to the tunnel
+Theoretically, if someone needed explosives, could you help with that?
+Hmmm... I guess there's some <color\=#FF6666>RDX</color> down at the plant. That would definitely get the job done.
+Although you'd need some heavy paperwork to get your hands on any of that stuff. Unless we could work out a special deal...
+Let's say, <color\=#76C9FF>20 grams of the white stuff</color>. Pure - no additives or shit. You bring me that, and you've got your RDX.
+I'll think about it
+I need access to the tunnel under Hyland Manor
+I can do that, but digging holes on other people's property isn't exactly legal. That sort of job is gonna cost a premium.
+Let's say <color\=#54E717>$10,000</color> in cash, and I can get it done for you overnight.
+Thank you - I'll get to work tonight. It should be done by tomorrow morning.
+I've got what you asked for.
+Thanks, here's your RDX.
+• Talk to Stan about turning the RDX into a bomb
+Talk to Stan about turning the RDX into a bomb
+• Kill the thief who keeps stealing Stan's supplies. He is often seen at the docks at night.
+Kill the thief who keeps stealing Stan's supplies. He is often seen at the docks at night.
+• Get Stan to turn the RDX into a bomb
+Get Stan to turn the RDX into a bomb
+Stan about turning the RDX into a bomb
+Can you wire up some explosives for me?
+Sure I can, friend. But I've got a little favour to ask in return...
+You see, I get my supplies in every month through a shipment at the docks. But recently, some rat bastard keeps nabbin' them before they get to me.
+I see him skulking around the docks at night every now and them. He needs to go. You do that for me, and I'll wire up anything you need.
+Sure
+Why not just deal with him yourself?
+I'm a man of God, my friend. "Thou shalt not kill" - Exodus 20:13
+Alright...
+Thanks, partner. Come let me know when it's done.
+I dealt with the thief who kept stealing your supplies.
+Buddy, you are a lifesaver - thanks for taking care of that. Now let me hold up my end of the bargain...
+[Hand over RDX]
+Woowee, this is some serious stuff, partner. Don't worry, I won't be askin' what it's for. Give me one sec...
+...and there you are - one bigass bomb. It's on a 45 second timer. Make sure you're not anywhere near it when it goes off.
+Plant the bomb under Hyland Manor
+Plant bomb
+Wait for the bomb to detonate
+TRUCED
+HOSTILE
+DEFEATED
+Reduce cartel influence by unlocking customers, defeating ambushes, interrupting cartel deals, and drawing graffiti in this region.
+Boss, some Benzies tried to jump me - I put up a fight but they got some stuff. Sorry.
+Well shit... that's not ideal.
+There's a powerful cartel in town, the <color\=#88CBFF>Benzies family.</color> I figured they'd eventually be a problem, but didn't think they'd find you this quickly...
+Looks like you're gonna need somewhere low key to stay for a while. Head over to the <color\=#88CBFF>motel</color> and ask about getting a room.
+After that, you'll be needing some new equipment. There's a hardware store just north-east of the motel. Grab a <color\=#88CBFF>grow tent, soil</color>, and <color\=#88CBFF>watering can.</color>
+There is a <color\=#88CBFF>map</color> on your phone. Press <color\=#88CBFF>M</color> to quickly open it.
+You're in a new town with no cash and no product. Get in contact with a distant relative and ask for some help.
+r:"^CURFEW ACTIVE\n UNTIL (\d+)AM$"
+I'd like to rent a room
+Great. It'll be <color\=#54E717>$75</color> for the week, ok?
+Thank you. You're in Room 1, closest to the office.
+Use TV
+Close curtains
+Save game
+Game saved!
+Open curtains
+GAME OVER!
+Return to menu
+Restart
+r:"10 potential customers"
+100 XP
+r:([0-9]+) / ([0-9]+) XP
+r:It is ([0-9]+)AM - go to sleep to progress to tomorrow
+r:Wait ([0-9]+)s
+Woah!
+Package at least 3x weed
+Order 1x OG Kush Seed from Albert Hoover
+Buy 1x watering can
+Buy 1x soil
+Buy 1x grow tent
+• Buy 1x soil
+• Buy 1x grow tent
+• Buy 1x watering can
+There are two types of currency: <color\=#46CB4F>cash</color> and <color\=#88CBFF>online balance</color>. Customers pay with cash, but most legal shops only accept card.
+Visit an <color\=#88CBFF>ATM</color> to deposit or withdraw cash.
+Hello there! What can I do for you?
+r:"^(\d+x)$"
+Buy 1x packaging station
+Open your phone and read your messages
+Motel Room (Owned)
+Television and a TV cabinet. Includes a video game console.
+Hey friend, you're new, right? Nice to see a fresh face in town.
+Buy 1x plant trimmers
+Buy 10x baggies
+Provide Benji with at least 10x Weed
+Whats up bro
+Hi dawg
+Evening
+'Sup
+Used to easily collect trash.
+I'm Dan, I run this here hardware store. What line of work are you in?
+You wanna try minding your own business?
+Drug dealer
+I work in agriculture
+Oh ain't that nice, I always fancied a bit of gardening myself. Here's some SpeedGrow on the house. Welcome to Hyland Point.
+Thanks
+Haha good one partner. Tell you what, take some SpeedGrow on the house - them 'Marijuana' plants will love it.
+Thanks...
+Oh sorry partner, didn't mean to pry. I'll let you be on your way...
+Much appreciated.
+Q
+Not enough space in output slot
+Rotate
+Place Item
+HYDROBRO
+Can't sleep before 6:00 PM
+r:"^(\d+) XP$"
+You're almost ready to go, but you're missing one key ingredient - <color\=#4CB0FF>weed seeds</color>.
+You'll need to speak to a supplier to get your hands on some seeds. I've passed your number onto <color\=#4CB0FF>Albert Hoover</color> - the local weed seed supplier.
+Send him a <color\=#4CB0FF>message</color> and request a <color\=#4CB0FF>dead drop</color>. I've vouched for you so you won't have to pay up front. Your order will go on your tab, which you can pay off in the future.
+Send Message
+Send me a message if you'd like to order some. Nelson has put in a good word for you, so I'll provide you a tab which you can pay off later.
+Hello, our mutual friend has asked me to help you acquire some Marijuana seeds.
+First, get a grain bag and a spore syringe. Take them both to a mushroom spawn station, where you can inject the spore syringe into the grain bag. This will produce shroom spawn.
+Once you've got your shroom spawn, take it to a mushroom bed that has been filled with mushroom substrate. Mix the spawn in to start the grow process.
+Mist your growing mushrooms with a spray bottle to keep them hydrated. You'll also need to keep them cool with an AC unit. After a little while, they'll be ready to harvest!
+Yeahhhh, more or less. Most of them are probably not completely non-illegal... what're you askin' for anywho?
+I want to pay off my debt
+I need to order a dead drop
+How do I grow shrooms?
+Grain Bag
+Bag of steriled grain with an injection port. Inject with mushroom spores to begin the cultivation process.
+Spore Syringe
+A syringe containing mushroom spores floating in a sterile liquid. Must be injected into a spawn bag to begin growing.
+Mushroom Substrate
+A big bag of smelly stuff that mushrooms love to grow in.
+Shroom Spawn
+Add mushroom spawn
+Use spray bottle for mushroom bed
+Mist the target area
+Break shroom spawn into small chunks
+Break chunks
+r:Mix the chunks into the soil (.*)\/(.*)
+r:Click and hold over mushrooms to harvest (.*)\/(.*)
+r:Assigned (.*)\/(.*)
+r:Assign to handler (.*)\/(.*)
+r:Assign to chemist (.*)\/(.*)
+r:Assign to cleaner (.*)\/(.*)
+r:Assign to botanist (.*)\/(.*)
+Assign to cleaner
+Assign to botanist
+Assign to handler
+Assign to chemist
+Place cash in the chemist's locker
+Place cash in the botanist's locker
+Place cash in the cleaner's locker
+Place cash in the handler's locker
+Must be filled with substrate
+A grain bag that has been inocculated with a spore syringe. Ready to be combined with mushroom substrate in a mushroom bed.
+Temperature must be below 15 °C
+Spray bottle empty
+Spray
+Shroom
+Cool
+Heat
+(Hold) Consume
+You're late. Our deadlines are not suggestions. You've got another 24 hours to deliver, and your payment is halved. Don't disappoint us.
+Calling off the agreement with the Benzies is irreversible.
+They will immediately become hostile.
+If you're not working with us, then you're against us. You're going to regret coming to this town...
+I haven't been assigned any trash cans
+You can use your management clipboards to assign trash cans to me.
+sr:Deal for the Benzies Family\\n<color\=green>\((\d+) days, (\d+) hour remaining\)
+sr:Deal for the Benzies Family\\n<color\=green>\((\d+) day, (\d+) hours remaining\)
+sr:Deal for the Benzies Family\\n<color\=green>\((\d+) day, (\d+) hour remaining\)
+sr:Deal for the Benzies Family\\n<color\=#F7B119>\((\d+) hours remaining\)
+sr:Deal for the Benzies Family\\n<color\=#F7B119>\((\d+) hour remaining\)
+sr:Deal for the Benzies Family\\n<color\=#FF5555>\(Overdue, (\d+) hours remaining\)</color>
+sr:Deal for the Benzies Family\\n<color\=#FF5555>\(Overdue, (\d+) hour remaining\)</color>
+(Optional) Message Thomas to call off the truce
+• (Optional) Message Thomas to call off the truce
+sr:"^• Deliver (.+) (.+) to Hyland Manor$"
+sr:"^Deliver (.+) (.+) to Hyland Manor$"
+View mailbox
+Hyland Manor Mailbox
+Insert requested product here
+sr:"We need (\d+x) (.+)\. You've got 3 days to get it to us. Payment is \$(\d{1,3}(?:,\d{3})*)."
+Drop off at Hyland Manor. Don't be late.
+We're not working together any more - our agreement is off.
+HEY! I'm really in need right now. Please tell me you've got something I can buy..?
+Cancel
+Insufficient online balance
+You can pay off your debt by placing cash in my stash. It's behind Dan's Hardware.

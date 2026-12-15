@@ -1,0 +1,169 @@
+1|Anthracite
+2|Gris foncé
+3|Gris clair
+4|Rouge terne
+5|Bob
+6|T-shirt col en V
+7|Chemise boutonnée (manches retroussées)
+8|Col en V
+9|T-shirt avec un col en forme de V.
+10|Gilet $1
+11|Torse au chaud, bras au frais.
+12|T-shirt $1
+13|C'est un t-shirt.
+14|=
+15|Gilet tactique $1
+16|Un gilet qui a l'air bien costaud. Par contre, il arrête pas vraiment les balles.
+17|=
+18|Lunettes Speed Dealer $1
+19|Des lunettes louches pour des gens louches.
+20|Baskets $1
+21|Des baskets à lacets.
+22|=
+23|Petites lunettes rondes $1
+24|Pour quand tu veux utiliser que 20 % de ta vue.
+25|Jupe $1
+26|Du tissu en forme de tube.
+27|C'est stylé ET pratique !
+28|Sandales $1
+29|Des chaussures très stylées et polyvalentes.
+30|=
+31|Lunettes à monture rectangulaire $1
+32|Des lunettes à monture rectangulaire.
+33|=
+34|Chapeau pork pie $1
+35|Indispensable pour tout futur parrain.
+36|Salopette $1
+37|Un pantalon qui monte jusqu'aux épaules.
+38|=
+39|Jupe longue $1
+40|Du long tissu en forme de tube. Un vêtement vraiment osé si t'es mormon.
+41|=
+42|Lunettes de soleil Legend $1
+43|Des lunettes de soleil que seules les légendes peuvent porter.
+44|Short en jean $1
+45|Short en jean
+46|Une abomination abjecte.
+47|Jean $1
+48|Le pantalon classique.
+49|Gants $1
+50|Des gants.
+51|Ballerines $1
+52|Des ballerines, portées surtout par les femmes, mais un homme peut aussi les porter.
+53|=
+54|Casquette plate $1
+55|Une casquette sur laquelle quelqu'un a roulé.
+56|=
+57|Chemise en flanelle $1
+58|La chemise préférée des critiques musicaux d'internet.
+59|=
+60|Mitaines $1
+61|Des gants sans doigts.
+62|=
+63|Chaussures de ville $1
+64|Des chaussures de ville bien brillantes et classes.
+65|=
+66|Chapeau de cow-boy $1
+67|Un chapeau de cow-boy, yeehaw.
+68|=
+69|Rangers $1
+70|De gros godillots bien costauds.
+71|=
+72|Veste à col $1
+73|Une veste au col relevé.
+74|=
+75|Toque de chef $1
+76|Le couvre-chef traditionnel du chef. Parfait pour y planquer un rongeur.
+77|=
+78|Pantalon cargo $1
+79|Pantalon cargo avec plein de poches (décoratives).
+80|Casquette $1
+81|Casquette classique et intemporelle.
+82|=
+83|Chemise boutonnée (manches retroussées) $1
+84|Une chemise boutonnée aux manches retroussées pour de bon.
+85|=
+86|Chemise boutonnée $1
+87|Un choix raffiné pour couvrir ton corps dégueulasse.
+88|=
+89|Bob $1
+90|Ressemble pas vraiment à un seau.
+91|Blazer $1
+92|Blazer/veste de sport/costard, qui connaît la différence ?
+93|Ceinture $1
+94|Très pratique pour tenir ton pantalon.
+95|Tablier $1
+96|Tablier.
+97|Cœur
+98|Toile d'araignée
+99|Weed
+100|Paix
+101|Alien
+102|Épée
+103|Oiseau
+104|Œuf
+105|Tête de mort
+106|Larme
+107|Croix sur le front
+108|Tribal
+109|$1, derrière Thompson Construction & Demo
+110|$1, derrière la pizzeria Sauerkraut Supreme
+111|$1, terrain de basket
+112|$1, derrière Taco Ticklers
+113|$1, à côté du barbier
+114|$1, à côté du Bud's Bar
+115|$1, devant le motel
+116|$1, derrière Hyland Range
+117|$1, conteneurs près de Sauerkraut Supreme
+118|$1, front de mer nord
+119|$1, sous le pont ouest
+120|$1, derrière le Gas-Mart ouest
+121|$1, chantier
+122|$1, à côté de la statue du parc ouest
+123|$1, derrière le chantier
+124|$1, kiosque
+125|$1, derrière la banque
+126|$1, ruelle derrière Top Tattoo
+127|$1, bâtiment gris des docks
+128|$1, derrière la caserne
+129|$1, quai ouest
+130|$1, derrière le cabinet médical
+131|$1, devant l'appart n° 2 de l'immeuble marron
+132|$1, ruelle derrière l'épicerie
+133|$1, sur le mur extérieur est de Taco Ticklers
+134|$1, sur le quai ouest
+135|$1, sur le quai à l'ouest de l'entrepôt
+136|$1, derrière le garage auto
+137|$1, passerelle sud
+138|$1, mur extérieur de Taco Ticklers
+139|$1, derrière Randy's Bait & Tackle
+140|$1, derrière le diner
+141|$1, entrepôt en briques des docks
+142|$1, derrière l'accueil du motel
+143|$1, à côté du centre médical
+144|$1, cimetière
+145|$1, à côté du parking
+146|$1, quai près du restaurant français
+147|$1, derrière les conteneurs des docks
+148|$1, derrière Ray's Realty
+149|$1, derrière Thrifty Threads
+150|$1, parc résidentiel
+151|$1, derrière la maison verte
+152|$1, derrière le casino
+153|$1, derrière le casino
+154|$1, ruelle à côté de HAM Legal Services
+155|$1, derrière le bureau de poste
+156|$1, derrière le concessionnaire
+157|$1, à côté du tribunal
+158|$1, derrière Handy Hank's
+159|$1, canal central
+160|$1, dans le parking à côté du casino
+161|$1, à côté du camping-car détruit
+162|$1, au parc résidentiel
+163|$1, dans la ruelle à côté de HAM Legal Services
+164|$1, devant l'entrepôt en briques des docks
+165|$1Docks, devant l'entrepôt en briques des docks
+166|$1, au bâtiment gris des docks
+167|$1, dans la ruelle derrière l'épicerie
+168|$1, dans la ruelle derrière l'épicerie
+169|$1, à Downtown, derrière le diner.

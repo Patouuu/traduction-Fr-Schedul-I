@@ -1,0 +1,300 @@
+1|Produit
+2|Agriculture
+3|FERMER
+4|Merci d'avoir joué !
+5|Type de rapport
+6|Insérer un ingrédient
+7|Chaudron
+8|jeu complet sur Steam.\n
+9|Commandes console
+10|Prends le sécateur sur l'étagère et récolte le plant de weed arrivé à maturité
+11|Le multijoueur est en bêta, il peut y avoir des bugs.
+12|Nom du PNJ
+13|Valeur marchande : $1 $
+14|Accélérer la fouille
+15|Faire les poches
+16|Ignorer
+17|Ingrédient
+18|• Plus de drogues et d'ingrédients\n• Plus de 8 propriétés à acheter\n• Des employés (chimistes, botanistes, etc.)\n• Armes à feu et armes de mêlée\n• Accès à toute la carte\n• Véhicules\n• Commerces à acheter\n• Blanchiment d'argent\n• Plus de 60 PNJ/clients\n• Équipement et outils améliorés\n• Personnalisation complète du perso\n• Et plein d'autres trucs !
+19|Arrêter la flèche
+20|Femme
+21|Laisse tomber
+22|Oncle Nelson
+23|Nom de l'objet
+24|PAUSE
+25|Insérer \nla weed
+26|Séchoir
+27|Gérer le séchoir
+28|Qualité visée
+29|Station de mélange
+30|Des infos système de base seront envoyées avec ton rapport.
+31|Joindre une capture d'écran ?
+32|Dormir
+33|E-mail (facultatif)
+34|Arrête la flèche dans la zone verte pour débloquer l'objet
+35|Emballage
+36|Ajoute les ingrédients puis choisis une recette
+37|CONSOLE >
+38|Voir les commandes
+39|Couleur des yeux
+40|Couleur de peau
+41|Couleur des cheveux
+42|Homme
+43|Clique et maintiens sur les objets pour les planquer
+44|Prénom\nNom
+45|Outils
+46|TERMINÉ
+47|Partie sauvegardée !
+48|Pot en tissu tissé main bien classe qui garde les racines aérées. Accélère la pousse de 15 %, mais augmente aussi la perte d'humidité de 30 %
+49|Sexe
+50|Commande/Exemple d'utilisation
+51|Charger dans le véhicule
+52|Reprendre
+53|Feuilles de coca
+54|Console
+55|NIVEAU SUPÉRIEUR !
+56|Quantité
+57|Essence
+58|=
+59|EMBALLER
+60|Mets la tête/feuille dans l'entrée et appuie sur « Sécher »\n
+61|=
+62|Quincaillerie
+63|Description
+64|Acheter
+65|Envoyer
+66|Gains du joueur
+67|ARRÊTÉ
+68|Tout déplacer
+69|Bas
+70|Couvre-chef
+71|Haut
+72|Détails du visage
+73|Cheveux
+74|Chaussures
+75|Insérer \nl'additif
+76|Se débloque au rang Rat des rues II
+77|Fouille corporelle
+78|Épaisseur des sourcils
+79|Position de la paupière supérieure
+80|Intensité des détails du visage
+81|Dilatation des pupilles
+82|Angle des sourcils
+83|Position de la paupière inférieure
+84|Taille des sourcils
+85|Poids
+86|SÉCHER
+87|$1 h $2 min avant le palier suivant
+88|$1 min avant le palier suivant
+89|Je suis coincé
+90|Panier
+91|TERMINUS
+92|Réveil à
+93|Signaler un bug/Avis
+94|Four de labo
+95|Envoyer l'avis
+96|Jeu
+97|$1 % de chances de réussite
+98|XP gagnée
+99|Résumé
+100|Requis
+101|T'es sûr ?
+102|Sous-titre
+103|Insère le produit et l'ingrédient à mélanger
+104|Seul l'hôte peut modifier les paramètres de la partie
+105|Rangement
+106|Déplacement rapide
+107|Plafond de dépôt hebdo
+108|Salut, joueur
+109|Distributeur
+110|Liquide
+111|Aucun
+112|Pantalon cargo
+113|Bouc
+114|Neutre
+115|Léger sourire
+116|Moue
+117|Baskets
+118|Chaussures de ville
+119|Sandales
+120|Chaussures de rando
+121|Coupe rase
+122|Coupe au bol
+123|En pointe
+124|Dégarni
+125|Carré décoiffé
+126|Chignon bas
+127|Carré à frange
+128|Longs bouclés
+129|Rides
+130|Taches de rousseur
+131|Casquette
+132|T-shirt
+133|Chemise
+134|Col en V
+135|Chemise en flanelle
+136|Qu'est-ce que tu veux faire ?
+137|Solde en ligne
+138|DÉPOSER
+139|Meth liquide
+140|RETIRER
+141|MESSAGE
+142|Bon bah, casse-toi.
+143|Pot en plastique
+144|Bac à champignons
+145|Bac de jardin carré. Parfait pour faire pousser des champignons.
+146|Station d'inoculation
+147|Fournit un environnement stérile pour inoculer des sacs de grains avec des seringues de spores.
+148|Ajouter au panier
+149|Terreau
+150|Doit être rempli de terreau
+151|Engrais
+152|Speed Grow
+153|PGR
+154|Tente de culture
+155|Support suspendu
+156|Le support suspendu porte déjà un autre objet
+157|Pas assez de place dans l'inventaire
+158|Lampe de culture halogène
+159|Lampe de culture LED
+160|Arrosoir
+161|Vaporisateur
+162|Table en plastique
+163|Petite armoire de rangement
+164|Armoire de rangement moyenne
+165|Grande armoire de rangement
+166|Énorme armoire de rangement
+167|Casier
+168|Petite armoire métallique avec 6 emplacements.
+169|Armoire métallique moyenne avec 8 emplacements.
+170|Grande armoire métallique avec 12 emplacements.
+171|Énorme armoire métallique avec 20 emplacements.
+172|Sécateur
+173|Sachet
+174|Bocal
+175|Station d'emballage
+176|Lit
+177|Messages
+178|Survole une tâche pour voir les détails
+179|Détails de la tâche
+180|Tâches
+181|Recette
+182|Choisir une graine
+183|Nom
+184|Demander un point de dépôt
+185|Total de la commande
+186|Limite de commande
+187|Dette
+188|Passer commande
+189|Le client reçoit
+190|Tu reçois
+191|Prix correct : $1 $
+192|Envoyer
+193|Gestion des produits
+194|Choisis un produit pour voir les détails
+195|Prix demandé
+196|Conseillé : $1 $
+197|Mettre en vente ?
+198|Addiction
+199|Préférés
+200|Méthamphétamine
+201|Cocaïne
+202|=
+203|=
+204|=
+205|Docks
+206|=
+207|=
+208|=
+209|=
+210|=
+211|DOCKS
+212|=
+213|=
+214|Client
+215|Relation
+216|Amical
+217|Addiction
+218|Exigences
+219|Effets préférés
+220|Parking
+221|Casino
+222|=
+223|=
+224|=
+225|=
+226|=
+227|=
+228|=
+229|Commissariat de Hyland
+230|Banque de Hyland
+231|Caserne des pompiers
+232|Église
+233|=
+234|Tribunal
+235|=
+236|=
+237|Bureau \nde poste
+238|=
+239|Station de lavage
+240|=
+241|Manoir de Hyland
+242|Entrepôt \ndes docks
+243|=
+244|Parc de Suburbia
+245|=
+246|Restaurant \nchinois
+247|Motel
+248|=
+249|=
+250|Skatepark
+251|=
+252|Laverie
+253|=
+254|Barbier
+255|Prêteur sur gages
+256|Magasin \nd'alcool
+257|=
+258|Centre\ncommunautaire
+259|=
+260|=
+261|Pharmacie
+262|Salle d'arcade
+263|Terrain de\nbasket
+264|=
+265|Gestion des dealers
+266|=
+267|Part
+268|Inventaire
+269|Clients assignés ($1)
+270|Assigner un client
+271|Nom du client
+272|Livraisons
+273|Fournitures générales (légales)
+274|Total des articles
+275|Frais de livraison
+276|Destination
+277|Bungalow
+278|Quai de chargement
+279|Note
+280|Gas-Mart (Ouest)
+281|Ingrédients et emballages
+282|Gas-Mart (Centre)
+283|=
+284|Fournitures illégales générales
+285|Graines de weed
+286|Commande envoyée
+287|Livraisons en cours
+288|Aucune livraison en cours
+289|Contacts
+290|On boucle tout
+291|La tournée
+292|Limite d'articles
+293|BESOIN D'EAU
+294|Version du jeu incompatible
+295|Fermer
+296|Essence pourrie
+297|Essence sexy
+298|Essence normale
+299|Méga essence
+300|Client potentiel\n$1

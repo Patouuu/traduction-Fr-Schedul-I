@@ -1,0 +1,300 @@
+Can I come in?
+Reach the rank of <color\=#4CB0FF>Hoodlum V</color> to access this area.
+Who the hell are you? Get lost.
+Unpackaged items won't fit!
+Alleyway behind Slop Shop
+In the alleyway behind Slop Shop (the diner)
+The alleyway behind Slop Shop (the diner)
+Oooh yeah not bad! I'll text you
+DROP
+Item won't fit in inventory
+Insert soil
+Dispense soil
+Use Packaging Station Mk II
+Insert product into packaging
+Rotate Conveyor
+Drop Product
+Oh yeah, boss man told me about you. You can come in, but you'll have to wait until 6PM.
+A potent classic with intense sedating and euphoric effects.
+• Talk to the merchant
+• Talk to the fixer
+• Talk to the arms dealer
+Talk to the merchant
+Talk to the fixer
+Talk to the arms dealer
+Vibin' on the 'Cybin
+• Purchase a grain bag from Fungal Phil
+• Purchase a spore syringe from Fungal Phil
+• Purchase a mushroom spawn station from Oscar
+Use the mushroom spawn station to inocculate a grain bag
+Harvest the shrooms once fully grown
+Use
+Mix the shroom spawn into a mushroom bed
+Insert grain bag + spore syringe into slots
+I haven't had my fix in too long, I really need something right now bro. You got anything I can buy??
+Big ol' cast iron skillet. Great for cooking and beating the shit out of people (but not at the same time).
+Howdy, I'm Marco. If you're looking for a fresh paint job, or need your car towed, I'm the fella for the job.
+Enter price...
+What do you have for sale?
+Hey there, I'm Ray - Hyland Point's best real estate agent. Come talk to me if you're looking to purchase something.
+You can see all the available listings on the whiteboard to your left.
+If you want to drive through here, I'll need to search your vehicle.
+You need to park your car nearby for me to search it.
+I'm feining for something! You got anything I can buy??
+I haven't had my fix in too long, I really need something right now. You got anything I can buy??
+Howdy, buddy. You need somethin'?
+I'd like to sell something
+Insert items for appraisal (legal items only)
+Let me think...
+r:"How does \$(\d{1,3}(?:,\d{3})*) sound?"
+r:"I can give you \$(\d{1,3}(?:,\d{3})*)"
+Lemme think...
+r:"How's \$(\d{1,3}(?:,\d{3})*)?"
+r:"I can do \$(\d{1,3}(?:,\d{3})*). We got a deal?"
+r:"How 'bout \$(\d{1,3}(?:,\d{3})*)?"
+Deal. See ya next time buddy.
+r:"Let's call it \$(\d{1,3}(?:,\d{3})*). Deal?"
+Mick's Temper
+ACCEPT
+COUNTER
+Accept the offer or counter
+Aight, you got a deal
+That's a negative, partner.
+Quit wasting my time!
+I'm done with you. No deal.
+MICK DOESN'T WANT TO DO BUSINESS WITH YOU RIGHT NOW.
+Good day, what might I be able to do for you?
+Wooden Sign
+Metal Sign
+Wall-Mounted Shelf
+Coffre-fort
+Antique Wall Lamp
+Modern Wall Lamp
+Grandfather Clock
+Ol Man Jimmy's
+Château La Peepee
+Silver Watch
+Gold Watch
+Silver Chain
+Gold Chain
+Gold Bar
+Artwork (Beach Day)
+Artwork (Menace)
+Artwork (Offer)
+Artwork (Lines)
+Artwork (Rapscallion)
+Artwork (Millie)
+Golden Toilet
+Toilet (Pre-owned)
+1 of 1
+Your Message Here
+Out of stock
+A wall-mounted wooden sign that you can write on.
+A wall-mounted metal sign that you can write on.
+A 2-tier wall-mounted shelf which you can place items on.
+A big metal safe to store all your fancy stuff in.
+An antique lamp that can be placed on walls. Can't be used to grow plants, but it's great for seeing stuff.
+A minimalist lamp that can be placed on walls. Can't be used to grow plants, but it's great for seeing stuff.
+Antique grandfather clock made of walnut wood and trimmed with gold.
+Aged Tennessee Whisky of the finest quality.
+Extremely rare Château La Peepee 1969 Cabernet Sauvignon.
+Fancy French Champagne in a gold-plated bottle.
+Solid silver wrist watch to tastefully display your mild affluence.
+Solid gold wrist watch to tastefully display your wealth.
+Absolute necessity for a budget baller.
+Absolute necessity for a baller.
+A bar of solid gold. Extremely heavy and valuable.
+A fun day at the beach for everyone.
+Some people just can't be reasoned with...
+It's always nice to help a friend in need.
+What does it all mean?
+This guy seems enthusiastic.
+A very good girl.
+Gold-plated toilet for the most discerning shitter.
+A ceramic toilet for disposing of waste matter.
+Huh!?
+Hiya there, can I help you with something?
+I'd like to browse your stock
+Thank you!
+Order won't fit in inventory
+Apply PGR
+r:Cover soil with PGR (.*)
+Already contains PGR
+Apply Speed Grow
+r:Cover soil with Speed Grow (.*)
+Already contains Speed Grow
+Apply Fertilizer
+r:Cover soil with Fertilizer (.*)
+Already contains Fertilizer
+Only open after 6PM
+View Cart (3 items)
+Does not match type requirement
+Supplier Meeting
+Yes?
+Alright fine
+Hey!
+Mix Already Exists
+You are providing more items than required.
+Skate park
+What's your problem?
+Owww...
+Stand still - you're under arrest.
+Cheers dog
+Come on come on!
+Yes!!!
+Inventory full
+(Hold) Dump Contents
+The deal is off. This is not what I wanted.
+Nope man
+r:Pick up $(\d{1,3}(?:,\d{3})*)
+Pick up Cuke
+Oh no!
+Yikes!
+The hell bro?
+Mornin` dude
+Not interested, sorry
+Brown apartment block
+Behind auto shop
+What the hell?
+What!?
+Shit!
+Holy hell!
+Ouch!
+Damn!
+Goddamn!
+Get away!
+Crap!
+Oof!
+Holy shit!
+Dude!
+Woah man...
+Thanks, we're done.
+The hell?
+Bro...
+Not again...
+Drag 20x product into input slots
+r:"^Insert <color\=#FFC73D>(\d+x)</color> coca leaves and <color\=#FFC73D>(\d+x)</color> gasoline$"
+Use Cauldron
+Use Brick Press
+You're welcome friend. If you need special equipment or supplies, Oscar has what you need.
+You've reached your ATM daily deposit limit. If you want to convert more cash to online balance, you'll need to start laundering cash through a business.
+INVENTORY FULL
+Classic double-kick popsicle skateboard. Use it to get around faster than on-foot.
+Cruiser skateboard designed for high-speed, straight line motion. Not particularly agile.
+Tasteful gold-plated skateboard. High top speed but slow acceleration.
+r:"<color\=#16F01C>$(\d{1,3}(?:,\d{3})*)</color> Laundered"
+r:"<color\=#16F01C>\$(\d{1,3}(?:,\d{3})*)</color> Laundered"
+sr:"^Select items to order from (.+)$"
+Thanks. By the way, my friend Shirley can hook you up with pseudo. I've passed your number on to her.
+You can now order <color\=#88CBFF>pseudo</color> from Shirley. Pseudo is the main precursor ingredient for <color\=#88CBFF>methamphetamine</color>.
+Heyo, I'm Shirley. I work in the pharmaceutical business, and heard you got a nasty cough...
+If you're in need of some pseudo, I'm your gal. Send me a message and we'll figure something out
+Hey, I'm Sal. You need Coca seeds? You speak to me.
+Send me a message if you want to order a drop.
+You can pay off your debt by placing cash in my stash. It's on the west face of the warehouse.
+You can pay off your debt by placing cash in my stash. It's behind the Church.
+You can pay off your debt by placing cash in my stash. It's behind the downtown Gas-Mart.
+If you're wanting to get into the art of cultivating magic mushrooms, you're in luck!
+Spores, grain bags, substrate - you need it, just let me know.
+Shirley Watts's Stash
+Salvador Moreno's Stash
+r:"^You owe Salvador Moreno <color\=#54E717>$(\d{1,3}(?:,\d{3})*)</color>. Insert cash and exit stash to pay off your debt$"
+View Salvador Moreno's stash
+View Shirley Watts's stash
+COOK
+Ready to begin cooking
+Open oven door
+Pour liquid into tray
+Close oven door
+Start oven
+Place items onto tray
+Ready to collect product
+Use hammer to break up the product
+COLLECT
+Use Mixing Station Mk2
+Use Lab Oven
+Use Chemistry Station
+Place cookable item in ingredient slot
+Access coffee table
+Unlock this supplier by reaching 'friendly' with one of their connections.
+Damn, that's pretty nice. You'll hear from me soon
+How's it goin' my man?
+I'd like to get a tattoo
+Post Office (Owned)
+Nevermind!
+TOO LONG!! Nevermind
+My vehicle is stuck
+Thanks buddy
+Alright then, I've moved it just outside. Try not to do that again...
+Damn it fine. What time?
+Hold on
+One moment please
+Wait! You're under arrest
+What's wrong with you?
+Are you blind??
+Aim
+Cock/Fire
+assault with a deadly weapon
+discharge of a firearm in a public place
+Revolver Cylinder
+Cheapass 6-shot revolver probably made by communists in the 70s. Needs to be manually cocked before each shot.
+Big sharp machete.
+Contains 6 rounds for the Revolver.
+Oscar says thanks
+STOP
+r:"^([0-9]+) mins left$"
+7-round magazine for the M1911 handgun.
+r:"^Drag (\d+x) product into input slots
+r:"^\$([0-9]+)M$"
+r:"^\$([0-9]+)K$"
+Combine ingredients in beaker
+r:Stir mixture (.*)
+Lower boiling flask
+Pour mixture into boiling flask
+Raise boiling flask above burner
+r:Start burner (.*)
+Cooking in progress...
+We Need To Cook
+Unfavourable Agreements
+Read the message from the unknown contact
+Meet the stranger at the parking lot next to Taco Ticklers
+You wanted to meet?
+Ah, it's you... I'm Thomas. I believe we share a similar line of work.
+I'd like to apologise for the minor altercation we had earlier involving your RV. We have a rather successful operation here in Hyland Point, and we're not keen on sharing the market.
+Go ahead
+However, I'd like to extend an offer. You will sell us product on an ongoing basis; 2-3 times per week. Large quantities and wholesale prices.
+Additionally, you will refrain from dealing with customers outside of Northtown and Westville. The rest of Hyland Point is our territory - end of story.
+What's in it for me?
+In return, we will not blow up any more of your property, and will not harass you in any way. You're free to continue operating in your corner of the market, as long as you uphold your end of the deal.
+How much will you pay me?
+Certainly not market prices - that's for sure. About half of what you'd usually get. We've got to make money somehow, don't we?
+Anything else?
+How much product do you need?
+10-15g a few times a week. Once we know you're reliable, the quantity will increase.
+[AGREE TO DEAL]
+Good choice. You keep that product coming, stay out of our territory, and we'll get along just fine. You'll be hearing from us soon.
+And by the way, step out of line in any way, and you're done for. Take care...
+[REFUSE DEAL]
+Maybe I wasn't clear - you WILL be working with us. And if you don't, we're going to make your life very, very difficult. Is that clear?
+Fine, you've got a deal.
+Crystal clear. Now piss off.
+Very well - see you around...
+I have a business proposition I would like to discuss with you. Meet me at the parking lot next to Taco Ticklers. I'll be in the black SUV.
+You're not going to get too far if you're only pushing weed. Time to move onto something a bit harder.
+Oscar will sell everything you need to make meth, with the exception of <color\=#4CB0FF>pseudo</color>. For that, you're gonna need to hook yourself up with a supplier.
+I don't know any pseudo suppliers, so you're on your own for this one. There ought to be someone in <color\=#4CB0FF>Westville</color> that can get you what you need.
+Open up your contacts app and look for a supplier in Westville. Keep unlocking customers in that region, and you'll get their attention in no time.
+• Unlock the pseudo supplier in Westville (see contacts app for more info)
+• Purchase a chemistry station from Oscar
+• Purchase a lab oven from Oscar
+• Message Shirley about buying some pseudo
+• Purchase phosphorus from Oscar
+• Purchase acid from Oscar
+Unlock the pseudo supplier in Westville (see contacts app for more info)
+Purchase a chemistry station from Oscar
+Message Shirley about buying some pseudo
+Purchase phosphorus from Oscar
+Purchase acid from Oscar
+No, not right now
+Thanks for shopping with Oscar
+Hey there

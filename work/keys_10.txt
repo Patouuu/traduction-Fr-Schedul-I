@@ -1,0 +1,300 @@
+No thanks bro
+You've been a good customer - I'll start doing in-person meetings with you now if you want to buy larger quantities.
+Send me a message when you want to meet.
+If you're looking to get real serious, I can deliver seeds straight to any of your properties. Just use your deliveries app to place an order, and I'll get it to you in no time.
+Heyo - if you're looking to streamline, I'm now doing deliveries. Use your deliveries app to place an order and I'll get it to you ASAP.
+Goddamn, that's nice!! I'll message you later
+Greetings. You can now get your supplies delivered directly to your properties. Use the deliveries app on your phone to place an order.
+Select a destination
+Selected destination has no loading docks
+Nah, not for me dog
+I don't think so...
+Not interested
+SAMPLE ALREADY OFFERED TODAY
+Ew, no.
+One moment bro...
+Not yet
+Mornin' dude
+Heyo
+Argh! That's nasty
+Ok...
+Come on, I need it now!
+Ready yet??
+Ready??
+Please tell me you're ready...
+Goddammit!!
+Piss off!
+Oh shit!
+Stop!
+Thanks. Hey, I know a guy called Salvador who can hook you up with coca seeds. I've given your number to him.
+You can now order <color\=#88CBFF>coca seeds</color> from Salvador. Coca plants yield <color\=#88CBFF>coca leaves</color>, which are the main precursor ingredient for <color\=#88CBFF>cocaine</color>.
+r:Click and hold over leaves to harvest (.)/(.)
+r:Click leaves to harvest (.)/(.)
+Good doin' business
+Use Drying Rack
+Combine leaves and gasoline in cauldron
+Start cauldron
+Powerful stimulant commonly snorted for a euphoric but short-lived high.
+r:Pour product into mould (.)/(.)
+Rotate handle quickly to press product
+Hold still - you are under arrest!
+No Recipe Specified
+Pretty good. I'll message you soon
+Cheers. My friend Molly Presley is a dealer and might be able to help you move your stuff. You should go speak to them.
+Baseball Bat
+Pump Shotgun
+Short-barrel pump shotgun. Deadly at close range.
+Shotgun Shell
+A single 12-gauge shotgun shell.
+In use by workers
+Hey! I really need some of your stuff right now... you got anything?
+Hey, you've been great to work with so I'm willing to start doing in-person meetings with you. At a meeting, you buy as much pseudo as you can carry - no more order limits.
+Just send me a text if you'd like to meet.
+r:"Owned Vehicle\n(.+)$"
+Bin is full
+No issues.
+I'll be done shortly
+sr:"(.+) Trunk$"
+Stay here while I search your vehicle
+Oh yeah, boss man told me about you. Come in.
+Melee weapons - blunt and sharp, and of course, firearms. Ammo too. I get more stuff in stock every now and then.
+Are these weapons legal?
+Yeahhhh, more or less. Most of them are probably not completely non-illegal… what're you asking' for anywho?
+sr:"That'll be <color\=#54E717>$(\d{1,3}(?:,\d{3}))</color> for the (.+). We got a deal, partner?"
+I'm looking for some weaponry.
+Evenin' partner, what can I do you for?
+Good idea my friend. What are you after?
+Ammo
+Ranged
+Melee
+Fat Cum
+Machete
+Frying Pan
+Here's the ranged weapons, let me know what tickles your fancy.
+M1911
+M1911 handgun. A true American classic.
+Revolver
+Here's my range of ammo, what sort do you need?
+M1911 Magazine
+Revolver Ammo
+Howdy buddy. If you’re looking for protection, you’ve come to the right place.
+What do you sell?
+Here's my selection of melee weapons, let me know what catches your eye.
+sr:"^That'll be <color\=#54E717>$(\d{1,3}(?:,\d{3}))</color> for the (.+). We got a deal, partner?"
+Alright then. You know where to find me if you change your mind.
+Thank you partner.
+Hello there, you smell nice...
+Piss off
+Hehe nothing... just Oscar being friendly. If you need special equipment or supplies, Oscar has what you need.
+What sort of stuff do you sell?
+Oscar sells special equipment and supplies.
+Yeah okay thanks...
+Evenin' there, what can I do for ya?
+A common ingredient used in a chemistry station.
+Common chemical ingredient in powder form. Used in matches and meth.
+A special metal pot with moisture-preserving functionality. Soil will lose moisture 40% slower.
+General-purpose chemistry station used for mixing and cooking.
+Special-purpose laboratory oven for cooking/drying out substances.
+Hang up organic items (weed, coca leaves) here to improve their quality.
+Industrial brick press used to squish stuff into bricks.
+Industrial cauldron used for boiling a lot of stuff at once.
+An upgraded model of the mixing station with automatic ingredient insertion, and faster mix times.
+Fancy hand woven fabric pot that keeps roots ventilated. Boosts plant growth speed by 15%, but also increases moisture drain by 30%.
+Very fancy full-spectrum grow light. Stimulates plant growth 30% faster than halogen. Must be placed on a suspension rack.
+Open safe
+Safe
+You the new guy in town?
+Probably
+Haha very cute. I’m Manny. I’m the local fixer. You looking to hire workers, you talk to me.
+How much does it cost to hire someone?
+Depends on what sort of talent you need. Cleaners and Packagers are pretty cheap, Botanists a bit more, and Chemists are the most expensive.
+Evening. What do you need?
+Nothing
+I want to hire an employee
+I can help you with that. What sort of employee are you looking for?
+Cleaner (picking up trash, emptying trash cans)
+Botanist (planting, plant maintenance, harvesting)
+Handler (packaging, moving items)
+Chemist (chemistry station, lab oven, cauldron, mixing station)
+Where do you want them? Keep in mind you'll have to provide a bed for this employee.
+sr:"^That'll be a <color\=#54E717>$(\d{1,3}(?:,\d{3})?)</color> signing free, and the employee's daily wage will be <color\=#54E717>$(\d{1,3}(?:,\d{3}))</color>.$"
+Cheers. I'll send your new employee over to your property now. I'm also giving you a clipboard, which you can use to manage your employees and equipment.
+Cheers. I'll send your new employee over to your property now.
+r:EMPLOYEE LIMIT REACHED (.*)\/(.*)
+Employees
+Cleaners
+• Pick up trash\n\n• Bag full trash \n  cans\n\n• Dispose of full \n  trash bags
+Handlers
+• Package product\n\n• Transport items\n  between stations,\n  storage racks,\n  loading bays, etc.
+Botanists
+• Sow seeds\n\n• Water plants\n\n• Apply additives\n\n• Harvest plants\n\n• Use drying racks
+Chemists
+• Use chemistry \n  stations\n\n• Use lab ovens\n\n• Use cauldrons\n\n• Use mixing stations
+Daily wage:
+That'll be a <color\=#54E717>$1,000</color> signing free, and the employee's daily wage will be <color\=#54E717>$200</color>.
+Where you do want them? Keep in mind you'll have to provide a bed for this employee.
+Good. I'm Manny. I'm the local fixer. You looking to hire workers, you talk to me.
+Management Clipboard
+Clipboard used to manage equipment and employees.
+Deselect All
+Select/Deselect
+Nothing selected
+Botanist
+Manage Botanist
+Assigned Pots
+Supplies
+Access locker
+Manage Storage
+Rename
+Assigned
+Learn how to manage botanists.
+Use the management clipboard to assign the botanist to a bed
+Use the management clipboard to assign the botanist to a locker
+Use the management clipboard to assign the cleaner to a locker
+Use the management clipboard to assign the chemist to a locker
+Use the management clipboard to assign the handler to a locker
+Assign a supplies source to the botanist
+Assign a pot or grow tent to the botanist
+Set the pot/grow tent destination.
+Place cash in the briefcase on the botanist's bed
+Learn how to manage chemists.
+Use the management clipboard to assign the chemist to a bed
+Learn how to manage cleaners.
+Use the management clipboard to assign the cleaner to a bed
+Assign a trash can to the cleaner
+Place cash in the briefcase on the cleaner's bed
+Learn how to manage packagers.
+Use the management clipboard to assign the packager to a bed
+Assign a packaging station to the packager.
+Place cash in the briefcase on the packager's bed
+r:Pots/Drying Racks (.*)
+Select
+Select Supplies Source
+Select an object or employee to manage it
+(Hold) Select Multiple
+Assign Pots/Drying Racks
+r:Assign Pots/Drying Racks (.*)
+Manage Packaging Station
+Manage Mixing Station
+Manage Pot
+r:Manage (\d+x) Packaging Station
+r:Manage (\d+x) Mixing Station
+r:Manage (\d+x) Pot
+Assign bed
+Open briefcase
+Briefcase
+r:"^Assigned to (.+)$"
+r:"^(.+)'s Briefcase$"
+r:"^(.+) will draw his daily wage of <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color> from this briefcase.$"
+r:"^(.+) will draw her daily wage of <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color> from this briefcase.$"
+r:"^(.+) will draw his daily wage of <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color> from this locker$"
+r:"^(.+) will draw her daily wage of <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color> from this locker$"
+r:"^(.+) Locker$"
+Any
+^Harvested product will be automatically moved to the destination by the assigned botanist
+Additive 3
+Additive 2
+Additive 1
+Seed
+Select destination
+^Output will be automatically moved to the destination by the assigned chemist
+^Mixing station must contain at least this many product/mixers before mixing starts
+Threshold
+^Output will be automatically moved to the destination by the assigned packager
+Cleaner
+Manage Cleaner
+Assigned Trash Cans
+r:Assigned Trash Cans (.*)\/(.*)
+Assign Trash Cans
+r:Assign Trash Cans (.*)\/(.*)
+Handler
+Manage Handler
+Assigned Packaging Stations
+Jesse Obama
+Add New
+Select a single instance to use this
+Multi-editing not supported
+Source
+To
+From
+Routes
+r:Assigned Stations (.*)\/(.*)
+Select source
+Assign Packaging Stations
+r:Assign Packaging Stations (.*)\/(.*)
+Manage Chemist
+Chemist
+Assigned Stations
+Assign Stations
+r:Assign Stations (.*)\/(.*)
+Your services are no longer required.
+Why aren't you working?
+I need to transfer you to another property
+Hi boss
+Sorry boss, I need to be assigned a bed before I can get to work.
+How do I assign your bed?
+Ok
+You can use your management clipboard for that.
+Oh okay... I'll finish my current task and leave after that. Are you sure you want me to stop working for you?
+Sorry boss, my shift ends at 4AM.
+Sorry boss, I haven't been paid to work today.
+How do I pay you?
+You can place cash in the briefcase on my bed.
+There is a pot ready for sowing, but I don't have any seeds for it.
+How can I fix this?
+Make sure I have the right seeds in my supplies stash.
+There's nothing for me to do right now.
+I need one of my assigned stations to have enough product and packaging to get to work.
+I haven't been assigned any stations.
+You can use your management clipboards to assign stations to me.
+Set the pot/grow tent destination
+I'd like to pawn something
+(White)
+(HotPink)
+(BrightPink)
+(Magenta)
+(Purple)
+(DeepPurple)
+(Navy)
+(DeepBlue)
+(Blue)
+(SkyBlue)
+(Cyan)
+(DarkGreen)
+(LightGreen)
+(Lime)
+(Yellow)
+(Beige)
+(Coral)
+(Brown)
+(Tan)
+(Orange)
+(Crimson)
+(Red)
+(LightRed)
+(Black)
+(Charcoal)
+(DarkGrey)
+(LightGrey)
+White
+HotPink
+BrightPink
+Magenta
+Purple
+DeepPurple
+Navy
+DeepBlue
+Blue
+SkyBlue
+Cyan
+DarkGreen
+LightGreen
+Lime
+Yellow
+Beige
+Coral
+Brown
+Tan
+Orange
+Crimson
+LightRed

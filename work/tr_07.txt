@@ -1,0 +1,300 @@
+1|Deviens « amical » avec Chloe, Ludwig ou Beth
+2|Attends que Benji conclue un deal
+3|Installe la station d'emballage dans la chambre du motel
+4|Mets le sac de terreau et la fiole de graines dans la poubelle de la chambre
+5|Achète un sac poubelle à la quincaillerie
+6|Mets le contenu de la poubelle dans le sac
+7|Débarrasse-toi du sac poubelle
+8|Dépose du liquide à un distributeur
+9|l'agent immobilier
+10|le gérant du concessionnaire
+11|le mécano
+12|Achète au moins un ingrédient de mélange
+13|Attends que le mélange soit terminé
+14|Crée une variété qui vaut au moins 60 $
+15|Installe la station de mélange
+16|Lance un nouveau mélange à la station de mélange
+17|Va au Gas-Mart
+18|Récupère le nouveau produit
+19|Achète une station de mélange à la quincaillerie
+20|le marchand d'armes
+21|l'arrangeur
+22|le marchand
+23|Trouve un moyen d'entrer dans l'entrepôt
+24|Installe la tente de culture et remplis-la de terreau
+25|Retourne à la chambre du motel
+26|Mets l'OG Kush en vente dans l'appli de gestion des produits
+27|Va à la quincaillerie
+28|Récupère le colis au point de dépôt
+29|Arrose le plant de weed
+30|Sème une graine de weed
+31|Récolte le plant de weed une fois arrivé à maturité
+32|Attends le colis au point de dépôt
+33|Débloque 10 clients $1/$2
+34|Mets 800 $ de côté pour une nouvelle propriété
+35|Déménage les tentes de culture et la station d'emballage dans la nouvelle chambre
+36|Mme Ming au restaurant chinois
+37|Achète la chambre au-dessus du restaurant chinois
+38|=
+39|Achète un commerce chez Ray's Realty
+40|Utilise la station de blanchiment pour lancer une nouvelle opération
+41|Attends la fin de l'opération de blanchiment
+42|Va à ton nouveau commerce
+43|Salut l'ami, bienvenue chez Hyland Auto. Viens me voir si t'as envie d'acquérir une de mes superbes bagnoles.
+44|Bienvenue chez Hyland Auto. Qu'est-ce que je peux faire pour toi ?
+45|Salut
+46|Je voudrais acheter un véhicule
+47|Fantastique ! Quel modèle t'intéresse ?
+48|La Cheetah
+49|La Hounddog
+50|La Dinkler
+51|La Bruiser
+52|La Veeper
+53|La Shitbox
+54|la Cheetah ?
+55|la Hounddog ?
+56|la Dinkler ?
+57|la Bruiser ?
+58|la Veeper ?
+59|la Shitbox ?
+60|=
+61|=
+62|=
+63|=
+64|=
+65|=
+66|Tu veux donc acheter $1
+67|Tu veux donc acheter le box de stockage ? Les paiements se font depuis ton solde en ligne.
+68|Un plaisir de faire affaire avec toi ! Ta nouvelle caisse t'attend dehors.
+69|En fait, laisse tomber.
+70|SOLDE INSUFFISANT
+71|Ah, d'accord. Je suis là si tu changes d'avis.
+72|Répondre au téléphone
+73|Bon sang, ça fait du bien d'entendre ta voix, mon grand ! On dirait que la chance a fini par tourner : les fédéraux m'ont mis au trou en attendant le procès. Content de savoir que t'as réussi à te tirer, au moins.
+74|Avant de m'installer à Serena Flats, je vivais à Hyland Point. C'est pas la ville la plus sympa du coin, mais y'a plein d'opportunités pour un dea-... quelqu'un dans ton domaine.
+75|Si je me souviens bien, j'ai planqué un peu de liquide là-bas. C'est pas grand-chose, mais ça suffira pour te remettre sur pied.
+76|Tu le trouveras planqué près de la <color=#88CBFF>fontaine de la mairie, dans le canal,</color> et <color=#88CBFF>derrière le supermarché</color>. Va le récupérer, retourne au camping-car, et on verra la suite.
+77|• Récupère la planque derrière le supermarché
+78|• Récupère la planque près de la fontaine
+79|• Récupère la planque près du canal
+80|Bouge pas pendant la fouille
+81|RAS.
+82|LA ZONE « $1 » DOIT ÊTRE DÉBLOQUÉE
+83|Voir le point de dépôt
+84|Point de dépôt
+85|Fontaine de la mairie
+86|Canal central
+87|Derrière le supermarché
+88|Voir le mot
+89|Ouvrir la zone de livraison
+90|Zone de livraison
+91|Utiliser la bombe de peinture
+92|Débloquer la zone suivante
+93|Influence du cartel à Westville
+94|Influence du cartel à Downtown
+95|Influence du cartel aux Docks
+96|Influence du cartel à Uptown
+97|Influence du cartel à Suburbia
+98|Influence des Benzies aux Docks
+99|Influence des Benzies à Downtown
+100|Influence des Benzies à Uptown
+101|Influence des Benzies à Suburbia
+102|Finir le boulot
+103|Eh ben, on dirait que t'as pas chômé ! T'as de l'influence dans presque tous les coins de Hyland Point. J'aurais pas fait mieux moi-même, mon grand. Bien joué.
+104|T'as fait bien mal aux Benzies, mais c'est pas encore réglé. Ils vont continuer à te faire chier tant qu'ils seront pas rayés de la carte.
+105|Thomas et ses derniers sbires se sont retranchés dans le manoir de Hyland. C'est une vieille baraque bien fortifiée, donc les attaquer de front, c'est du suicide. Heureusement, il y a peut-être un autre moyen...
+106|Il y a un vieux <color=#4CB0FF>tunnel d'évasion</color> qui part du manoir jusqu'à la falaise en dessous. Il est muré de l'intérieur, mais si t'arrives à y accéder, tu pourrais t'approcher d'eux sans qu'ils le sachent...
+107|À mon avis, faut leur rendre la monnaie de leur pièce. Si t'arrives à planquer une <color=#4CB0FF>bombe</color> dans ce tunnel... disons qu'ils poseront plus jamais de problème.
+108|Une bombe de cette taille, ça se trouve pas facilement. Va te renseigner à la <color=#4CB0FF>Koyama Chemical Company</color> et vois si quelqu'un peut te refiler des explosifs bruts en douce. Ensuite, <color=#4CB0FF>Stan</color>, le marchand d'armes, devrait pouvoir t'en faire une bombe utilisable.
+109|Faudra aussi entrer dans ce tunnel. <color=#4CB0FF>Sam</color>, le gars du coin qui fait du BTP et de la démolition, peut sûrement t'aider, si t'y mets le prix.
+110|C'est l'heure de sortir les poubelles. Bonne chance, mon grand.
+111|• Parle à Billy à l'usine chimique pour acheter des explosifs
+112|Parle à Billy à l'usine chimique pour acheter des explosifs
+113|• Demande à Sam de creuser un accès au tunnel sous le manoir de Hyland
+114|Demande à Sam de creuser un accès au tunnel sous le manoir de Hyland
+115|• Échange 20 doses de cocaïne contre du RDX avec Billy
+116|Échange 20 doses de cocaïne contre du RDX avec Billy
+117|• Attends que Sam creuse l'accès au tunnel
+118|Attends que Sam creuse l'accès au tunnel
+119|En théorie, si quelqu'un avait besoin d'explosifs, tu pourrais l'aider ?
+120|Hmmm... Je crois qu'il y a du <color=#FF6666>RDX</color> à l'usine. Ça ferait clairement l'affaire.
+121|Mais il te faudrait une sacrée paperasse pour mettre la main dessus. À moins qu'on s'arrange autrement...
+122|Disons <color=#76C9FF>20 grammes de poudre blanche</color>. Pure, sans additifs ni conneries. Tu me ramènes ça, et t'auras ton RDX.
+123|Je vais y réfléchir
+124|J'ai besoin d'accéder au tunnel sous le manoir de Hyland
+125|Je peux faire ça, mais creuser des trous chez les autres, c'est pas vraiment légal. Ce genre de boulot va te coûter cher.
+126|Disons <color=#54E717>10 000 $</color> en liquide, et je te fais ça dans la nuit.
+127|Merci, je m'y mets ce soir. Ça devrait être fini demain matin.
+128|J'ai ce que tu m'as demandé.
+129|Merci, voilà ton RDX.
+130|• Parle à Stan pour transformer le RDX en bombe
+131|Parle à Stan pour transformer le RDX en bombe
+132|• Bute le voleur qui pique sans arrêt le matos de Stan. On le voit souvent aux docks la nuit.
+133|Bute le voleur qui pique sans arrêt le matos de Stan. On le voit souvent aux docks la nuit.
+134|• Fais transformer le RDX en bombe par Stan
+135|Fais transformer le RDX en bombe par Stan
+136|Stan pour transformer le RDX en bombe
+137|Tu peux me bricoler des explosifs ?
+138|Bien sûr, l'ami. Mais j'ai un petit service à te demander en échange...
+139|Tu vois, je reçois mon matos tous les mois par une livraison aux docks. Mais depuis peu, un enfoiré me le pique avant qu'il arrive jusqu'à moi.
+140|Je le vois rôder aux docks la nuit de temps en temps. Faut qu'il dégage. Tu fais ça pour moi, et je te bricole tout ce que tu veux.
+141|OK
+142|Pourquoi tu t'en occupes pas toi-même ?
+143|Je suis un homme de Dieu, mon ami. « Tu ne tueras point » - Exode 20:13
+144|D'accord...
+145|Merci, l'ami. Viens me prévenir quand c'est fait.
+146|Je me suis occupé du voleur qui te piquait ton matos.
+147|Mon grand, tu me sauves la vie, merci de t'en être occupé. Bon, à moi de tenir ma part du marché...
+148|[Donner le RDX]
+149|Wouah, c'est du lourd, ça, l'ami. T'inquiète, je te demanderai pas à quoi ça va servir. Donne-moi une seconde...
+150|...et voilà : une putain de grosse bombe. Elle a un minuteur de 45 secondes. Arrange-toi pour être loin quand elle pète.
+151|Pose la bombe sous le manoir de Hyland
+152|Poser la bombe
+153|Attends que la bombe explose
+154|TRÊVE
+155|HOSTILE
+156|VAINCU
+157|Réduis l'influence du cartel en débloquant des clients, en repoussant des embuscades, en faisant capoter ses deals et en taguant des graffitis dans cette zone.
+158|Patron, des Benzies m'ont sauté dessus. Je me suis défendu, mais ils m'ont piqué de la marchandise. Désolé.
+159|Ah merde... c'est pas top.
+160|Il y a un cartel puissant en ville, la <color=#88CBFF>famille Benzies.</color> Je me doutais qu'ils finiraient par poser problème, mais je pensais pas qu'ils te trouveraient aussi vite...
+161|On dirait qu'il va te falloir un endroit discret pour te poser un moment. Va au <color=#88CBFF>motel</color> et demande une chambre.
+162|Ensuite, il va te falloir du nouveau matos. Il y a une quincaillerie juste au nord-est du motel. Prends une <color=#88CBFF>tente de culture, du terreau</color> et un <color=#88CBFF>arrosoir.</color>
+163|Il y a une <color=#88CBFF>carte</color> sur ton téléphone. Appuie sur <color=#88CBFF>M</color> pour l'ouvrir direct.
+164|T'es dans une nouvelle ville sans thunes ni came. Contacte un parent éloigné pour lui demander un coup de main.
+165|COUVRE-FEU EN COURS\n JUSQU'À $1 H
+166|Je voudrais louer une chambre
+167|Parfait. Ce sera <color=#54E717>75 $</color> la semaine, ça te va ?
+168|Merci. T'es dans la chambre 1, la plus proche de l'accueil.
+169|Utiliser la télé
+170|Fermer les rideaux
+171|Sauvegarder
+172|Partie sauvegardée !
+173|Ouvrir les rideaux
+174|GAME OVER !
+175|Retour au menu
+176|Recommencer
+177|10 clients potentiels
+178|100 XP
+179|$1 / $2 XP
+180|Il est $1 h : va dormir pour passer au lendemain
+181|Attends $1 s
+182|Wouah !
+183|Emballe au moins 3 doses de weed
+184|Commande 1 graine d'OG Kush à Albert Hoover
+185|Achète 1 arrosoir
+186|Achète 1 sac de terreau
+187|Achète 1 tente de culture
+188|• Achète 1 sac de terreau
+189|• Achète 1 tente de culture
+190|• Achète 1 arrosoir
+191|Il y a deux types d'argent : le <color=#46CB4F>liquide</color> et le <color=#88CBFF>solde en ligne</color>. Les clients paient en liquide, mais la plupart des boutiques légales n'acceptent que la carte.
+192|Passe à un <color=#88CBFF>distributeur</color> pour déposer ou retirer du liquide.
+193|Bonjour ! Qu'est-ce que je peux faire pour toi ?
+194|$1
+195|Achète 1 station d'emballage
+196|Ouvre ton téléphone et lis tes messages
+197|Chambre de motel (à toi)
+198|Une télé et son meuble. Avec une console de jeux.
+199|Salut l'ami, t'es nouveau, hein ? Ça fait plaisir de voir une nouvelle tête en ville.
+200|Achète 1 sécateur
+201|Achète 10 sachets
+202|Donne au moins 10 doses de weed à Benji
+203|Quoi de neuf, frérot
+204|Salut mon gars
+205|Bonsoir
+206|Wesh
+207|Sert à ramasser les déchets facilement.
+208|Moi c'est Dan, je tiens cette quincaillerie. Tu fais quoi dans la vie ?
+209|Et si tu t'occupais de tes oignons ?
+210|Dealer de drogue
+211|Je bosse dans l'agriculture
+212|Oh, c'est chouette ça, j'ai toujours aimé jardiner un peu. Tiens, du SpeedGrow offert par la maison. Bienvenue à Hyland Point.
+213|Merci
+214|Haha, elle est bonne, l'ami. Tiens, prends du SpeedGrow offert par la maison : tes plants de « marijuana » vont adorer.
+215|Merci...
+216|Oh pardon l'ami, je voulais pas être indiscret. Je te laisse tranquille...
+217|Merci bien.
+218|=
+219|Pas assez de place dans l'emplacement de sortie
+220|Tourner
+221|Poser l'objet
+222|HYDROBRO
+223|Impossible de dormir avant 18 h
+224|$1 XP
+225|T'es presque prêt, mais il te manque un ingrédient clé : des <color=#4CB0FF>graines de weed</color>.
+226|Faut que tu parles à un fournisseur pour trouver des graines. J'ai filé ton numéro à <color=#4CB0FF>Albert Hoover</color>, le fournisseur de graines de weed du coin.
+227|Envoie-lui un <color=#4CB0FF>message</color> et demande un <color=#4CB0FF>point de dépôt</color>. Je me suis porté garant pour toi, donc t'auras pas à payer d'avance. Ta commande ira sur ta note, que tu pourras rembourser plus tard.
+228|Envoyer un message
+229|Envoie-moi un message si tu veux commander. Nelson m'a dit du bien de toi, donc je t'ouvre une note que tu pourras rembourser plus tard.
+230|Salut, notre ami commun m'a demandé de t'aider à te procurer des graines de marijuana.
+231|D'abord, prends un sac de grains et une seringue de spores. Apporte-les à une station d'inoculation, où tu pourras injecter les spores dans le sac de grains. Ça donnera du mycélium.
+232|Une fois que t'as ton mycélium, apporte-le à un bac à champignons rempli de substrat. Mélange le mycélium dedans pour lancer la pousse.
+233|Vaporise tes champignons avec un vaporisateur pour les garder hydratés. Faudra aussi les garder au frais avec un climatiseur. Au bout d'un moment, ils seront prêts à être récoltés !
+234|Ouaiiis, plus ou moins. La plupart sont sûrement pas complètement pas illégaux... pourquoi tu demandes, au fait ?
+235|Je veux rembourser ma dette
+236|J'ai besoin de commander un point de dépôt
+237|Comment on fait pousser des champis ?
+238|Sac de grains
+239|Sac de grains stérilisés avec un port d'injection. Injecte des spores de champignons pour lancer la culture.
+240|Seringue de spores
+241|Une seringue de spores de champignons dans un liquide stérile. À injecter dans un sac de grains pour lancer la pousse.
+242|Substrat à champignons
+243|Un gros sac de trucs qui puent, où les champignons adorent pousser.
+244|Mycélium
+245|Ajouter le mycélium
+246|Utiliser le vaporisateur sur le bac à champignons
+247|Vaporise la zone ciblée
+248|Émiette le mycélium en petits morceaux
+249|Émietter
+250|Mélange les morceaux dans le substrat $1/$2
+251|Clique et maintiens sur les champignons pour récolter $1/$2
+252|Assignés $1/$2
+253|Assigner au manutentionnaire $1/$2
+254|Assigner au chimiste $1/$2
+255|Assigner à l'agent d'entretien $1/$2
+256|Assigner au botaniste $1/$2
+257|Assigner à l'agent d'entretien
+258|Assigner au botaniste
+259|Assigner au manutentionnaire
+260|Assigner au chimiste
+261|Mets du liquide dans le casier du chimiste
+262|Mets du liquide dans le casier du botaniste
+263|Mets du liquide dans le casier de l'agent d'entretien
+264|Mets du liquide dans le casier du manutentionnaire
+265|Doit être rempli de substrat
+266|Un sac de grains inoculé avec une seringue de spores. Prêt à être mélangé au substrat dans un bac à champignons.
+267|La température doit être inférieure à 15 °C
+268|Vaporisateur vide
+269|Vaporiser
+270|Champi
+271|Refroidir
+272|Chauffer
+273|(Maintenir) Consommer
+274|T'es en retard. Nos délais, c'est pas des suggestions. T'as encore 24 heures pour livrer, et ta paye est divisée par deux. Nous déçois pas.
+275|Rompre l'accord avec les Benzies est irréversible.
+276|Ils deviendront immédiatement hostiles.
+277|Si tu bosses pas avec nous, t'es contre nous. Tu vas regretter d'avoir débarqué dans cette ville...
+278|On m'a assigné aucune poubelle
+279|Tu peux utiliser tes tablettes de gestion pour m'assigner des poubelles.
+280|Deal pour la famille Benzies\n<color=green>($1 jours, $2 heure restante)
+281|Deal pour la famille Benzies\n<color=green>($1 jour, $2 heures restantes)
+282|Deal pour la famille Benzies\n<color=green>($1 jour, $2 heure restante)
+283|Deal pour la famille Benzies\n<color=#F7B119>($1 heures restantes)
+284|Deal pour la famille Benzies\n<color=#F7B119>($1 heure restante)
+285|Deal pour la famille Benzies\n<color=#FF5555>(En retard, $1 heures restantes)</color>
+286|Deal pour la famille Benzies\n<color=#FF5555>(En retard, $1 heure restante)</color>
+287|(Facultatif) Envoie un message à Thomas pour rompre la trêve
+288|• (Facultatif) Envoie un message à Thomas pour rompre la trêve
+289|• Livre $1 $2 au manoir de Hyland
+290|Livre $1 $2 au manoir de Hyland
+291|Voir la boîte aux lettres
+292|Boîte aux lettres du manoir de Hyland
+293|Mets le produit demandé ici
+294|Il nous faut $1 $2. T'as 3 jours pour nous l'apporter. Paiement : $3 $.
+295|À déposer au manoir de Hyland. Sois pas en retard.
+296|On bosse plus ensemble : notre accord est rompu.
+297|HÉ ! J'en ai grave besoin, là. Dis-moi que t'as un truc à me vendre..?
+298|Annuler
+299|Solde en ligne insuffisant
+300|Tu peux rembourser ta dette en mettant du liquide dans ma planque. C'est derrière Dan's Hardware.

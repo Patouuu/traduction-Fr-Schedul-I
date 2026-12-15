@@ -1,0 +1,3647 @@
+comment	##Menu Principal## By Luco
+key	TVGS does not condone the manufacturing, trade, or use of illegal drugs.\n\nThe production processes portrayed in this game are purely fictional and do not reflect reality. Do not attempt to follow these processes - you won't make drugs, but you could cause serious harm to yourself.\n\nPlease don't do drugs.\n\n
+key	Back
+key	Esc
+key	BETA
+key	Quit
+key	Credits
+key	Settings
+key	New Game
+key	Continue
+key	<Loading Message>
+key	Loading...
+key	You'll play the prologue in singleplayer\nand join your friends once complete.
+key	Prologue
+key	Leave
+key	r:Lobby \((\d+)/(\d+)\)
+key	Invite Friends
+key	Tylah Cannell
+key	Voice Actors
+key	Soundtrack by
+key	TVGS
+key	Will Jackson
+key	Graffiti by
+key	Cody To
+key	Created by 
+key	Debbie Cannell
+key	Adam Walton
+key	KAESUL
+key	Zac Williams
+key	Interact
+key	View Avatar
+key	Right
+key	Texts
+key	Control
+key	Sprint
+key	Flashlight
+key	Journal
+key	Graphics
+key	Camera Sensitivity
+key	Invert Y Axis
+key	Space
+key	Jump
+key	Use/Drag/Attack
+key	Pick up
+key	Controls
+key	Mouse Sensitivity
+key	Forward
+key	Phone
+key	Backward
+key	Audio
+key	Other
+key	Auto Backup Saves
+key	Sprint Mode
+key	Map
+key	Left
+key	Display
+key	Crouch
+key	Press
+key	Target Framerate
+key	Resolution
+key	Interface Scale
+key	VSync
+key	Camera Bobbing
+key	Display Mode
+key	Fullscreen Window
+key	Apply Settings
+key	Revert
+key	Keep settings?
+key	Confirm
+key	r:Reverting in (\d+(\,\d+)?) seconds
+key	Ultra
+key	Active Display
+key	r:Monitor (\d+)
+key	SMAA
+key	FOV
+key	Anti-aliasing
+key	God Rays
+key	SSAO
+key	Quality
+key	High
+key	Medium
+key	Low
+key	Very Low
+key	Option A
+key	FXAA
+key	Off
+key	On
+key	If enabled, loading an existing save on a new version of the game will automatically generate a backup.
+key	Backups are stored in this folder:\n%USERPROFILE%\\AppData\\LocalLow\\TVGS\\Schedule I\\Saves\\<STEAM_ID>\\Backups
+key	Export Player.log
+key	Export Player-prev.log
+key	Music
+key	Footsteps
+key	Ambience
+key	Weather
+key	Master Volume
+key	Dialogue
+key	Interface
+key	SFX
+key	Hold
+key	Tab
+key	Shift
+key	Exclusive Fullscreen
+key	Windowed
+key	Created
+key	Net worth
+key	Select Save Slot
+key	Organisation
+key	Today
+key	More than a year ago
+key	Last Played
+key	Are you sure you want to \noverwrite this save?
+key	Begin Game
+key	Enter name...
+key	Skip prologue
+key	Organisation setup
+key	Specify a name for your organisation
+key	Not recommended for new players
+key	Yesterday
+key	Select a category
+key	Include Save File?
+key	Bugs - Crashing 
+key	Bugs - Saving/Loading 
+key	Bugs - Multiplayer 
+key	Bugs - General 
+key	Bugs - Employees 
+key	Bugs - Customers 
+key	Bugs - Interface 
+key	Submitting feedback...
+key	Thank you for your feedback!
+key	r:"^\$\d{1,3},\dK$"
+key	File Permission Issue
+key	Schedule I was unable to verify file write access; this might result in errors when saving. This is usually due to Windows blocking file writing permissions.\n\n\nIf saving still seems to be working fine, you can ignore this.
+key	View fix instructions
+blank	
+comment	##CONSOLE##
+blank	
+key	Changes the player's cash balance by the specified amount
+key	Gives the player the specified item. Optionally specify a quantity.
+key	give ogkush 5
+key	give
+key	Sets the time of day to the specified 24-hour time
+key	settime 1530
+key	settime
+key	Forces a save
+key	save
+key	freecam
+key	Toggles free cam mode
+key	clearinventory
+key	Clears the player's inventory
+key	changecash
+key	changecash 5000
+key	Changes the player's cash balance by the specified amount
+key	changebalance
+key	changebalance 5000
+key	Changes the player's online balance by the specified amount
+key	addxp
+key	addxp 100
+key	Adds the specified amount of experience points.
+key	spawnvehicle
+key	spawnvehicle shitbox
+key	Spawns a vehicle at the player's location
+key	setmovespeed
+key	setmovespeed 1
+key	Sets the player's move speed multiplier
+key	setjumpforce
+key	setjumpforce 1
+key	Sets the player's jump force multiplier
+key	teleport
+key	teleport townhall, teleport barn
+key	Teleports the player to the specified location
+key	setowned
+key	setowned barn, setowned laundromat
+key	Sets the specified property or business as owned
+key	packageprodcut
+key	packageproduct jar, packageproduct baggie
+key	Packages the equipped product with the specified packaging
+key	setstaminareserve
+key	setstaminareserve 200
+key	Sets the player's stamina reserve (default 100) to the specified amount.
+key	raisewanted
+key	Raises the player's wanted level
+key	lowerwanted
+key	Lowers the player's wanted level
+key	clearwanted
+key	Clears the player's wanted level
+key	sethealth
+key	sethealth 100
+key	Sets the player's health to the specified amount
+key	settimescale
+key	settimescale 1
+key	Sets the time scale. Default 1
+key	setvar
+key	setvar <variable> <value>
+key	Sets the value of the specified variable
+key	setqueststate
+key	setqueststate <quest name> <state>
+key	Sets the state of the specified quest
+key	setquestentrystate
+key	setquestentrystate <quest name> <entry index> <state>
+key	Sets the state of the specified quest entry
+key	setemotion
+key	setemotion cheery
+key	Sets the facial expression of the player's avatar.
+key	setunlocked
+key	setunlocked <npc_id>
+key	Unlocks the given NPC
+key	setrelationship
+key	setrelationship <npc_id> 5
+key	Sets the relationship scalar of the given NPC. Range is 0-5.
+key	addemployee
+key	addemployee botanist barn
+key	Adds an employee of the specified type to the given property.
+key	setdiscovered
+key	setdiscovered ogkush
+key	Sets the specified product as discovered
+key	growplants
+key	Sets ALL plants in the world fully grown
+key	setlawintensity
+key	setlawintensity 6
+key	Sets the intensity of law enforcement activity on a scale of 0-10.
+key	setquality
+key	setquality standard, setquality heavenly
+key	Sets the quality of the currently equipped item.
+key	bind
+key	bind t 'settime 1200'
+key	Binds the given key to the given command.
+key	unbind
+key	unbind t
+key	Removes the given bind.
+key	clearbinds
+key	Clears ALL binds.
+key	hideui
+key	Hides all on-screen UI.
+key	disable
+key	disable pp
+key	Disables the specified GameObject
+key	enable
+key	enable pp
+key	Enables the specified GameObject
+key	endtutorial
+key	Forces the tutorial to end immediately (only if the player is actually in the tutorial).
+key	disablenpcasset
+key	disablenpcasset avatar
+key	Disabled the given asset under all NPCs
+key	showfps
+key	Shows FPS label.
+key	hidefps
+key	Hides FPS label.
+blank	
+comment	##Téléchargement##
+blank	
+key	Feeling stingy? Customers sometimes won't notice if you give them slightly less product than requested.
+key	You won't be able to enter your property while wanted if you're within sight of police.
+key	When curfew is active, all citizens are legally required to remain within their residences from 9pm to 5am.
+key	Each property has a limit to the amount of employees that can work there.
+key	You can repaint your vehicles at the body shop.
+key	Vehicle stuck? Head to the body shop to get it towed.
+key	Need some extra cash? Grab some trash and take it to a 'Trash for Cash' machine.
+key	Be wary of your surroundings when you're dealing! Police will notice when you're handing over product or providing samples to customers.
+key	We careful when cooking meth - applying too much heat to the mixture may cause an explosion.
+key	A coca plant will display distinctive red berries when it is ready for harvest.
+key	Speak to the friendly folk at Dan's Hardware for all your 'home improvement' needs!
+key	Need to hide from the authorities? Try a bush, dumpster, or large tree,
+key	Employees slacking off? Try punching them!
+key	There are a number of ATMs scattered throughout Hyland Point for your convenience.
+key	You can view and track/untrack all of your current quests and contracts in your Journal.
+key	Dealers will automatically split up bricks/jars when necessary.
+key	Hyland Point was first established in 1903 thanks to the efforts of P.P. Hyland.
+key	If you die in singleplayer, you'll go back to your last save. If you die in multiplayer, you'll pay an expensive visit to the medical clinic.
+key	If you've recently been searched at a checkpoint, you're free to pass through that checkpoint multiple times without another search.
+key	Visit the graveyard and ponder your mortality!
+key	Head to Ray's Realty to purchase properties and businesses.
+key	Dealers will sell whatever is in their inventory, regardless of if it's listed for sale or not.
+key	Dealers will sell whatever is in their inventory, regardless of if it's listed for sale or not.
+key	Your progress is automatically saved when you sleep. You can also manually save at the save panel in any of your properties.
+key	Be careful when cooking meth - applying too much heat to the mixture may cause an explosion.
+key	Staff don't work for free! They will automatically draw their daily wage from their briefcase on their bed. If it's empty at the start of a new shift, they won't work.
+key	Resisting arrest will result in law enforcement utilizing tasers. Continue to resist, and they'll eventually switch to lethal weapons.
+key	Loading world...
+key	Loading data...
+key	Spawning player...
+key	Initializing...
+key	Text
+key	BEGIN
+blank	
+comment	##Multijoueur##
+blank	
+key	Waiting for other players
+key	Waiting for other players...
+key	Waiting for host...
+key	Waiting for host to finish loading...
+blank	
+comment	##Prologue##
+blank	
+key	Pot
+key	Ingredients
+key	Output
+key	Character
+key	Drag packaging + product into slots
+key	Input
+key	Press 'done' to finalize your character's appearance
+key	Next
+key	Done
+key	Category
+key	Customize Appearance
+key	RV
+key	Move Custom Amount
+key	STREET RAT I
+key	Products Sold
+key	Choose who to summon
+key	Lights
+key	r:\+\$(\d{1,3}(?:,\d{3})*)\sBonus
+key	NOW AVAILABLE:
+key	Complete Deal
+key	Product
+key	Agriculture
+key	CLOSE
+key	Thanks for playing!
+key	Report Type
+key	Insert ingredient
+key	Cauldron
+key	full game on Steam.\n
+key	Console Commands
+key	Grab the trimmers from the storage rack and harvest the fully-grown weed plant
+key	Multiplayer is in beta, there may be bugs.
+key	NPC Name
+key	r:Market Value: \$(\d{1,3}(?:,\d{3})*)
+key	Speed Up Search
+key	Pickpocket
+key	Dismiss
+key	Ingredient
+key	• More drug types and ingredients\n• 8+ purchasable properties\n• Employees (chemists, botanists, etc)\n• Firearms and melee weapons\n• Full map access\n• Vehicles\n• Purchasable businesses\n• Money laundering\n• 60+ NPCs/customers\n• Upgraded equipment and tools\n• Full character customization\n• Much more!
+key	Stop Arrow
+key	Female
+key	Nevermind
+key	Uncle Nelson
+key	Item Name
+key	PAUSED
+key	Insert \nweed
+key	Drying Rack
+key	Manage Drying Rack
+key	Target Quality
+key	Mixing Station
+key	Basic system information will be sent with your report.
+key	Include Screenshot?
+key	Sleep
+key	Email (Optional)
+key	Stop the arrow in the green area to unlock item
+key	Packaging
+key	Provide ingredients then select recipe
+key	CONSOLE >
+key	View Commands
+key	Eyeball Color
+key	Skin Color
+key	Hair Color
+key	Male
+key	Click and hold items to conceal
+key	FirstName\nLastName
+key	Tools
+key	DONE
+key	Game Saved!
+key	Fancy hand woven fabric pot that keeps roots ventilated. Boosts plant growth speed by 15%, but also increases moisture drain by 30%
+key	Gender
+key	Command/Example Usage
+key	Load Into Vehicle
+key	Resume
+key	Coca Leaves
+key	Console
+key	LEVEL UP!
+key	Quantity
+key	Gasoline
+key	Test test
+key	PACKAGE
+key	Insert bud/leaf into input and press 'dry'\n
+key	Lorem ipsum
+key	Hardware Store
+key	Description
+key	Purchase
+key	Submit
+key	Player Earnings
+key	BUSTED
+key	Move All
+key	Bottom
+key	Headwear
+key	Top
+key	Facial Details
+key	Hair
+key	Shoes
+key	Insert \nmixer
+key	Unlocks at Street Rat II
+key	Body Search
+key	Eyebrow Thickness
+key	Upper Eyelid Resting Position
+key	Facial Detail Intensity
+key	Pupil Dilation
+key	Eyebrow Resting Angle
+key	Lower Eyelid Resting Position
+key	Eyebrow Scale
+key	Weight
+key	DRY
+key	r:"^(\d{1,2})h (\d{1,2})m until next tier$"
+key	r:"^(\d{1,2})m until next tier$"
+key	I'm Stuck
+key	Cart
+key	END OF THE LINE
+key	Waking up at
+key	Bug Report/Feedback
+key	Lab Oven
+key	Submit Feedback
+key	Game
+key	r:(\d+)% chance of success
+key	XP Earned
+key	Summary
+key	Required
+key	Are you sure?
+key	Subtitle
+key	Insert product and mixing ingredient
+key	Game settings can only be configured by the host
+key	Storage Entity
+key	Quick Move
+key	Weekly Deposit Limit
+key	Hello, Player
+key	ATM
+key	Cash
+key	None
+key	Cargo Pants
+key	Goatee
+key	Neutral
+key	Slight Smile
+key	Pout
+key	Sneakers
+key	Dress Shoes
+key	Sandals
+key	Hiking Boots
+key	Buzz Cut
+key	Bowl Cut
+key	Peaked
+key	Balding
+key	Messy Bob
+key	Low Bun
+key	Fringe Bob
+key	Long Curly
+key	Wrinkles
+key	Freckles
+key	Cap
+key	T-Shirt
+key	Button Shirt
+key	V-Neck
+key	Flannel Shirt
+key	What would you like to do?
+key	Online Balance
+key	DEPOSIT
+key	Liquid Meth
+key	WITHDRAW
+key	MESSAGE
+key	Alright then, fuck off.
+key	Plastic Pot
+key	Mushroom Bed
+key	Square garden bed. Perfect for growing mushrooms in.
+key	Mushroom Spawn Station
+key	Provides a sterile environment to inocculate grain bags with spore syringes.
+key	Add to Cart
+key	Soil
+key	Must be filled with soil
+key	Fertilizer
+key	Speed Grow
+key	PGR
+key	Grow Tent
+key	Suspension Rack
+key	Suspension Rack is supporting another item
+key	Won't fit in inventory
+key	Halogen Grow Light
+key	LED Grow Light
+key	Watering Can
+key	Spray Bottle
+key	Plastic Table
+key	Small Storage Closet
+key	Medium Storage Closet
+key	Large Storage Closet
+key	Huge Storage Closet
+key	Locker
+key	Small metal storage closet with 6 slots.
+key	Medium metal storage closet with 8 slots.
+key	Large metal storage closet with 12 slots.
+key	Huge metal storage closet with 20 slots.
+key	Plant Trimmers
+key	Baggie
+key	Jar
+key	Packaging Station
+key	Bed
+key	Messages
+key	Hover a task to view details
+key	Task Details
+key	Tasks
+key	Recipe
+key	Select seed
+key	Name
+key	Request dead drop
+key	Order Total
+key	Order Limit
+key	Debt
+key	Place Order
+key	Customer Receives
+key	You Receive
+key	r:Fair price: \$(\d{1,3}(?:,\d{3})*)
+key	Send
+key	Product Manager
+key	Select a product to view details
+key	Asking Price
+key	r:Suggested: \$(\d{1,3}(?:,\d{3})*)
+key	List For Sale?
+key	Addictiveness
+key	Favourites
+key	Methamphetamine
+key	Cocaine
+key	Northtown
+key	Westville
+key	Downtown
+key	Docks
+key	Suburbia
+key	Uptown
+key	NORTHTOWN
+key	WESTVILLE
+key	DOWNTOWN
+key	DOCKS
+key	SUBURBIA
+key	UPTOWN
+key	Customer
+key	Relationship
+key	Friendly
+key	Addiction
+key	Standards
+key	Favourite Effects
+key	Parking Garage
+key	Casino
+key	The Butter\nBox
+key	The Crimson \nCanary
+key	Hyland \nTower 1
+key	Hyland \nTower 2
+key	HAM\nLegal
+key	Hyland \nMedical
+key	Slop Shop
+key	Hyland Police Station
+key	Hyland Bank
+key	Fire Station
+key	Church
+key	Handy Hank's\nHardware
+key	Courthouse
+key	Bleuball\nBoutique
+key	Rays Realty
+key	Post \nOffice
+key	Gas-Mart
+key	Car Wash
+key	Hyland Auto
+key	Hyland Manor
+key	Docks \nWarehouse
+key	Randy's\nBait & Tackle
+key	Suburbia Park
+key	Dan's\nHardware
+key	Chinese \nRestaurant
+key	Motel
+key	Thompson\nConstruction & Demo
+key	Taco\nTicklers
+key	Skatepark
+key	Koyama Chemical\nCompany
+key	Laundromat
+key	Thrifty \nThreads
+key	Barbershop
+key	Pawn shop
+key	Liquor \nStore
+key	Top\n Tattoo
+key	Community\nCenter
+key	Shred \nShack
+key	Bud's\nBar
+key	Pharmacy
+key	Arcade
+key	Basketball\nCourt
+key	Sauerkraut\nSupreme
+key	Dealer Management
+key	Benji Coleman
+key	Cut
+key	Inventory
+key	r:Assigned Customers \((\d+\/\d+)\)
+key	Assign Customer
+key	Customer Name
+key	Deliveries
+key	General (legal) supplies
+key	Item Total
+key	Delivery Fee
+key	Destination
+key	Bungalow
+key	Loading Dock
+key	Note
+key	Gas-Mart (West)
+key	Ingredients and packaging
+key	Gas-Mart (Central)
+key	Oscar's Store
+key	General illegal supplies
+key	Weed Seeds
+key	Order Submitted
+key	Active Deliveries
+key	There are no active deliveries
+key	Contacts
+key	Wrapping Up
+key	Making the Rounds
+key	Item Limit
+key	NEEDS WATER
+key	Incompatible game version
+key	Close
+key	Garbage Gas
+key	Sexy Gas
+key	Regular Gas
+key	Mega Gas
+key	sr:"^Potential Customer\n(.+)$"
+key	Pre-release roadmap
+key	Monday 10th\nCo-op & deliveries\n\nMonday 17th\nCasino\n\nSaturday 22nd\nBoutique store, wall decorations, pawn shop\n\nMonday 24th - Release!\n\n\n
+key	This is a beta version of the game - save files may get corrupted. \nDon't load any saves that are important to you.
+key	Action can only be performed by host
+key	Press key...
+key	Enter
+key	Suggestions
+key	Chelsey
+key	Another Day in Paradise
+key	OR
+key	r:\+ (\d+) Others
+key	Bugs
+key	Mixer
+key	Thank you for playing the pre-release version of Schedule I.\n\nI'm still polishing everything up for release so I apologize if you encounter any bugs or confusion.\n\nIf you have any issues or questions, feel free to shoot me an email at \n<color\=#00ADEF>tyler@tvgs-games.com</color>\n\n- Tyler,\n  Schedule I Developer
+key	Schedule I pre-release
+key	Wishlist on
+key	Releasing on <color\=#7FFD63>March 24th</color> \n\n
+key	• More drug types and ingredients\n• 8+ purchasable properties\n• Employees (chemists, botanists, etc)\n• Firearms and melee weapons\n• Full map access\n• Vehicles\n• Purchasable businesses\n• Money laundering\n• 70+ NPCs/customers\n• Upgraded equipment and tools\n• Full character customization\n• Much more!
+key	Full Game Features\n
+key	Join local as client
+key	Coming January 2025
+key	Multiplayer
+key	r:Last save was (\d+) minutes ago
+key	r:Last save was (\d+) minute ago
+key	r:Last save was (\d+) seconds ago
+key	r:Last save was (\d+) second ago
+key	r:(\d+) seconds since last save
+key	r:"^(\d+) days ago$"
+key	r:"^(\d+) day ago$"
+key	New Customer Unlocked!
+key	Bug
+key	Dealer Earnings
+key	Drag product into slots
+key	UNPACKAGE
+key	Schedule I will be releasing in <color\=#5DD642>March 2025.</color> \n\nIf you've enjoyed this demo, please consider wishlisting the <color\=#000000>                                      <size\=0>.</size>\n\n<color\=#5DD642>Full Game Features</color>\n
+key	New Mix Discovered!
+key	Press ~ (tilde) to toggle
+key	Satisfaction
+key	Face
+key	Facial Hair
+key	Eyebrow Resting Height
+key	Furniture
+key	Storage
+key	Deal Completed for Jimmy Bimbo
+key	All
+key	Place the expected products here.
+key	Jeans
+key	Flat Cap
+key	Nothing to do for now...
+key	Select Deal Time
+key	You can complete the deal any time within the window
+key	Albert Hoover (Weed Supplier)
+key	Counter-offer
+key	Effects
+key	Marijuana
+key	Les Ordures\nPuantes \n
+key	Supermarket
+key	Town\nHall
+key	Body\nShop
+key	Canal
+key	Motel\nOffice
+key	Warehouse
+key	Bridge
+key	Brown Apartment\nBlock
+key	Construction Site
+key	Pseudo
+key	Use trimmers to harvest
+key	Use tap
+key	r:Click and hold tap to fill \((\d+)%\)
+key	r:(\d+)% grown
+key	Discard
+key	Reverting in 30s
+key	Contains plant
+key	Switch off
+key	Switch on
+key	Open
+key	Use Packaging Station
+key	Access storage
+key	Medium Storage Rack
+comment	##By MRK##
+key	Exit
+key	EXIT
+key	r:(\d+)L
+key	A pair of plant trimmers. Necessity for harvesting plants.
+key	Holds water.
+key	Holds a small amount of water. Used to mist mushroom beds.
+key	Big metal locker, can be assigned to employees or used for general storage.
+key	Plastic folding table.
+key	Cold hard cash.
+key	Harvest
+key	Rotate Pot
+key	Input Hints
+key	CONTINUE
+key	If you're wondering how to do something, \nthere's usually input hints in the bottom left corner.
+key	r:Click buds to harvest (.*)\/(.*)
+key	r:Click and hold over buds to harvest (.*)\/(.*)
+key	A
+key	D
+key	E
+key	BUY
+key	Drag product + packaging into slots
+key	PACK
+key	Package all the weed at the packaging station
+key	No plant in this pot
+key	(Hold) Smoke
+key	No soil
+key	Old school OG Kush. Offers a balanced, relaxing high with subtle physical effects.
+key	A small plastic baggie. Holds 1x unit of any product.
+key	Place product into packaging
+key	Drag Multiple
+key	Interact / Drag
+key	Click baggie to seal
+key	Place packaging in hopper
+key	<color\=#A0A0A0FF>No recent purchases</color>
+key	Total Spent <color\=#A0A0A0>(Weekly)</color>
+key	Most Purchased Product <color\=#A0A0A0>(Weekly)</color>
+key	Drag the OG Kush into your inventory
+key	Grab the watering can from the storage rack
+key	Fill up the watering can at the sink and water the other weed plant
+key	Fill watering can
+key	Click and hold tap to refill watering can
+key	Pour water
+key	While dragging an item, press <color\=#88CBFF>A</color> or <color\=#88CBFF>D</color> to rotate it.
+key	Rotate Held Item
+key	Move
+key	Pour water over target
+key	Press <color\=#88CBFF>Tab</color> to open your phone.
+key	Respond to your customers in the messages app
+key	Park the car
+key	Drive into town
+key	Inactive
+key	Talk to Uncle Nelson outside
+key	Active
+key	Completed
+key	Show on map
+key	Yep
+key	Moderate standards.
+key	Yes
+key	Loyal
+key	You can complete deals any time within the window you choose. For now, choose the morning window.
+key	r:(.*), Behind gas station
+key	r:(.*), Blue house
+key	r:(.*), Behind pawn shop
+key	r:(.*), Behind the Crimson Canary
+key	r:(.*), West Warehouse Wharf
+key	behind the gas station
+key	outside the blue house
+key	behind the pawn shop
+key	Change Quantity
+key	Moderate
+key	Unlock this customer by giving them a free sample. Use your map to see their approximate location.
+key	Talk to Uncle Nelson
+key	Morning bud, come talk to me after you've got everything done in the RV.
+key	Morning buddy, lovely day ain't it?
+key	Sure is
+key	If you're heading in to town for some deals, would you mind grabbing something for me?
+key	I've got some business with some fellas staying down at the motel, tell them you're here for Nelson's package. No need to pay for anything.
+key	[SPACEBAR]
+key	If you're lookin' to pick up any supplies for yourself, just throw 'em on my tab.
+key	Cheers buddy. Feel free to take my truck.
+key	Enter vehicle
+key	Access trunk
+key	Trunk
+key	sr:"^Talk to (.+)$"
+key	You got the stuff?
+key	[Complete Deal]
+key	sr:"^(.+) is paying <color\=#50E65A>\$(\d{1,3}(?:,\d{3})*)\</color> for:$"
+key	Item Splitting
+key	To move a custom amount, <color\=#62BDFF> right-click</color> drag an item and <color\=#62BDFF>scroll</color> to change the amount.
+key	Place the expected products here
+key	Much appreciated
+key	sr:"^Deal completed for (.+)$" 
+key	Good morning
+key	CUSTOMER RECENTLY COMPLETED A DEAL
+key	You wanna buy something? [Offer a deal]
+key	You wanna buy something?
+key	Knock
+key	Hi
+key	Hello
+key	Purchase Cuke
+key	You ready?
+key	Thanks!
+key	Ready?
+key	Vehicle
+key	This is the vehicle you last drove.\nMust be within 20 meters.
+key	Very nice. Chelsey might be interested. You should go talk to them.
+key	Thank you. You should go talk to Chelsey - I think she'll like your stuff
+key	Thank you. You should go talk to Benji Coleman - they might be able to help you move your stuff.
+key	This dealer is ready to be hired. Go to them and pay their signing free to recruit them.
+key	Open the contacts app
+key	Use ATM
+key	Can I interest you in a free sample?
+key	Give Free Sample
+key	sr:"^(.+)'s favourite effects:$"
+key	sr:"^Place a product here for (.+) to try$"
+key	Let's see...
+key	Wow that's pretty good, I'll message you
+key	Offer Deal
+key	Place product here
+key	sr:"^Cheers. My friend (.+) might like your stuff. Go check them out$"
+key	sr:"^Thanks. Hey my friend (.+) might be interested in your stuff. You should go talk to them.$"
+key	sr:"^Much appreciated. Maybe go talk to (.+). I think they'd like your product$"
+key	Good afternoon
+key	Give me a sec...
+key	Oh very nice! You'll be hearing from me 
+key	This is your <color\=#88CBFF>contacts web</color>. This is where you can view all your customers and potential customers.
+key	sr:"^You've unlocked (.+) as a customer. She will now start sending you deal offers.$"
+key	sr:"^You've unlocked (.+) as a customer. He will now start sending you deal offers.$"
+key	Provide a sample to Chelsey near the doctor's office
+key	You are being searched
+key	Purchase 2x soil from the hardware store
+key	The fastest way to unlock new customers is to give a <color\=#88CBFF>free sample</color> to a friend of an existing customer.
+key	Every customer has their own preferences for drug type and effects.
+key	Uncle Nelson's contact at the motel
+key	Time to expand your customer base, grab some supplies and talk to Uncle Nelson's contact at the motel.
+key	Select amount to withdraw
+key	CANCEL
+key	r:"^DEPOSIT (\$\d{1,3}(?:,\d{3})*)$"
+key	r:"^WITHDRAW (\$\d{1,3}(?:,\d{3})*)$"
+key	r:MAX (.*)
+key	Select amount to deposit
+key	CANCEL
+key	I'M DONE
+key	6AM-6PM
+key	RETURN TO MENU
+key	r:You have deposited (.*)
+key	Success!
+key	Please wait while we process the transaction
+key	Processing...
+key	Morning mate, what can I get ya?
+key	I'd like to purchase something
+key	Do you know where I can get a sewer key?
+key	Hmm... Oscar seen one lying around somewhere in <color\=#62BDFF>uptown</color> I think...
+key	Oh! and I remember hearing <color\=#62BDFF>the blonde guy with the jacket</color> has one! Sorry, Oscar isn't very good with names. Hope this helps.
+key	r:Total: <color\=#5AB95AFF>(.*)</color>
+key	Basic potting soil to grow stuff in.
+key	Provides a clean surface to place product into packaging.
+key	All-natural fertilizer which will increase the quality of your plants.
+key	A small grow tent with built-in lighting and pot. Plants will grow faster but smaller.
+key	Used to hang grow lights above pots.
+key	Plant growth regulator (PGR) will increase the yields of your plants, at the cost of quality.
+key	A simple LED grow light. Emits a purple light that stimulates plant growth 15% faster than halogen. Must be placed on a suspension rack.
+key	Cheap and simple halogen grow light. Must be placed on a suspension rack.
+key	A clear glass jar to keep various substances in. Holds 5x units of any product.
+key	Flimsy plastic pot made in China.
+key	A cozy single bed to slumber in.
+key	Instantly grows the plant by 50%, but reduces plant quality.
+key	sr:"^([0-9]+)x (.+)$"
+key	Insufficient online balance. Visit an ATM to deposit cash.
+key	Thanks mate!
+key	Talk to Uncle Nelson's contact at the motel
+key	Stand still. You're being searched
+key	BODY SEARCH IN PROGRESS
+key	The officer will search your inventory from <color\=#62BDFF>left to right</color>.\n\n<color\=#62BDFF>Click and hold</color> an item to <color\=#62BDFF>conceal</color> it. You can only conceal one item at a time.
+key	Officer 
+key	Fine, you're clean. Lucky this time, I guess. But I know you and your Uncle are up to something on that ranch.
+key	You better watch your back - this town won't tolerate scum like you for much longer...
+key	The law will be your foremost obstacle. You'll have to deal with patrols, body searches, vehicle checkpoints, curfews, and more.
+key	Talk to Nelson's contact
+key	What do you want?
+key	I'm here for Nelson's package
+key	Oh yeah? And you gonna pay for it?
+key	It's already paid for
+key	No it ain't. Infact, ol' Nellie already owes us some serious cash...
+key	Lucky for you, he's been good on his word so far. But you let him know he better close that tab real soon...
+key	I also need some weed seeds
+key	Ballsy today, huh? Fine, but if Nelson doesn't pay up, you'll be next in line.
+key	Return to Uncle Nelson
+key	Evenin', you'd you get on in town?
+key	All good. Got your package but those guys were pretty antsy
+key	Oh yeah? Eh don't worry about 'em. I'll settle with them soon enough. Thanks for grabbing that for me.
+key	Well I'll let you get on with it. See ya tomorrow, bud.
+key	Plant a weed seed in the empty pot
+key	Pour soil
+key	Click and drag to cut soil bag
+key	Click and drag to cut bag
+key	r:Pour into pot \((\d+)%\)
+key	r:Pour soil into pot (.*)
+key	Pot already full
+key	Already full
+key	Insert product + packaging into slots
+key	Sow seed
+key	Click cap to remove
+key	Drop seed into hole
+key	r:Click soil chunks to bury seed (.*)\/(.*)
+key	Already contains seed
+key	Water the seed
+key	Head to bed when you're ready
+key	sr:"(.+), Day ([0-9]+)$"
+key	Monday
+key	Tuesday
+key	Wednesday
+key	Thursday
+key	Friday
+key	Saturday
+key	Sunday
+key	Drive back to the ranch
+key	Stubble
+key	Clothing
+key	Finalize
+key	Player
+key	Eyebrows
+key	Ready when you are
+key	You're a small-time drug dealer from the south.
+key	In a fresh town with no cash, no product, and no contacts.
+key	You only know one way to make money. Time to get to work.
+key	Skipping...
+key	Let me try...
+key	Thank you
+key	Pam
+key	Very nice
+key	Only 1 sample product is required.
+key	That's good stuff. You'll hear from me
+key	Come here, you are being searched
+key	Standard
+key	Standard-quality pseudoephedrine in tablet form. A common precursor for meth.
+key	RV (Owned)
+key	6PM-6AM
+key	4PM-5AM
+key	6AM-8PM
+key	One sec...
+blank	
+comment	##Noms##
+blank	
+key	Shirley Watts
+key	Shirley
+key	Salvador Moreno
+key	Salvador
+key	Albert Hoover
+key	Albert
+key	Joe
+key	Doug
+key	Andy
+key	Jacob Clark
+key	Jacob
+key	Beth Penn
+key	Beth
+key	Kyle Cooley
+key	Kyle
+key	Addy
+key	Kathy Henderson
+key	Kathy
+key	Austin Steiner
+key	Austin
+key	Jessi Waters
+key	Jessi
+key	Sam Thompson
+key	Sam
+key	Mick Lubbin
+key	Mick
+key	Peter File
+key	Peter
+key	Chloe Bowers
+key	Chloe
+key	Geraldine Poon
+key	Geraldine
+key	Donna Martin
+key	Donna
+key	Randy Caulfield
+key	Randy
+key	Jeremy Wilkinson
+key	Jeremy
+key	Elizabeth Homley
+key	Elizabeth
+key	Pearl Moore
+key	Pearl
+key	Jen Heard
+key	Jen
+key	Lisa Gardener
+key	Lisa
+key	Carl Bundy
+key	Carl
+key	Jack Knight
+key	Jack
+key	Tobas
+key	Marco Barone
+key	Marco Baron
+key	Marco
+key	Javier Pérez
+key	Javier
+key	Kevin Oakley
+key	Kevin
+key	Michael Martinez
+key	Michael Boog
+key	Michael
+key	Fiona Hancock
+key	Fiona
+key	Philip Wentworth
+key	Philip
+key	Anna Chesterfield
+key	Anna
+key	Peggy Myers
+key	Peggy
+key	Charles Rowland
+key	Charles
+key	Benji
+key	Lucy Pennington
+key	Lucy
+key	Dan
+key	Jeff Gilmore
+key	Jeff
+key	Joyce Ball
+key	Joyce
+key	George Greene
+key	George
+key	Kim Delaney
+key	Kim
+key	Keith Wagner
+key	Keith
+key	Ludwig Meyer
+key	Ludwig
+key	Trent Sherman
+key	Trent
+key	Patricia
+key	Jesse
+key	Gary
+key	Doris Lubbin
+key	Doris
+key	Jerry Montero
+key	Jerry
+key	Genghis Barn
+key	Genghis
+key	Aspen Dick
+key	Joshua Ramirez
+key	Joshua
+key	Ryan Obama
+key	Ryan
+key	Scott Wright
+key	Scott
+key	Oscar
+key	Igor
+key	Manny
+key	Herbert Bleuball
+key	Herbert
+key	Karen Kennedy
+key	Karen
+key	Dean Webster
+key	Dean
+key	Molly Presley
+key	Molly
+key	Billy Kramer
+key	Billy
+key	Jennifer Rivera
+key	Jennifer
+key	Melissa Wood
+key	Melissa
+key	Jane Lucero
+key	Jane
+key	Mac Cooper
+key	Mac
+key	Stan
+key	Eugene Buckley
+key	Eugene
+key	Walter Cussler
+key	Walter
+key	Hank Stevenson
+key	Hank
+key	Dennis Kennedy
+key	Dennis
+key	Louis Fourier
+key	Louis
+key	Meg Cooley
+key	Meg
+key	Ray Hoffman
+key	Ray
+key	Brad Crosby
+key	Brad
+key	Fat Bud
+key	Jackie Stevenson
+key	Jackie
+key	Lily Turner
+key	Lily
+key	Chris Sullivan
+key	Chris
+key	Mrs. Ming
+key	Mrs.
+key	Cranky Frank
+key	Cranky
+key	Harold Colt
+key	Harold
+key	Richard
+key	Mathew
+key	Mary
+key	David
+key	Ronald
+key	Stephanie
+key	Justin
+key	Amy Turner
+key	Amy
+key	Greg Fliggle
+key	Greg
+key	Alison Knight
+key	Alison
+key	Wei Long
+key	Wei
+key	Leo Rivers
+key	Leo
+key	Tobias Wentworth
+key	Tobias
+blank	
+comment	##Effets##
+blank	
+key	•  Zombifying
+key	• Zombifying
+key	•  Shrinking
+key	• Shrinking
+key	•  Long faced
+key	• Long faced
+key	•  Explosive
+key	• Explosive
+key	•  Electrifying
+key	• Electrifying
+key	•  Cyclopean
+key	• Cyclopean
+key	•  Anti-Gravity
+key	•  Anti-gravity
+key	• Anti-Gravity
+key	• Anti-gravity
+key	•  Tropic Thunder
+key	• Tropic Thunder
+key	•  Thought-Provoking
+key	• Thought-Provoking
+key	•  Schizophrenic
+key	• Schizophrenic
+key	•  Lethal
+key	• Lethal
+key	•  Jennerising
+key	• Jennerising
+key	•  Glowie
+key	• Glowie
+key	•  Bright-Eyed
+key	• Bright-Eyed
+key	•  Spicy
+key	• Spicy
+key	•  Slippery
+key	• Slippery
+key	•  Seizure-Inducing
+key	• Seizure-Inducing
+key	•  Laxative
+key	• Laxative
+key	•  Foggy
+key	• Foggy
+key	•  Balding
+key	• Balding
+key	•  Athletic
+key	• Athletic
+key	•  Toxic
+key	• Toxic
+key	•  Sneaky
+key	• Sneaky
+key	•  Sedating
+key	• Sedating
+key	•  Gingeritis
+key	• Gingeritis
+key	•  Energizing
+key	• Energizing
+key	•  Disorienting
+key	• Disorienting
+key	•  Calorie-Dense
+key	• Calorie-Dense
+key	•  Smelly
+key	• Smelly
+key	•  Refreshing
+key	• Refreshing
+key	•  Paranoia
+key	• Paranoia
+key	•  Munchies
+key	• Munchies
+key	•  Focused
+key	• Focused
+key	•  Euphoric
+key	• Euphoric
+key	•  Calming
+key	• Calming
+key	•  Glowing
+key	• Glowing
+key	Zombifying
+key	Shrinking
+key	Long faced
+key	Explosive
+key	Electrifying
+key	Cyclopean
+key	Anti-Gravity
+key	Anti-gravity
+key	Tropic Thunder
+key	Thought-Provoking
+key	Schizophrenic
+key	Lethal
+key	Jennerising
+key	Glowie
+key	Bright-Eyed
+key	Spicy
+key	Slippery
+key	Seizure-Inducing
+key	Laxative
+key	Foggy
+key	Balding
+key	Athletic
+key	Toxic
+key	Sneaky
+key	Sedating
+key	Gingeritis
+key	Energizing
+key	Disorienting
+key	Calorie-Dense
+key	Smelly
+key	Refreshing
+key	Paranoia
+key	Munchies
+key	Focused
+key	Euphoric
+key	Calming
+key	Glowing
+blank	
+comment	##Temps##
+blank	
+comment	##Intervalles##
+blank	
+key	OPENING HOURS
+key	r:9PM - 5AM\n(.*)
+key	Morning
+key	6AM-12PM
+key	Afternoon
+key	12PM-6PM
+key	Night
+key	6PM-12AM
+key	Late Night
+key	12AM-6AM
+key	Current Time
+blank	
+comment	##TV##
+key	r:"^(1:(\d{2}) AM)"
+key	r:"^(2:(\d{2}) AM)"
+key	r:"^(3:(\d{2}) AM)"
+key	r:"^(4:(\d{2}) AM)"
+key	r:"^(5:(\d{2}) AM)"
+key	r:"^(6:(\d{2}) AM)"
+key	r:"^(7:(\d{2}) AM)"
+key	r:"^(8:(\d{2}) AM)"
+key	r:"^(9:(\d{2}) AM)"
+key	r:"^(10:(\d{2}) AM)"
+key	r:"^(11:(\d{2}) AM)"
+key	r:"^(12:(\d{2}) PM)"
+key	r:"^(1:(\d{2}) PM)"
+key	r:"^(2:(\d{2}) PM)"
+key	r:"^(3:(\d{2}) PM)"
+key	r:"^(4:(\d{2}) PM)"
+key	r:"^(5:(\d{2}) PM)"
+key	r:"^(6:(\d{2}) PM)"
+key	r:"^(7:(\d{2}) PM)"
+key	r:"^(8:(\d{2}) PM)"
+key	r:"^(9:(\d{2}) PM)"
+key	r:"^(10:(\d{2}) PM)"
+key	r:"^(11:(\d{2}) PM)"
+key	r:"^(12:(\d{2}) AM)"
+blank	
+comment	##Lundi##
+comment	##ПLundi matin##
+key	r:"^(1:(\d{2}) AM)\sMonday*"
+key	r:"^(2:(\d{2}) AM)\sMonday*"
+key	r:"^(3:(\d{2}) AM)\sMonday*"
+key	r:"^(4:(\d{2}) AM)\sMonday*"
+key	r:"^(5:(\d{2}) AM)\sMonday*"
+key	r:"^(6:(\d{2}) AM)\sMonday*"
+key	r:"^(7:(\d{2}) AM)\sMonday*"
+key	r:"^(8:(\d{2}) AM)\sMonday*"
+key	r:"^(9:(\d{2}) AM)\sMonday*"
+key	r:"^(10:(\d{2}) AM)\sMonday*"
+key	r:"^(11:(\d{2}) AM)\sMonday*"
+key	r:"^(12:(\d{2}) PM)\sMonday*"
+comment	##Lundi après-midi##
+key	r:"^(1:(\d{2}) PM)\sMonday*"
+key	r:"^(2:(\d{2}) PM)\sMonday*"
+key	r:"^(3:(\d{2}) PM)\sMonday*"
+key	r:"^(4:(\d{2}) PM)\sMonday*"
+key	r:"^(5:(\d{2}) PM)\sMonday*"
+key	r:"^(6:(\d{2}) PM)\sMonday*"
+key	r:"^(7:(\d{2}) PM)\sMonday*"
+key	r:"^(8:(\d{2}) PM)\sMonday*"
+key	r:"^(9:(\d{2}) PM)\sMonday*"
+key	r:"^(10:(\d{2}) PM)\sMonday*"
+key	r:"^(11:(\d{2}) PM)\sMonday*"
+key	r:"^(12:(\d{2}) AM)\sMonday*"
+blank	
+comment	##Mardi##
+comment	##Mardi matin##
+key	r:"^(1:(\d{2}) AM)\sTuesday*"
+key	r:"^(2:(\d{2}) AM)\sTuesday*"
+key	r:"^(3:(\d{2}) AM)\sTuesday*"
+key	r:"^(4:(\d{2}) AM)\sTuesday*"
+key	r:"^(5:(\d{2}) AM)\sTuesday*"
+key	r:"^(6:(\d{2}) AM)\sTuesday*"
+key	r:"^(7:(\d{2}) AM)\sTuesday*"
+key	r:"^(8:(\d{2}) AM)\sTuesday*"
+key	r:"^(9:(\d{2}) AM)\sTuesday*"
+key	r:"^(10:(\d{2}) AM)\sTuesday*"
+key	r:"^(11:(\d{2}) AM)\sTuesday*"
+key	r:"^(12:(\d{2}) PM)\sTuesday*"
+comment	##Mardi après-midi##
+key	r:"^(1:(\d{2}) PM)\sTuesday*"
+key	r:"^(2:(\d{2}) PM)\sTuesday*"
+key	r:"^(3:(\d{2}) PM)\sTuesday*"
+key	r:"^(4:(\d{2}) PM)\sTuesday*"
+key	r:"^(5:(\d{2}) PM)\sTuesday*"
+key	r:"^(6:(\d{2}) PM)\sTuesday*"
+key	r:"^(7:(\d{2}) PM)\sTuesday*"
+key	r:"^(8:(\d{2}) PM)\sTuesday*"
+key	r:"^(9:(\d{2}) PM)\sTuesday*"
+key	r:"^(10:(\d{2}) PM)\sTuesday*"
+key	r:"^(11:(\d{2}) PM)\sTuesday*"
+key	r:"^(12:(\d{2}) AM)\sTuesday*"
+blank	
+comment	##Mercredi##
+comment	##Mercredi matin##
+key	r:"^(1:(\d{2}) AM)\sWednesday*"
+key	r:"^(2:(\d{2}) AM)\sWednesday*"
+key	r:"^(3:(\d{2}) AM)\sWednesday*"
+key	r:"^(4:(\d{2}) AM)\sWednesday*"
+key	r:"^(5:(\d{2}) AM)\sWednesday*"
+key	r:"^(6:(\d{2}) AM)\sWednesday*"
+key	r:"^(7:(\d{2}) AM)\sWednesday*"
+key	r:"^(8:(\d{2}) AM)\sWednesday*"
+key	r:"^(9:(\d{2}) AM)\sWednesday*"
+key	r:"^(10:(\d{2}) AM)\sWednesday*"
+key	r:"^(11:(\d{2}) AM)\sWednesday*"
+key	r:"^(12:(\d{2}) PM)\sWednesday*"
+comment	##Mercredi après-midi##
+key	r:"^(1:(\d{2}) PM)\sWednesday*"
+key	r:"^(2:(\d{2}) PM)\sWednesday*"
+key	r:"^(3:(\d{2}) PM)\sWednesday*"
+key	r:"^(4:(\d{2}) PM)\sWednesday*"
+key	r:"^(5:(\d{2}) PM)\sWednesday*"
+key	r:"^(6:(\d{2}) PM)\sWednesday*"
+key	r:"^(7:(\d{2}) PM)\sWednesday*"
+key	r:"^(8:(\d{2}) PM)\sWednesday*"
+key	r:"^(9:(\d{2}) PM)\sWednesday*"
+key	r:"^(10:(\d{2}) PM)\sWednesday*"
+key	r:"^(11:(\d{2}) PM)\sWednesday*"
+key	r:"^(12:(\d{2}) AM)\sWednesday*"
+blank	
+comment	##Jeudi##
+comment	##Jeudi matin##
+key	r:"^(1:(\d{2}) AM)\sThursday*"
+key	r:"^(2:(\d{2}) AM)\sThursday*"
+key	r:"^(3:(\d{2}) AM)\sThursday*"
+key	r:"^(4:(\d{2}) AM)\sThursday*"
+key	r:"^(5:(\d{2}) AM)\sThursday*"
+key	r:"^(6:(\d{2}) AM)\sThursday*"
+key	r:"^(7:(\d{2}) AM)\sThursday*"
+key	r:"^(8:(\d{2}) AM)\sThursday*"
+key	r:"^(9:(\d{2}) AM)\sThursday*"
+key	r:"^(10:(\d{2}) AM)\sThursday*"
+key	r:"^(11:(\d{2}) AM)\sThursday*"
+key	r:"^(12:(\d{2}) PM)\sThursday*"
+comment	##Jeudi après-midi##
+key	r:"^(1:(\d{2}) PM)\sThursday*"
+key	r:"^(2:(\d{2}) PM)\sThursday*"
+key	r:"^(3:(\d{2}) PM)\sThursday*"
+key	r:"^(4:(\d{2}) PM)\sThursday*"
+key	r:"^(5:(\d{2}) PM)\sThursday*"
+key	r:"^(6:(\d{2}) PM)\sThursday*"
+key	r:"^(7:(\d{2}) PM)\sThursday*"
+key	r:"^(8:(\d{2}) PM)\sThursday*"
+key	r:"^(9:(\d{2}) PM)\sThursday*"
+key	r:"^(10:(\d{2}) PM)\sThursday*"
+key	r:"^(11:(\d{2}) PM)\sThursday*"
+key	r:"^(12:(\d{2}) AM)\sThursday*"
+blank	
+comment	##Vendredi##
+comment	##Vendredi matin##
+key	r:"^(1:(\d{2}) AM)\sFriday*"
+key	r:"^(2:(\d{2}) AM)\sFriday*"
+key	r:"^(3:(\d{2}) AM)\sFriday*"
+key	r:"^(4:(\d{2}) AM)\sFriday*"
+key	r:"^(5:(\d{2}) AM)\sFriday*"
+key	r:"^(6:(\d{2}) AM)\sFriday*"
+key	r:"^(7:(\d{2}) AM)\sFriday*"
+key	r:"^(8:(\d{2}) AM)\sFriday*"
+key	r:"^(9:(\d{2}) AM)\sFriday*"
+key	r:"^(10:(\d{2}) AM)\sFriday*"
+key	r:"^(11:(\d{2}) AM)\sFriday*"
+key	r:"^(12:(\d{2}) PM)\sFriday*"
+comment	##Vendredi après-midi##
+key	r:"^(1:(\d{2}) PM)\sFriday*"
+key	r:"^(2:(\d{2}) PM)\sFriday*"
+key	r:"^(3:(\d{2}) PM)\sFriday*"
+key	r:"^(4:(\d{2}) PM)\sFriday*"
+key	r:"^(5:(\d{2}) PM)\sFriday*"
+key	r:"^(6:(\d{2}) PM)\sFriday*"
+key	r:"^(7:(\d{2}) PM)\sFriday*"
+key	r:"^(8:(\d{2}) PM)\sFriday*"
+key	r:"^(9:(\d{2}) PM)\sFriday*"
+key	r:"^(10:(\d{2}) PM)\sFriday*"
+key	r:"^(11:(\d{2}) PM)\sFriday*"
+key	r:"^(12:(\d{2}) AM)\sFriday*"
+blank	
+comment	##Samedi##
+comment	##Samedi matin##
+key	r:"^(1:(\d{2}) AM)\sSaturday*"
+key	r:"^(2:(\d{2}) AM)\sSaturday*"
+key	r:"^(3:(\d{2}) AM)\sSaturday*"
+key	r:"^(4:(\d{2}) AM)\sSaturday*"
+key	r:"^(5:(\d{2}) AM)\sSaturday*"
+key	r:"^(6:(\d{2}) AM)\sSaturday*"
+key	r:"^(7:(\d{2}) AM)\sSaturday*"
+key	r:"^(8:(\d{2}) AM)\sSaturday*"
+key	r:"^(9:(\d{2}) AM)\sSaturday*"
+key	r:"^(10:(\d{2}) AM)\sSaturday*"
+key	r:"^(11:(\d{2}) AM)\sSaturday*"
+comment	##Samedi après-midi##
+key	r:"^(12:(\d{2}) PM)\sSaturday*"
+key	r:"^(1:(\d{2}) PM)\sSaturday*"
+key	r:"^(2:(\d{2}) PM)\sSaturday*"
+key	r:"^(3:(\d{2}) PM)\sSaturday*"
+key	r:"^(4:(\d{2}) PM)\sSaturday*"
+key	r:"^(5:(\d{2}) PM)\sSaturday*"
+key	r:"^(6:(\d{2}) PM)\sSaturday*"
+key	r:"^(7:(\d{2}) PM)\sSaturday*"
+key	r:"^(8:(\d{2}) PM)\sSaturday*"
+key	r:"^(9:(\d{2}) PM)\sSaturday*"
+key	r:"^(10:(\d{2}) PM)\sSaturday*"
+key	r:"^(11:(\d{2}) PM)\sSaturday*"
+key	r:"^(12:(\d{2}) AM)\sSaturday*"
+blank	
+comment	##Dimanche##
+comment	##Dimanche matin##
+key	r:"^(1:(\d{2}) AM)\sSunday*"
+key	r:"^(2:(\d{2}) AM)\sSunday*"
+key	r:"^(3:(\d{2}) AM)\sSunday*"
+key	r:"^(4:(\d{2}) AM)\sSunday*"
+key	r:"^(5:(\d{2}) AM)\sSunday*"
+key	r:"^(6:(\d{2}) AM)\sSunday*"
+key	r:"^(7:(\d{2}) AM)\sSunday*"
+key	r:"^(8:(\d{2}) AM)\sSunday*"
+key	r:"^(9:(\d{2}) AM)\sSunday*"
+key	r:"^(10:(\d{2}) AM)\sSunday*"
+key	r:"^(11:(\d{2}) AM)\sSunday*"
+comment	##Dimanche après-midi##
+key	r:"^(12:(\d{2}) PM)\sSunday*"
+key	r:"^(1:(\d{2}) PM)\sSunday*"
+key	r:"^(2:(\d{2}) PM)\sSunday*"
+key	r:"^(3:(\d{2}) PM)\sSunday*"
+key	r:"^(4:(\d{2}) PM)\sSunday*"
+key	r:"^(5:(\d{2}) PM)\sSunday*"
+key	r:"^(6:(\d{2}) PM)\sSunday*"
+key	r:"^(7:(\d{2}) PM)\sSunday*"
+key	r:"^(8:(\d{2}) PM)\sSunday*"
+key	r:"^(9:(\d{2}) PM)\sSunday*"
+key	r:"^(10:(\d{2}) PM)\sSunday*"
+key	r:"^(11:(\d{2}) PM)\sSunday*"
+key	r:"^(12:(\d{2}) AM)\sSunday*"
+blank	
+comment	##Murkoti##
+blank	
+key	r:"^(.+) \(Unpackaged\)$"
+key	Meth (Unpackaged)
+key	Cocaine (Unpackaged)
+key	Cocaine
+key	Product must be packaged
+key	OG Kush
+key	Sour Diesel
+key	Green Crack
+key	Granddaddy Purple
+key	Coca Seed
+key	Coca Seeds
+key	OG Kush Seed
+key	Sour Diesel Seed
+key	Green Crack Seed
+key	Granddaddy Purple Seed
+key	One 'OG Kush' marijuana seed.
+key	One 'Sour Diesel' marijuana seed.
+key	One 'Green Crack' marijuana seed.
+key	One 'Granddaddy Purple' marijuana seed.
+key	Standard Marijuana
+key	Poor Marijuana
+key	Premium Marijuana
+key	Heavenly Marijuana
+key	Heavenly
+key	Meth
+key	Classic methamphetamine. A powerful stimulant with intense physical and mental addictiveness.
+key	Standard Methamphetamine
+key	Poor Methamphetamine
+key	Premium Methamphetamine
+key	Meth (Liquid)
+key	Methamphetamine in liquid form. Use a drying oven to bake into solid form.
+key	Poor
+key	Low-quality pseudoephedrine in tablet form. A common precursor for meth.
+key	Marijuana
+key	Methamphetamine
+key	Cocaine
+key	MDMA
+key	Shrooms
+key	Heroin
+key	A single coca seed. Grows into a coca plant, which provides coca leaves, which can be turned into something else starting with coca.
+key	Coca Leaf
+key	A single leaf from a coca plant. The main ingredient in cocaine.
+key	Raw cocaine base ready to be cooked into cocaine.
+key	Cocaine Base
+key	Standard Cocaine
+key	Poor Cocaine
+key	Premium Cocaine
+key	(Hold) Snort
+blank	
+comment	##Journal##
+key	sr:"^(.+) has requested a delivery of ([0-9]+)x OG Kush (.+) for \$(\d{1,3}(?:,\d{3})*)\.$"
+key	sr:"^(.+) has requested a delivery of ([0-9]+)x Sour Diesel (.+) for \$(\d{1,3}(?:,\d{3})*)\.$"
+key	sr:"^(.+) has requested a delivery of ([0-9]+)x Green Crack (.+) for \$(\d{1,3}(?:,\d{3})*)\.$"
+key	sr:"^(.+) has requested a delivery of ([0-9]+)x Granddaddy Purple (.+) for \$(\d{1,3}(?:,\d{3})*)\.$"
+blank	
+comment	##Commande##
+key	No
+key	[Counter-offer]
+key	Sure thing
+key	r:"How about (\d+x) (.+) for \$(\d{1,3}(?:,\d{3})*)\?"
+key	Ok whatever. What time?
+key	[Schedule Deal]
+key	Shit
+key	Deal
+blank	
+key	sr:"Deal for (.+)"
+key	sr:"Hello, I'm after (\d+x) (.+)\. I can pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it."
+key	sr:"I'm after (\d+x) (.+)\. I can pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it Deal\?\?"
+key	sr:"You got (\d+x) (.+)\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it"
+key	sr:"Hey, I need (\d+x) (.+)\. I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>. Deal?"
+key	sr:"I NEED (\d+x) (.+)\. I GOT <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>\. DEAL\?"
+key	sr:"Hey, can I get (\d+x) (.+)\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>"
+key	sr:"Ay bro you got (\d+x) (.+)\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it"
+key	sr:"Hey, if you got (\d+x) (.+) I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it\. Deal\?"
+key	sr:"Whats up bro, I'm after (\d+x) (.+)\. I can pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it\."
+key	sr:"Hey, I need (\d+x) (.+)\. I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>\. Deal\?"
+key	sr:"Need me (\d+x) (.+)\! I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> yeah\?\?"
+key	sr:"Hey, have you got (\d+x) (.+)\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it"
+key	sr:"Hey dog\, I need (\d+x) (.+)\. I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>\. Deal\?"
+key	sr:"Ayo dawg\, if you got (\d+x) (.+) I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it\. Deal\?"
+key	sr:"Yo homie\, can I get (\d+x) (.+)\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>"
+key	sr:"U got (\d+x) (.+)\?\?\? I'll pay <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> for it\. DEAL\?"
+blank	
+key	Aight bro maybe next time
+key	Aight homie. What time you wanna meet?
+blank	
+key	sr:"(\d+x) (.*)\, (.+)"
+key	Not right now
+key	sr:"^Deal for (.+)<color\=#c0c0c0ff> \(Begins in (\d+) hrs\)</color>$"
+key	sr:"^Deal for (.+)<color\=#c0c0c0ff> \(Begins in (\d+) min\)</color>$"
+key	sr:"^Deal for (.+)<color\=green> \(Expires in (\d+) hrs\)</color>$"
+key	sr:"^Deal for (.+)<color\=green> \(Expires in (\d+) min\)</color>$"
+key	sr:"^Deal for (.+)<color\=#FF5555FF> \(Expires in (\d+) hrs\)</color>$"
+key	sr:"^Deal for (.+)<color\=#FF5555FF> \(Expires in (\d+) min\)</color>$"
+key	<color\=#FFB43C>Deal Expiring Soon</color>
+key	Nah nevermind man
+key	nvm
+key	Nvm
+key	Hello?? Nevermind then
+key	Forget it!
+key	r:"^(\d+)% chance of customer accepting$"
+key	Customer expectations not met
+key	Hell yeah brotha
+key	Ready to roll?
+key	Much appreciated homie
+key	Come on lets go
+key	Not too bad, I'll message you some time
+key	Actually, nevermind
+key	Ready when you are homie
+key	Thanks my man
+key	Okay
+key	Lets get this party started
+key	Awesome, thanks!
+key	Oh ok
+key	Finally
+key	Yeah??
+key	You got it?
+key	Ooooh yeah
+key	Lets get this over with
+key	Nice
+key	Don't worry about it
+key	Very nice!
+key	Sweet as my man
+key	Come on, let's do do this
+key	You finally ready?
+key	Ok fine. What time?
+key	I guess that's fine. When?
+key	Hey there 
+key	No thanks. I'll just look elsewhere
+key	Nope!! Nevermind
+key	Not what I like
+key	I don't really like that...
+key	Quit it!
+key	Oh damn, I need me more of that. I'll text you
+key	Not bad... I'll message you
+key	You insane?! No thanks
+key	You crazy? No thanks
+key	I don't think so. Nevermind
+key	hmmmmm FINE. When?
+key	NO!!! Nevermind
+key	Ok. What time you wanna meet?
+blank	
+blank	
+key	sr:"Good!! I'll see u <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+key	sr:"Good!! I'll see u <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+key	sr:"Good!! I'll see u <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+key	sr:"Good!! I'll see u <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+blank	
+key	sr:"Great, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+key	sr:"Great, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+key	sr:"Great, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+key	sr:"Great, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+blank	
+key	sr:"Alright cool, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+key	sr:"Alright cool, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+key	sr:"Alright cool, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+key	sr:"Alright cool, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+blank	
+key	sr:"Ok, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+key	sr:"Ok, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+key	sr:"Ok, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+key	sr:"Ok, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+blank	
+key	sr:"Sick as, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+key	sr:"Sick as, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+key	sr:"Sick as, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+key	sr:"Sick as, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+blank	
+key	sr:"Hell yeah my friend, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+key	sr:"Hell yeah my friend, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+key	sr:"Hell yeah my friend, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+key	sr:"Hell yeah my friend, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+blank	
+key	sr:"Cheers bro, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM\."
+key	sr:"Cheers bro, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM\."
+key	sr:"Cheers bro, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM\."
+key	sr:"Cheers bro, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM\."
+blank	
+key	sr:"Sweet as homie, I'll meet you <b>(.+)</b> between 12:00 AM and 6:00 AM."
+key	sr:"Sweet as homie, I'll meet you <b>(.+)</b> between 6:00 AM and 12:00 PM."
+key	sr:"Sweet as homie, I'll meet you <b>(.+)</b> between 12:00 PM and 6:00 PM."
+key	sr:"Sweet as homie, I'll meet you <b>(.+)</b> between 6:00 PM and 12:00 PM."
+key	behind Thompson construction and demolition
+key	Behind Thompson construction and demolition
+key	Behind Sauerkraut Supreme Pizzeria
+key	behind Sauerkraut Supreme pizzeria
+key	Basketball court
+key	at the basketball court
+key	Behind Taco Ticklers
+key	behind taco ticklers
+key	Next to barbershop
+key	next to the barbershop
+key	Next to Bud's Bar
+key	next to Bud's bar
+key	In front of motel
+key	in front of the motel
+key	Behind Hyland Range
+key	behind Hyland gun range
+key	Shipping containers near Sauerkraut Supreme
+key	behind the shipping containers near Sauerkraut Supreme
+key	North waterfront
+key	at the north waterfront
+key	at the skatepark
+key	Under west bridge
+key	under the west bridge
+key	Behind the western Gas Mart
+key	behind the western Gas Mart
+key	in the west construction site
+key	Construction site
+key	Next to the statue in the west park
+key	next to the statue in the west park
+key	Behind the construction site
+key	behind the construction site
+key	Gazebo
+key	Behind bank
+key	behind bank
+key	behind the bank
+key	Alleyway behind Top Tattoo
+key	alleyway behind Top Tattoo
+key	Grey docks building
+key	Behind fire station
+key	behind fire station
+key	Western wharf
+key	western wharf
+key	Behind medical practice
+key	behind medical practice
+key	Outside brown apartment block room #2
+key	outside room #2 of the brown apartment block
+key	Alleyway behind grocery store
+key	on the east-exterior wall of Taco Ticklers
+key	On the east-exterior wall of Taco Ticklers
+key	on the west wharf
+key	On the west wharf
+key	on the wharf west of the warehouse
+key	On the wharf west of the warehouse
+key	on the wharf near the french restaurant
+key	behind the auto shop
+key	Behind the auto shop
+key	South Overpass
+key	underneath the south end of the overpass
+key	Taco Ticklers exterior wall
+key	in the central canal near the car wash
+key	You're under arrest!
+key	Behind Randy's bait & tackle
+key	in the alleyway behind top tattoo
+key	the alleyway behind top tattoo
+key	Behind diner
+key	behind the diner
+key	Brick warehouse at the docks
+key	brick warehouse at the docks
+key	Behind Crimson Canary
+key	behind the Crimson Canary
+key	behind the motel office
+key	Behind the motel office
+key	Next to Medical Center
+key	next to Medical Center
+key	Graveyard
+key	on the graveyard
+key	Next to parking garage
+key	next to parking garage
+key	Wharf near french restaurant
+key	wharf near french restaurant
+key	Behind the shipping containers at the docks
+key	behind the shipping containers at the docks
+key	Destroyed RV
+key	destroyed RV
+key	Behind Ray's Realty
+key	behind Ray's Realty
+key	Behind Thrifty Threads
+key	behind Thrifty threads
+key	Residential park
+key	residential park
+key	Behind green house
+key	behind green house
+key	Behind the casino
+key	Behind casino
+key	behind the casino
+key	Alleyway next to HAM legal services
+key	alleyway next to HAM legal services
+key	Behind the Post Office
+key	behind the Post Office
+key	Behind the dealership
+key	behind the dealership
+key	Next to the courthouse
+key	next to the courthouse
+key	in the parking garage next to the casino
+key	In the parking garage next to the casino
+key	Behind Handy Hanks's
+key	behind Handy Hanks's
+key	Behind pawn shop
+key	behind pawn shop
+key	Next to the destroyed RV
+key	at the residential park
+key	in the alleyway next to HAM legal services
+key	outside the brick warehouse at the docks
+key	at the grey building in the docks
+key	in the alleyway behind the grocery store
+blank	
+comment	##Rang##
+blank	
+key	Street Rat
+key	Hoodlum
+key	Peddler
+key	Hustler
+key	Enforcer
+key	Shot Caller
+key	Block Boss
+key	Underlord
+key	Baron
+key	Kingpin
+key	Bagman
+key	r:"^Street Rat ([IVX]+)$"
+key	r:"^Hoodlum ([IVX]+)$"
+key	r:"^Peddler ([IVX]+)$"
+key	r:"^Hustler ([IVX]+)$"
+key	r:"^Enforcer ([IVX]+)$"
+key	r:"^Bagman ([IVX]+)$"
+key	r:"^Shot Caller ([IVX]+)$"
+key	r:"^Block Boss ([IVX]+)$"
+key	r:"^Underlord ([IVX]+)$"
+key	r:"^Baron ([IVX]+)$"
+key	r:"^Kingpin ([IVX]+)$"
+key	r:"^Unlocks at <color\=#2DB92D>Street Rat ([IVX]+)</color>$"
+key	r:"^Unlocks at <color\=#2DB92D>Hoodlum ([IVX]+)</color>$"
+key	r:"^Unlocks at <color\=#2DB92D>Peddler ([IVX]+)</color>$"
+key	r:"^Unlocks at <color\=#2DB92D>Hustler ([IVX]+)</color>$"
+key	r:"^Unlocks at <color\=#2DB92D>Enforcer ([IVX]+)</color>$"
+key	r:"^Unlocks at <color\=#2DB92D>Bagman ([IVX]+)</color>$"
+key	r:"^Unlocks at <color\=#2DB92D>Shot Caller([IVX]+)</color>$"
+key	r:"^Unlocks at <color\=#2DB92D>Block Boss ([IVX]+)</color>$"
+key	r:"^Unlocks at <color\=#2DB92D>Underlord ([IVX]+)</color>$"
+key	r:"^Unlocks at <color\=#2DB92D>Baron ([IVX]+)</color>$"
+key	r:"^Unlocks at <color\=#2DB92D>Kingpin ([IVX]+)</color>$"
+key	r:"^Unlocks at Street Rat ([IVX]+)$"
+key	r:"^Unlocks at Hoodlum ([IVX]+)$"
+key	r:"^Unlocks at Peddler ([IVX]+)$"
+key	r:"^Unlocks at Hustler ([IVX]+)$"
+key	r:"^Unlocks at Enforcer ([IVX]+)$"
+key	r:"^Unlocks at Bagman ([IVX]+)$"
+key	r:"^Unlocks at Shot Caller ([IVX]+)$"
+key	r:"^Unlocks at Block Boss ([IVX]+)$"
+key	r:"^Unlocks at Underlord  ([IVX]+)$"
+key	r:"^Unlocks at Baron ([IVX]+)$"
+key	r:"^Unlocks at Kingpin ([IVX]+)$"
+key	r:"^AVAILABLE AT PEDDLER ([IVX]+)$"
+key	r:"^AVAILABLE AT ENFORCER ([IVX]+)$"
+key	r:"^AVAILABLE AT HUSTLER ([IVX]+)$"
+blank	
+comment	##Dealer##
+blank	
+key	sr:"(.+)'s Inventory$"
+key	Hi boss, what do you need?
+key	How do I assign customers to you?
+key	You can assign customers to me with the dealer management app on your phone.
+key	r:"I need to collect the earnings <color\=#54E717>\(\$(\d{1,3}(?:,\d{3})*)\)</color>"
+key	I need to trade some items
+key	sr:"^Place <color\=#4CB0FF>packaged product</color> here and the dealer will sell it to assigned customers$"
+key	Use the <color\=#88CBFF>dealer management app</color> to assign customers to dealers.
+key	Thanks boss
+key	r:"^Alright, I'll be a dealer for you but there is a <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color> signing fee, and I'll take a <color\=#54E717>(\d+%)</color> cut of each sale\. We got a deal\?$"
+key	Deal (<color\=#54E717>$500</color>)
+blank	
+comment	##RAID##
+blank	
+key	Hey there, what can I do for you?
+key	I'd like to purchase a business
+key	I'd like to purchase a property
+key	Great idea! Which business are you interested in?
+key	The Laundromat
+key	The Post Office
+key	The Car Wash
+key	That's great to hear. Which property are you interested in?
+key	The Docks Warehouse
+key	The Barn
+key	The Bungalow
+key	The storage unit at Stash & Dash
+key	Storage Unit
+key	Okay, let me know if you change your mind.
+blank	
+comment	##Entreprises/Immobilier##
+blank	
+key	Congratulations! The business has been transferred to your name.
+key	Manage business
+key	Laundering Timeline
+key	Business Management
+key	12 Hrs
+key	24 Hrs
+key	Current total
+key	Launder
+key	All Active Laundering Operations
+key	Business
+key	Amount
+key	Time Remaining
+key	No Active Laundering Operations
+key	New Laundering Operation
+key	sr:"^(\d{1,2}) hours$"
+key	Outstanding, the property has been transferred to your name.
+key	taco ticklers? Payments are made from your online balance.
+key	car wash? Payments are made from your online balance.
+key	post office? Payments are made from your online balance.
+key	bungalow? Payments are made from your online balance.
+key	barn? Payments are made from your online balance.
+key	laundromat? Payments are made from your online balance.
+key	docks warehouse? Payments are made from your online balance.
+key	Taco Ticklers (Owned)
+key	Car Wash (Owned)
+key	Laundromat (Owned)
+key	Docks Warehouse (Owned)
+key	Bungalow (Owned)
+key	Barn (Owned)
+key	You need at least $10 cash to launder.
+blank	
+comment	##Ville##
+blank	
+key	You're coming with me!
+key	UNDER ARREST
+key	Police are nearby!
+key	WANTED
+key	WANTED DEAD OR ALIVE
+key	INVESTIGATING
+key	Cuffing...
+key	r:"^\$(\d+\.\d{2}) fine \(\$(\d+\.\d{2}) paid - insufficient cash\)$"
+key	r:"^$(\d+.\d{2}) fine (paid in cash)"
+key	r:"^(\d+) low-severity drugs confiscated$"
+key	r:"^(\d+) medium-severity drugs confiscated$"
+key	r:"^(\d+) high-severity drugs confiscated$"
+key	r:"^(\d+) possession of high-severity drug$"
+key	r:"^(\d+) possession of medium-severity drug$"
+key	r:"^(\d+) possession of low-severity drug$"
+key	r:"^(\d+) assault$"
+key	r:"^(\d+) evading arrest$"
+key	possession of low-severity drug
+key	possession of medium-severity drug
+key	possession of high-severity drug
+key	evading arrest
+key	violating curfew
+key	No plant
+key	Thanks for your purchase.
+key	Not enough cash
+key	Thanks for choosing Dan's Hardware.
+key	(Hold) Jump
+key	Dismount
+key	r:"^Hello, ([^ ]+)$"
+key	r:"^You have withdrawn ($\d{1,3}(?:,\d{3})*)$"
+key	Ow!
+key	Very Low standards.
+key	CAFE & BAKERY
+key	4G
+key	DAN'S HARDWARE
+key	HYLAND\nBANK
+key	r:CURFEW TONIGHT\n(.*)
+key	CURFEW TONIGHT\n9PM - 5AM
+key	THE BUTTER BOX
+key	Barn
+key	Lightweight Board\n$500
+key	Cruiser\n$500
+key	Golden Skateboard\n$1500
+key	Skateboard\n$250
+key	Golden Skateboard
+key	Cruiser
+key	Lightweight Skateboard
+key	Skateboard
+key	Cheap Skateboard
+key	Properties for sale
+key	Employee of \nthe month
+key	Cheap Skateboard\n$75
+key	That'll be <color\=#46CB4F>$75</color> for the Cheap Skateboard. Sound good?
+key	That'll be <color\=#46CB4F>$250</color> for the Skateboard. Sound good?
+key	That'll be <color\=#46CB4F>$500</color> for the Lightweight Skateboard. Sound good?
+key	That'll be <color\=#46CB4F>$500</color> for the Cruiser. Sound good?
+key	That'll be <color\=#46CB4F>$1,500</color> for the Golden Skateboard. Sound good?
+key	That'll be <color\=#46CB4F>$100</color> for the Frying Pan. We got a deal, partner?
+key	That'll be <color\=#46CB4F>$250</color> for the Machete. We got a deal, partner?
+key	That'll be <color\=#46CB4F>$1,000</color> for the Revolver. We got a deal, partner?
+key	That'll be <color\=#46CB4F>$2,500</color> for the M1911. We got a deal, partner?
+key	That'll be <color\=#46CB4F>$50</color> for the Revolver Ammo. We got a deal, partner?
+key	That'll be <color\=#46CB4F>$50</color> for the M1911 Magazine. We got a deal, partner?
+key	TOWN SQUARE
+key	Businesses for sale
+key	Choose Color
+key	Color
+key	Online balance only
+key	r:Total: <color\=#5AB95A>(.*)
+key	BETTER LUCK NEXT TIME...
+key	Exit Vehicle
+key	NEW REGION UNLOCKED!
+key	Get as close as possible to 21 without going bust.
+key	Open Hatch
+key	Insert Trash
+key	Press to Start
+key	Collect cash
+key	r:([0-9]+)/([0-9]+) XP
+key	Repaint vehicle
+key	CORRECT!
+key	BLACKJACK!
+key	WIN!
+key	BIG WIN!
+key	r:Players (.)/(.)
+key	Forfeit and collect $10,000
+key	Preset
+key	Answer 1
+key	Head
+key	Handbrake
+key	Waist
+key	PUSH
+key	Dealer
+key	r:"(?s)^(.)Property(.)$"
+key	r:([0-9]+) Customers\n([0-9]+) Suppliers\n([0-9]+) Dealer
+key	BET MULTIPLIER
+key	Headlights
+key	Eyewear
+key	Outerwear
+key	r:([0-9]+)km/h
+key	r:([0-9]+) km/h
+key	WESTVILLE
+key	Predict the next card to multiply your winnings!
+key	You
+key	What will the next card be?
+key	Blackjack
+key	Eyes
+key	Feet
+key	r:Confirm (.*)
+key	Hands
+key	Move Camera
+key	Ride the Bus
+key	BUST!
+key	Stand
+key	Hit
+key	Your turn!
+key	Dealer's turn...
+key	Win!
+key	Blackjack!
+key	Black
+key	Red
+key	r:"^Forfeit and collect <color\=#54E717>$(\d{1,3}(?:,\d{3})*)</color>$"
+key	Higher
+key	Lower
+key	Will the next card be higher or lower?
+key	Will the next card be inside or outside?
+key	Inside
+key	Outside
+key	Spades
+key	Diamonds
+key	Clubs
+key	Hearts
+key	What will the suit of the next card be?
+key	Tattoo Shop
+key	Manor
+key	Motel Room
+key	Jorts
+key	Skirt
+key	Long Skirt
+key	Overalls
+key	Legend Sunglasses
+key	Rectangle Frame Glasses
+key	Small Round Glasses
+key	Speed Dealer Shades
+key	Combat Boots
+key	Flats
+key	Fingerless Gloves
+key	Gloves
+key	Saucepan
+key	Porkpie Hat
+key	Chef Hat
+key	Cowboy Hat
+key	Apron
+key	Blazer
+key	Collar Jacket
+key	Tactical Vest
+key	Vest
+key	Button-Up Shirt
+key	Belt
+key	Chest
+key	Left Arm
+key	Right Arm
+key	Hair Style
+key	Rectangular Frame Glasses
+key	Speed Dealer Sunglasses
+key	Low-Quality Pseudo
+key	High-Quality Pseudo
+key	Spiky
+key	Afro
+key	High Bun
+key	Double Top Knot
+key	Side-part Bob
+key	Acid
+key	Phosphorus
+key	Long-Life Soil
+key	Extra Long-Life Soil
+key	Moisture-Preserving Pot
+key	Air Pot
+key	Full Spectrum Grow Light
+key	Pot Sprinkler
+key	Soil Pourer
+key	Packaging Station Mk II
+key	Brick Press
+key	Mixing Station Mk2
+key	Chemistry Station
+key	Smug
+key	Agitated
+key	Cuke
+key	Banana
+key	Viagor
+key	[VIEW MORE OPTIONS]
+key	Do you have a sewer key?
+key	Paracetamol
+key	Donut
+key	Viagra
+key	Mouth Wash
+key	Flu Medicine
+key	Energy Drink
+key	Motor Oil
+key	Mega Bean
+key	Chili
+key	Battery
+key	Iodine
+key	Horse Semen
+key	Trash Bag
+key	AC Unit
+key	Freestanding air conditioning unit that can heat or cool its surroundings.
+key	Spray Paint
+key	Graffiti Cleaner
+key	Electric Plant Trimmers
+key	Coffee Table
+key	Wooden Square Table
+key	Metal Square Table
+key	Floor Lamp
+key	TV
+key	Body
+key	Small Storage Rack
+key	Large Storage Rack
+key	Display Cabinet
+key	Trash Grabber
+key	Trash Can
+key	Sweatshop
+key	OG Kush Test Test
+key	Products
+key	Dealers
+key	On the Grind
+key	Getting Started
+key	Dodgy Dealing
+key	Packin'
+key	Keeping it Fresh
+key	Money Management
+key	Mixing Mania
+key	Wretched Hive of Scum and Villainy
+key	Packagers
+key	Gearing Up
+key	Moving Up
+key	Needin' the Green
+key	Clean Cash
+key	Welcome to Hyland Point
+key	You haven't recruited any dealers
+key	Player Name
+key	Drop
+key	SCORE
+key	HIGH SCORE
+key	EGG RUN
+key	Start
+key	Snake
+key	Egg Run
+key	Ctrl
+key	Pong
+key	Open your phone (press Tab) and read your messages
+key	sr:"(.+)'s favourite drug: (.+)$"
+key	<color\=#4387B4>Cocaine</color>
+key	View Cart
+key	ALL ()
+key	EST. 1904
+key	N
+key	N.E
+key	E
+key	E.S
+key	S
+key	S.W
+key	W.N
+key	A.H
+key	S.M
+key	H
+key	C
+key	V
+key	J
+key	T
+key	M
+key	F
+key	W
+key	r:([0-9]+) FPS
+key	r:"^(\d+)m$"
+key	I’ve heard you’re in some trouble. Best not to talk over your mobile phone. Go find a payphone.\n- U.N.
+key	Unknown
+key	Talk to 'U.N.' at a payphone
+key	You're in a new town with no cash and no product. Get in contact with a distant relative and get some advice.
+key	Collect the stash near the fountain
+key	Collect the stash near the canal
+key	Collect the stash behind the supermarket
+key	Head back to the RV
+key	Investigate the explosion
+key	Read the note
+key	Talk to Uncle Nelson at a payphone
+key	DEALER
+key	SUPPLIER
+key	Supplier
+key	CURFEW SOON
+key	r:CURFEW SOON\n([0-9]+) MINS
+key	Police curfew starting soon
+key	There is a <color\=#F86266>mandatory curfew</color> between 9PM and 5AM. Police will <color\=#F86266>arrest</color> you if you're seen outside.
+key	r:Police curfew in effect until ([0-9]+)AM
+key	Rank\n\n\nRequired for this region
+key	Unlock this dealer by reaching 'friendly' with one of their connections.
+key	Select a friend of an unlocked customer in your contacts app
+key	Wait for a message from a customer
+key	Open the map app to see your potential customers
+key	Schedule your first deal
+key	Complete your first deal
+key	Buy and place another grow tent
+key	Offer a free sample to a potential customer
+key	r:Complete 3 deals (.*)\/(.*)
+key	Purchase a lab oven from Oscar
+key	Cook liquid meth at the chemistry station
+key	Bake the liquid meth with the lab oven
+key	Assign a station to the chemist
+key	Place cash in the briefcase on the chemist's bed
+key	Rent a motel room
+key	Talk to the manager in the motel office
+key	Check out your motel room
+key	Recruit Benji Coleman as a dealer
+key	Collect the cash from Benji
+key	Assign at least 3 customers to Benji
+key	Talk to Benji Coleman in Motel Room #2
+key	Unlock Chloe, Ludwig, or Beth as customers
+key	Reach 'friendly' relationship status with Chloe, Ludwig, or Beth
+key	Wait for Benji to complete a deal
+key	Place the packaging station in the motel room
+key	Place the soil bag and seed vial in the motel room trash can
+key	Buy a trash bag from the hardware store
+key	Bag the contents of the trash can
+key	Dispose of the trash bag
+key	Deposit cash at an ATM
+key	the real estate agent
+key	the dealership manager
+key	the mechanic
+key	Purchase at least one mixing ingredient
+key	Wait for the mix to complete
+key	Mix a strain worth at least $60
+key	Place the mixing station
+key	Start a new mix at the mixing station
+key	Go to Gas-Mart
+key	Collect the new product
+key	Purchase a mixing station from the hardware store
+key	the arms dealer
+key	the fixer
+key	the merchant
+key	Gain access to the warehouse
+key	Place the grow tent and fill it with soil
+key	Head back to the motel room
+key	List OG Kush for sale in the product manager app
+key	Go to the hardware store
+key	Collect the dead drop
+key	Water the weed plant
+key	Sow a weed seed
+key	Harvest the weed plant once fully grown
+key	Wait for the dead drop
+key	r:Unlock 10 customers (.*)\/(.*)
+key	Save $800 for a new property
+key	Move the grow tents and packaging station to the new room
+key	Mrs. Ming at the Chinese restaurant
+key	Purchase the room above the Chinese Restaurant
+comment	//r:Earn $10,000 
+key	(.∗)\/(.∗)(.∗)\/(.∗)
+key	Purchase a business at Ray's Realty
+key	Use the laundering station to start a new laundering operation
+key	Wait for the laundering operation to complete
+key	Go to your new business
+key	Greetings mate, welcome to Hyland Auto. Come talk to me if you're interested in acquiring one of my fine automobiles.
+key	Welcome to Hyland Auto. What can I do for you?
+key	Bye
+key	I'd like to purchase a vehicle
+key	Fantastic! Which model are you interested in?
+key	The Cheetah
+key	The Hounddog
+key	The Dinkler
+key	The Bruiser
+key	The Veeper
+key	The Shitbox
+key	the Cheetah?
+key	the Hounddog?
+key	the Dinkler?
+key	the Bruiser?
+key	the Veeper?
+key	the Shitbox?
+key	Cheetah
+key	Hounddog
+key	Dinkler
+key	Bruiser
+key	Veeper
+key	Shitbox
+key	sr:"So you'd like to purchase (.+)?$"
+key	So you'd like to purchase storage unit? Payments are made from your online balance.
+key	Good doing business with ya! Your new ride is waiting outisde.
+key	Actually, nevermind.
+key	INSUFFICIENT BALANCE
+key	Oh okay, I'll be here if you change your mind.
+key	Answer phone
+key	Goddamn, good to hear your voice, buddy! Looks like our luck finally ran out - the feds have got me locked up while I wait for a trial. Glad to hear you managed to slip out, though.
+key	Back before I moved to Serena Flats, I used to live out there in Hyland Point. Not the nicest town around, but plenty of opportunity for a dru-... someone in your line of work.
+key	If memory serves, I've got some cash stashed out there. It ain't much, but it'll be enough to get you back on your feet.
+key	You can find it stashed near the <color\=#88CBFF>town hall fountain, in the canal,</color> and <color\=#88CBFF>behind the supermarket</color>. Go grab it, head back to the RV, and we'll go from there.
+key	• Collect the stash behind the supermarket
+key	• Collect the stash near the fountain
+key	• Collect the stash near the canal
+key	Stand still while you are searched
+key	All clear.
+key	sr:"'(.+)' REGION MUST BE UNLOCKED?$"
+key	View dead drop
+key	Dead Drop
+key	Town hall fountain
+key	Central canal
+key	Behind the supermarket
+key	View note
+key	Access delivery bay
+key	Delivery Bay
+blank	
+key	Use spray can
+key	Unlock next region
+key	Cartel influence in Westville
+key	Cartel influence in Downtown
+key	Cartel influence in Docks
+key	Cartel influence in Uptown
+key	Cartel influence in Suburbia
+blank	
+key	Benzies' Influence in Docks
+key	Benzies' Influence in Downtown
+key	Benzies' Influence in Uptown
+key	Benzies' Influence in Suburbia
+blank	
+key	Finishing the Job
+key	Well, sounds like you've been busy! You've got influence over nearly every corner of Hyland Point. I couldn't have done better myself, buddy. Well done.
+key	You've hurt the Benzies pretty bad, but they ain't dealt with yet. They'll keep pestering you until they're wiped out.
+key	Thomas and the last of his goons are holed up in Hyland Manor. It's a well fortified old place, so attacking them head on is a death wish. Luckily, there might be another way...
+comment	//There's an old escape tunnel that runs from the manor down to the cliff face b
+key	There's an old <color\=#4CB0FF>escape tunnel</color> that runs from the manor down to the cliff face beneath it. It's sealed up from the inside, but if you could get access to it, you could get real close to them without their knowing...
+key	I say you treat these clowns to a taste of their own medicine. If you could plant a <color\=#4CB0FF>bomb</color> in that tunnel... well, safe to say they won't be a problem no more.
+key	A bomb of that size won't be easy to come by - go ask around <color\=#4CB0FF>Koyama Chemical Company</color> and see if someone can sneak you some raw explosives. After that, <color\=#4CB0FF>Stan</color>, the weapons dealer, should be able to wire it up to a usable bomb for you.
+key	You'll also need to get into that tunnel. <color\=#4CB0FF>Sam</color>, the local construction and demolition guy can probably help you out for the right price.
+key	Time to take out the trash. Godspeed, buddy.
+key	• Talk to Billy at the chemical plant about buying explosives
+key	Talk to Billy at the chemical plant about buying explosives
+key	• Get Sam to dig access to the tunnel under Hyland Manor
+key	Get Sam to dig access to the tunnel under Hyland Manor
+key	• Trade Billy 20x cocaine in return for RDX
+key	Trade Billy 20x cocaine in return for RDX
+key	• Wait for Sam to dig access to the tunnel
+key	Wait for Sam to dig access to the tunnel
+key	Theoretically, if someone needed explosives, could you help with that?
+key	Hmmm... I guess there's some <color\=#FF6666>RDX</color> down at the plant. That would definitely get the job done.
+key	Although you'd need some heavy paperwork to get your hands on any of that stuff. Unless we could work out a special deal...
+key	Let's say, <color\=#76C9FF>20 grams of the white stuff</color>. Pure - no additives or shit. You bring me that, and you've got your RDX.
+key	I'll think about it
+key	I need access to the tunnel under Hyland Manor
+key	I can do that, but digging holes on other people's property isn't exactly legal. That sort of job is gonna cost a premium.
+key	Let's say <color\=#54E717>$10,000</color> in cash, and I can get it done for you overnight.
+key	Thank you - I'll get to work tonight. It should be done by tomorrow morning.
+key	I've got what you asked for.
+key	Thanks, here's your RDX.
+key	• Talk to Stan about turning the RDX into a bomb
+key	Talk to Stan about turning the RDX into a bomb
+key	• Kill the thief who keeps stealing Stan's supplies. He is often seen at the docks at night.
+key	Kill the thief who keeps stealing Stan's supplies. He is often seen at the docks at night.
+key	• Get Stan to turn the RDX into a bomb
+key	Get Stan to turn the RDX into a bomb
+key	Stan about turning the RDX into a bomb
+key	Can you wire up some explosives for me?
+key	Sure I can, friend. But I've got a little favour to ask in return...
+key	You see, I get my supplies in every month through a shipment at the docks. But recently, some rat bastard keeps nabbin' them before they get to me.
+key	I see him skulking around the docks at night every now and them. He needs to go. You do that for me, and I'll wire up anything you need.
+key	Sure
+key	Why not just deal with him yourself?
+key	I'm a man of God, my friend. "Thou shalt not kill" - Exodus 20:13
+key	Alright...
+key	Thanks, partner. Come let me know when it's done.
+key	I dealt with the thief who kept stealing your supplies.
+key	Buddy, you are a lifesaver - thanks for taking care of that. Now let me hold up my end of the bargain...
+key	[Hand over RDX]
+key	Woowee, this is some serious stuff, partner. Don't worry, I won't be askin' what it's for. Give me one sec...
+key	...and there you are - one bigass bomb. It's on a 45 second timer. Make sure you're not anywhere near it when it goes off.
+key	Plant the bomb under Hyland Manor
+key	Plant bomb
+key	Wait for the bomb to detonate
+key	TRUCED
+key	HOSTILE
+key	DEFEATED
+blank	
+blank	
+blank	
+key	Reduce cartel influence by unlocking customers, defeating ambushes, interrupting cartel deals, and drawing graffiti in this region.
+comment	//This what they got:
+key	Boss, some Benzies tried to jump me - I put up a fight but they got some stuff. Sorry.
+key	Well shit... that's not ideal.
+key	There's a powerful cartel in town, the <color\=#88CBFF>Benzies family.</color> I figured they'd eventually be a problem, but didn't think they'd find you this quickly...
+key	Looks like you're gonna need somewhere low key to stay for a while. Head over to the <color\=#88CBFF>motel</color> and ask about getting a room.
+key	After that, you'll be needing some new equipment. There's a hardware store just north-east of the motel. Grab a <color\=#88CBFF>grow tent, soil</color>, and <color\=#88CBFF>watering can.</color>
+key	There is a <color\=#88CBFF>map</color> on your phone. Press <color\=#88CBFF>M</color> to quickly open it.
+key	You're in a new town with no cash and no product. Get in contact with a distant relative and ask for some help.
+key	r:"^CURFEW ACTIVE\n UNTIL (\d+)AM$"
+key	I'd like to rent a room
+key	Great. It'll be <color\=#54E717>$75</color> for the week, ok?
+key	Thank you. You're in Room 1, closest to the office.
+key	Use TV
+key	Close curtains
+key	Save game
+key	Game saved!
+key	Open curtains
+key	GAME OVER!
+key	Return to menu
+key	Restart
+key	r:"10 potential customers"
+key	100 XP
+key	r:([0-9]+) / ([0-9]+) XP
+key	r:It is ([0-9]+)AM - go to sleep to progress to tomorrow
+key	r:Wait ([0-9]+)s
+key	Woah!
+key	Package at least 3x weed
+key	Order 1x OG Kush Seed from Albert Hoover
+key	Buy 1x watering can
+key	Buy 1x soil
+key	Buy 1x grow tent
+key	• Buy 1x soil
+key	• Buy 1x grow tent
+key	• Buy 1x watering can
+key	There are two types of currency: <color\=#46CB4F>cash</color> and <color\=#88CBFF>online balance</color>. Customers pay with cash, but most legal shops only accept card.
+key	Visit an <color\=#88CBFF>ATM</color> to deposit or withdraw cash.
+key	Hello there! What can I do for you?
+key	r:"^(\d+x)$"
+key	Buy 1x packaging station
+key	Open your phone and read your messages
+key	Motel Room (Owned)
+key	Television and a TV cabinet. Includes a video game console.
+key	Hey friend, you're new, right? Nice to see a fresh face in town.
+key	Buy 1x plant trimmers
+key	Buy 10x baggies
+key	Provide Benji with at least 10x Weed
+key	Whats up bro
+key	Hi dawg
+key	Evening
+key	'Sup
+key	Used to easily collect trash.
+key	I'm Dan, I run this here hardware store. What line of work are you in?
+key	You wanna try minding your own business?
+key	Drug dealer
+key	I work in agriculture
+key	Oh ain't that nice, I always fancied a bit of gardening myself. Here's some SpeedGrow on the house. Welcome to Hyland Point.
+key	Thanks
+key	Haha good one partner. Tell you what, take some SpeedGrow on the house - them 'Marijuana' plants will love it.
+key	Thanks...
+key	Oh sorry partner, didn't mean to pry. I'll let you be on your way...
+key	Much appreciated.
+key	Q
+key	Not enough space in output slot
+key	Rotate
+key	Place Item
+key	HYDROBRO
+key	Can't sleep before 6:00 PM
+key	r:"^(\d+) XP$"
+key	You're almost ready to go, but you're missing one key ingredient - <color\=#4CB0FF>weed seeds</color>.
+key	You'll need to speak to a supplier to get your hands on some seeds. I've passed your number onto <color\=#4CB0FF>Albert Hoover</color> - the local weed seed supplier.
+key	Send him a <color\=#4CB0FF>message</color> and request a <color\=#4CB0FF>dead drop</color>. I've vouched for you so you won't have to pay up front. Your order will go on your tab, which you can pay off in the future.
+key	Send Message
+key	Send me a message if you'd like to order some. Nelson has put in a good word for you, so I'll provide you a tab which you can pay off later.
+key	Hello, our mutual friend has asked me to help you acquire some Marijuana seeds.
+key	First, get a grain bag and a spore syringe. Take them both to a mushroom spawn station, where you can inject the spore syringe into the grain bag. This will produce shroom spawn.
+key	Once you've got your shroom spawn, take it to a mushroom bed that has been filled with mushroom substrate. Mix the spawn in to start the grow process.
+key	Mist your growing mushrooms with a spray bottle to keep them hydrated. You'll also need to keep them cool with an AC unit. After a little while, they'll be ready to harvest!
+key	Yeahhhh, more or less. Most of them are probably not completely non-illegal... what're you askin' for anywho?
+key	I want to pay off my debt
+key	I need to order a dead drop
+key	How do I grow shrooms?
+key	Grain Bag
+key	Bag of steriled grain with an injection port. Inject with mushroom spores to begin the cultivation process.
+key	Spore Syringe
+key	A syringe containing mushroom spores floating in a sterile liquid. Must be injected into a spawn bag to begin growing.
+key	Mushroom Substrate
+key	A big bag of smelly stuff that mushrooms love to grow in.
+key	Shroom Spawn
+key	Add mushroom spawn
+key	Use spray bottle for mushroom bed
+key	Mist the target area
+key	Break shroom spawn into small chunks
+key	Break chunks
+key	r:Mix the chunks into the soil (.*)\/(.*)
+key	r:Click and hold over mushrooms to harvest (.*)\/(.*)
+blank	
+blank	
+key	r:Assigned (.*)\/(.*)
+key	r:Assign to handler (.*)\/(.*)
+key	r:Assign to chemist (.*)\/(.*)
+key	r:Assign to cleaner (.*)\/(.*)
+key	r:Assign to botanist (.*)\/(.*)
+blank	
+key	Assign to cleaner
+key	Assign to botanist
+key	Assign to handler
+key	Assign to chemist
+key	Place cash in the chemist's locker
+key	Place cash in the botanist's locker
+key	Place cash in the cleaner's locker
+key	Place cash in the handler's locker
+key	Must be filled with substrate
+key	A grain bag that has been inocculated with a spore syringe. Ready to be combined with mushroom substrate in a mushroom bed.
+key	Temperature must be below 15 °C
+key	Spray bottle empty
+key	Spray
+key	Shroom
+key	Cool
+key	Heat
+key	(Hold) Consume
+key	You're late. Our deadlines are not suggestions. You've got another 24 hours to deliver, and your payment is halved. Don't disappoint us.
+key	Calling off the agreement with the Benzies is irreversible.
+key	They will immediately become hostile.
+key	If you're not working with us, then you're against us. You're going to regret coming to this town...
+key	I haven't been assigned any trash cans
+key	You can use your management clipboards to assign trash cans to me.
+blank	
+key	sr:Deal for the Benzies Family\\n<color\=green>\((\d+) days, (\d+) hour remaining\)
+key	sr:Deal for the Benzies Family\\n<color\=green>\((\d+) day, (\d+) hours remaining\)
+key	sr:Deal for the Benzies Family\\n<color\=green>\((\d+) day, (\d+) hour remaining\)
+key	sr:Deal for the Benzies Family\\n<color\=#F7B119>\((\d+) hours remaining\)
+key	sr:Deal for the Benzies Family\\n<color\=#F7B119>\((\d+) hour remaining\)
+key	sr:Deal for the Benzies Family\\n<color\=#FF5555>\(Overdue, (\d+) hours remaining\)</color>
+key	sr:Deal for the Benzies Family\\n<color\=#FF5555>\(Overdue, (\d+) hour remaining\)</color>
+key	(Optional) Message Thomas to call off the truce
+key	• (Optional) Message Thomas to call off the truce
+key	sr:"^• Deliver (.+) (.+) to Hyland Manor$"
+key	sr:"^Deliver (.+) (.+) to Hyland Manor$"
+key	View mailbox
+key	Hyland Manor Mailbox
+key	Insert requested product here
+key	sr:"We need (\d+x) (.+)\. You've got 3 days to get it to us. Payment is \$(\d{1,3}(?:,\d{3})*)."
+key	Drop off at Hyland Manor. Don't be late.
+key	We're not working together any more - our agreement is off.
+key	HEY! I'm really in need right now. Please tell me you've got something I can buy..?
+blank	
+blank	
+key	Cancel
+key	Insufficient online balance
+key	You can pay off your debt by placing cash in my stash. It's behind Dan's Hardware.
+key	Unlocks at Hoodlum IV
+key	Unlocks at Hoodlum II
+key	Unlocks at Street Rat IV
+key	Select items to order from Albert
+key	Select items to order from Salvador
+key	Albert Hoover's Stash
+key	Request Dead Drop
+key	Dead drops take time to fulfill, depending on the size of the order. The supplier will <color\=#88CBFF>message you</color> when it's ready.
+key	r:"^Copy. I'll message you when it's ready in about (\d+) mins.$"
+key	r:"^Copy. I'll message you when it's ready in about (\d+) hour (\d+) min.$"
+key	r:"^Copy. I'll message you when it's ready in about (\d+) hours (\d+) min.$"
+key	r:"^Copy. I'll message you when it's ready in about (\d+) hours.$"
+key	r:"^Got it. I'll let you know when it's ready. Should be about (\d+) hour (\d+) min$"
+key	r:"^Got it. I'll let you know when it's ready. Should be about (\d+) hours (\d+) min$"
+key	r:"^Got it. I'll let you know when it's ready. Should be about (\d+) mins$"
+key	r:"^Got it. I'll let you know when it's ready. Should be about (\d+) hour$"
+key	r:"^Got it. I'll let you know when it's ready. Should be about (\d+) hours$"
+key	r:"^Working on it. Should be ready in around (\d+) mins$"
+key	r:"^Working on it. Should be ready in around (\d+) hour$"
+key	r:"^Working on it. Should be ready in around (\d+) hour (\d+) min$"
+key	r:"^Working on it. Should be ready in around (\d+) hours (\d+) min$"
+key	r:"^Working on it. Should be ready in around (\d+) hours$"
+key	r:"^Wait for the dead drop (\d+)mins(\d+)mins$"
+key	I guess that's fine. When?
+key	Arghh fine. What time?
+key	Hmm ok. What time?
+key	Behind Thompson Construction
+key	behind Thompson Construction
+key	Alleyway behind the laundromat
+key	the alleyway behind the laundromat
+key	Collect Dead Drop
+key	Pawn shop west wall
+key	on the pawn shop west wall
+key	I've received <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> cash from you. Your debt is now paid off
+key	r:"^When you're ready please deposit <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> into my stash box - your debt is still unpaid.$"
+key	sr:"Your drop is ready. Grab it (.+)$"
+key	sr:"The drop is ready. You can find it in (.+)$"
+key	sr:"The drop is ready. You can find it(.+)$"
+key	sr:"The drop is ready. You can find (.+)$"
+key	sr:"Your drop is ready. Grab it (.+)$"
+key	sr:"Hey, that drop is ready (.+)$"
+key	sr:"Hey boss, I've heard there's a Benzies deal happening in (.+). Might be worth checking out.$"
+key	sr:"Hey boss, I've heard there's a Benzies deal happening in (.+). Might be worth checking out.$"
+blank	
+blank	
+key	r:Push the plunger \((\d+)%\)
+key	Insert syringe into grain bag
+key	Remove syringe cap
+key	Behind Casino
+key	it behind the casino
+key	it under the west bridge
+key	sr:"Hey, that drop is ready in (.+)$"
+key	sr:"I need a dead drop:\n(\d+x) (.+)$"
+key	sr:"I need a dead drop:\n(\d+x) (.+)\n(\d+x) (.+)$"
+key	sr:"I need a dead drop:\n(\d+x) (.+)\n(\d+x) (.+)\n(\d+x) (.+)$"
+key	sr:"I need a dead drop:\n(\d+x) (.+)\n(\d+x) (.+)\n(\d+x) (.+)\n(\d+x) (.+)$"
+key	We need to meet up
+key	Waking up at 7:00 AM
+key	Behind Gas-Mart
+key	behind the western Gas-Mart
+key	Hey, that drop is ready behind the western Gas-Mart
+key	Behind motel office
+key	Watering can empty
+key	• Buy 10x baggies
+key	• Buy 1x plant trimmers
+key	• Buy 1x packaging station
+key	Time to clean some shit up.
+key	Learn the basics of growing and selling weed.
+key	Wood coffee table. Good for placing coffee on.
+key	A small sized, 4-tier storage rack.
+key	I'd like to buy a skateboard
+key	What's up homedog, what can I do for you?
+key	Wicked sick my man, which board are you looking for?
+key	INSUFFICIENT CASH
+key	sr:"^That'll be <color\=#54E717>$(\d{1,3}(?:,\d{3})*)</color> for the (.+). Sound good?$"
+key	No problem homie, see ya later.
+key	Cheers homedog, here's your board.
+key	Contains trash
+key	A standing floor lamp. Can be switched on and off.		
+key	Old wood with some wheels nailed to it. Not fancy but it rolls.
+key	(Hold) Mount
+key	1x1m metal table. You can place stuff on it.
+key	1x1m wooden table. You can place stuff on it.
+key	Can be used to either gather up trash or to bag the contents of a trash can.
+key	A can of spray paint. Can be used to draw graffiti.
+key	Can be used to clean graffiti off a surface.
+key	Great for treating altitude sickness, and some other stuff.
+key	A large sized, 4-tier storage rack.
+key	Wooden display cabinet for putting all your fancy stuff in.
+key	Metal trash can you can place trash in.
+key	Long-lasting soil that can be used to grow 2 plants before expiring.
+key	When activated, will water the adjacent pot or grow tent.
+key	A pair of electric plant trimmers. Simply click and drag to harvest.
+key	Used to mix product with ingredients to create unique new products.
+key	When activated, will fill the adjacent pot or grow tent with soil.
+key	Extra long-lasting soil that can be used to grow 3 plants before expiring.
+key	An upgraded version of the packaging station with a rotary packing tool. Allows for much faster packing of products.
+key	A medium sized, 4-tier storage rack.
+key	Use the <color\=#88CBFF>product manager app</color> on your phone to list products for sale.
+key	Get some deals done, and start expanding your network.
+key	Bag trash
+key	<color\=#FF6455>Deal Expired</color>
+key	BODY SEARCH
+key	Hold still while I search you
+key	On your way.
+key	Thank you.
+key	You've finished a few deals and made some decent cash, but if you're looking to make real money, you'll need to expand your operations - more <color\=#88CBFF>product</color> and more <color\=#88CBFF>customers</color>.
+key	The best way to gain new customers is to give a <color\=#88CBFF>free sample</color> to a friend of an existing customer.
+key	You can view all potential customers on your <color\=#88CBFF>map</color>. Grab some weed and give them a <color\=#88CBFF>free sample</color>. With a bit of luck, they'll agree to become a customer.
+key	To keep up with more customers, you'll need more product. The motel room isn't gonna cut it for much longer - time for an upgrade.
+key	There's a cheap room for sale above the Chinese restaurant just north of your motel room. Save <color\=#88CBFF>$800</color>, then go ask about buying the room.
+key	• Save $800 for a new property
+key	The purple area indicates the <color\=#88CBFF>approximate area</color> of the customer.
+key	You'll need more space if you're looking to get serious. Time to save for and purchase a new property.
+key	Turn on
+key	Turn off
+key	Thanks for your order!
+key	Do you want to work for me as a distributor?
+key	Hmm...
+key	Mmm not bad at all... I'll message you
+key	Thanks for shopping at Dan's Hardware.
+key	Contains items
+key	r:"^<color\=#54E717>(+$\d+)</color> Curfew Bonus$"
+key	r:"^(\d+) mins remaining$"
+key	r:"^(\d+) mins restantes$"
+key	What can I do for you?
+key	A refreshing can of Cuke that leaves you feeling energized. It's heaven in a can.
+key	Elongated yellow fruit, rich in potassium.
+key	Mild over-the-counter painkiller
+key	Yummy strawberry frosted donut.
+key	Medication that is used to get you chubbed-up.
+key	Antiseptic mouth wash for a minty fresh breath.
+key	Pain reliever and mild sedative used to alleviate flu symptoms.
+key	A jerry can full of gasoline.
+key	Tasty energy drink filled with lots of yummy chemicals to make you feel refreshed. Removes the effects of drugs when consumed.
+key	Specially formulated oil used for lubricating the moving stuff in an engine.
+key	An unusually large bean of mysterious origin.
+key	Yummy spicy chili.
+key	Small battery used to power stuff.
+key	Chemical element that is an essential nutrient in a healthy diet. It also has other purposes.
+key	Like meth except legal. Used to stimulate cognition.
+key	A big jug of ethically sourced horse semen.
+key	Hey! I'm really in need right now. Please tell me you've got something I can buy..?
+key	Get out of here
+key	Follow me, I need to grab it first
+key	[Make an offer]
+key	sr:"^Potential Dealer\n(.+)$"
+key	Where is my room?
+key	You're in room 1. It's the one closest to the motel office.
+key	Nope
+key	ALREADY RECENTLY OFFERED
+key	CUSTOMER ALREADY HAS A PENDING OFFER
+key	r:"^<color\=#54E717>(\+\$\d+)</color> Quick Delivery Bonus$"
+key	• Talk to Mrs. Ming at the Chinese restaurant
+key	Pick up Baseball Bat
+key	Metal bat made for whacking baseballs, but also works pretty well as a blunt weapon.
+key	• Purchase the room above the Chinese Restaurant
+key	I'd like to buy the room
+key	Oh yes very good! <color\=#46CB4F>$800</color> for room, yes?
+key	r:"^Just reminding you that you owe me <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>. Please deposit the amount into my stash box when you're ready.$"
+key	r:"^When you're ready please deposit <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color> into my stash box - your debt is still unpaid.$"
+key	r:"I'm still currently waiting on a payment of <color\=#46CB4F>\$(\d{1,3}(?:,\d{3})*)</color>. Please deposit it into my stash box when you've got a chance."
+key	View Albert Hoover's stash
+key	r:"^You owe Albert Hoover <color\=#54E717>$(\d{1,3}(?:,\d{3})*)</color>. Insert cash and exit stash to pay off your debt$"
+key	r:"^You owe Shirley Watts <color\=#54E717>$(\d{1,3}(?:,\d{3})*)</color>. Insert cash and exit stash to pay off your debt$"
+key	Change Amount
+key	r:"^I've received \$(\d{1,3}(?:,\d{3})*) cash from you\. Your debt is now paid off\.$"
+key	r:"^I've received \$(\d{1,3}(?:,\d{3})*) cash from you\. Your debt is now \$(\d{1,3}(?:,\d{3})*)$"
+key	We've been working together for a while now, and you've proven to be quite reliable.
+key	If you're needing to order larger quantities of supplies, you can now organize an in-person meeting with me. Just send me a text.
+key	Okay. I'll be under the west bridge for the next 6 hours.
+key	Okay. I'll be under the north end of the overpass for the next 6 hours.
+key	Okay. I'll be next to the mayor's house for the next 6 hours.
+key	Agreed. I'll be under the west bridge for the next 6 hours.
+key	Agreed. I'll be next to the mayor's house for the next 6 hours.
+key	Agreed. I'll be in the west construction for the next 6 hours.
+key	Hello sir. Ready to peruse the supplies?
+key	Insufficient cash. Visit an ATM to withdraw cash.
+key	Good doing business with you, sir.
+key	I'm good thanks
+key	Thank you, very good! You can get to the room behind the restaurant, up the stairs.
+key	Close shutters
+key	Open shutters
+key	Cheers
+key	Click and hold <color\=#88CBFF>right mouse button</color> over an object to pick it up.
+key	Picking Objects Up
+key	Recruit and manage your first dealer to handle distribution for you.
+key	r:"^(\+\d+) more$"
+key	You've got a decent base of operations and a growing customer base. You'll be pulling in some proper cash now, but you'll need help to manage all your customers.
+key	Time to think about recruiting a <color\=#88CBFF>dealer</color>. There's a guy... hmm... <color\=#88CBFF>Benji Coleman</color> his name is, I think. He'll be the first dealer you can work with.
+key	You won't be able to hire a dealer until one of their friends has recommended you. Benji is friends with <color\=#88CBFF>Peggy, Beth,</color> and <color\=#88CBFF>Ludwig</color>. Focus on selling to them until one of them recommends you.
+key	Ok no problem
+key	K
+key	Ok then
+key	North arcade wall
+key	on the north exterior wall of the arcade
+key	Nvm dog
+key	Remember to list your new product for sale in the <color\=#88CBFF>product manager app</color>.
+key	Alright come on
+key	Cool
+key	Yeah?
+key	An uplifting yet easy-going strain with mild cerebral effects.
+key	r:"^(\d+) hrs$"
+key	r:"^(\d+)h$"
+key	r:"^(\d+) min$"
+key	r:UNLOCK ONE OF (.*)'S CONNECTIONS FIRST
+key	r:REACH 'FRIENDLY' WITH ONE OF (.*)'S CONNECTIONS
+key	Hey there - what can I do for you?
+key	I'd like a hair cut
+key	Hex Value
+key	APPLY
+key	R
+key	G
+key	B
+key	Receding
+key	Side part bob
+key	Shoulder length
+key	Monk
+key	Buzz cut
+key	Mid fringe
+key	The Franklin
+key	Bowl cut
+key	Long curly
+key	Free
+key	High bun
+key	Bun
+key	Fringe ponytail
+key	Double top knot
+key	Messy bob
+key	Low bun
+key	Mohawk
+key	PREVIEW
+key	Damn
+key	Come on...
+key	Come on!!
+key	Activate sprinkler
+key	It is up the stairs behind my restaurant! Go around back and you'll see.
+key	Output slot is full!
+key	Inventory won't fit everything. Some items will be placed on the pallets.
+key	Sweatshop (Owned)
+key	Alright then. What time?
+key	Thanks. Hey, my friend Benji Coleman is a dealer and can help you move your product. You should go speak to them.
+key	Cheers. My friend Benji Coleman is a dealer and might be able to help you move your stuff. You should go speak to them.
+key	You can now hire <color\=#88CBFF>Benji Coleman</color> as a dealer.
+key	Thank you. Bring me some product and assign some customers to me, and I'll get to work.
+key	With Benji's help, you'll be able to move a good quantity of product. Now it's time to start manufacturing and selling <color\=#88CBFF>higher value</color> product.
+key	You might've noticed you can buy different weed seed strains from Albert, but you can create even more unique products with a <color\=#88CBFF>mixing station</color>.
+key	At a <color\=#88CBFF>mixing station</color>, you mix products with special <color\=#88CBFF>ingredients</color> to create new mixes with <color\=#88CBFF>unique effects</color>. Customers will pay more for these products.
+key	To get started, go purchase a <color\=#88CBFF>mixing station</color> from Dan's hardware. After that, you'll want to grab something to mix with your weed from the local Gas-Mart.
+key	Oh thank god
+key	Purchase a mixing station and make your first custom mix.
+key	The business is already at maximum laundering capacity.
+key	Looks like you've reached your <color\=#88CBFF>weekly deposit limit...</color> To avoid arousing suspicion, you can only deposit so much cash each week via ATMs.
+key	If you want to convert more cash to online balance, you're gonna need to start <color\=#88CBFF>laundering</color>.
+key	Laundering involves using a legal business to conceal the origin of your less-than-legal cash.
+key	First thing's first, you're gonna need a business. Go check out <color\=#88CBFF>Rays Realty</color>. You're probably not gonna be buying out the casino any time soon, but there should be a cheap business for sale.
+key	START
+key	Use Mixing Station
+key	Insert unpackaged product and mixing ingredient
+key	CUSTOMER IS WAITING FOR A DEALER
+key	Many different items can be used as a mixer. Consider buying a few different mixing ingredients for experimenting.
+key	Hi boss, just letting you know I'm out of product.
+key	Hey boss, I've run out of product.
+key	Drag packaged product into output
+key	UNPACK
+key	r:Combine ingredients in bowl (.*)\/(.*)
+key	Start mixing machine
+key	Mixing in progress...
+key	r:"^Market Value: <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color>$"
+key	Collect output
+key	Recipe(s)
+key	That's your first mix done! There's a wide range of different <color\=#88CBFF>ingredients</color> with <color\=#88CBFF>unique effects</color>. Each one will affect the value of your product differently.
+key	Keep trying different mix recipes, and you'll be able to make some seriously valuable product.
+key	You know everything you need to get yourself established. I'll call you later when you're ready to start manufacturing some harder stuff...
+key	• Talk to the mechanic
+key	• Talk to the real estate agent
+key	• Talk to the dealership manager
+key	Talk to the mechanic
+key	Talk to the real estate agent
+key	Talk to the dealership manager
+key	Explore Hyland Point and talk to some people of interest.
+key	Huh?
+key	Low-weight plastic skateboard with increased jump height.
+key	sr:"(.+)\n\(Dealer\)$"
+key	VEHICLE MUST BE PARKED INSIDE THE SHOP
+key	I'd like to repaint my vehicle
+key	Time to make some MONEY!!!!!
+key	Play Ride the Bus
+key	Good evening
+key	Play Blackjack
+key	Decrease bet
+key	Increase bet
+key	Pull handle
+key	Place your bet and press 'ready'
+key	Ready
+key	Bet Amount
+key	r:"No worries, here you are"
+key	A potent, highly energizing strain that leaves you with a focussed buzz.
+key	Welcome to Gas-Mart
+key	sr:"^(.+) is out dealing$"
+key	Motel Room 1
+key	r:"^Waiting for players\.{3} \((\d+/\d+)\)$"
+key	Marijuana
+key	West Warehouse Wharf
+key	10K in earnings - not bad at all! Soon you'll have the capital needed to start manufacturing <color\=#88CBFF>meth</color>. But first, you're gonna need to purchase some equipment.
+key	Your best bet for getting the tools you need is the <color\=#4CB0FF>warehouse.</color> It's the local spot where you can do business with... like-minded individuals. Weapons, specialized equipment, workers for hire - all the good stuff.
+key	It's the big brick building behind the liquor store. Head down there and see if you can mosey your way in. Just keep in mind they'll only let you in once you've built a solid rep for yourself.
+key	Acquaint yourself with the inhabitants of the warehouse, the local place of business for people in your line of work.
+key	Can I come in?
+key	Reach the rank of <color\=#4CB0FF>Hoodlum V</color> to access this area.
+key	Who the hell are you? Get lost.
+key	Unpackaged items won't fit!
+key	Alleyway behind Slop Shop
+key	In the alleyway behind Slop Shop (the diner)
+key	The alleyway behind Slop Shop (the diner)
+key	Oooh yeah not bad! I'll text you
+key	DROP
+key	Item won't fit in inventory
+key	Insert soil
+key	Dispense soil
+key	Use Packaging Station Mk II
+key	Insert product into packaging
+key	Rotate Conveyor
+key	Drop Product
+key	Oh yeah, boss man told me about you. You can come in, but you'll have to wait until 6PM.
+key	A potent classic with intense sedating and euphoric effects.
+key	• Talk to the merchant
+key	• Talk to the fixer
+key	• Talk to the arms dealer
+key	Talk to the merchant
+key	Talk to the fixer
+key	Talk to the arms dealer
+key	Vibin' on the 'Cybin
+key	• Purchase a grain bag from Fungal Phil
+key	• Purchase a spore syringe from Fungal Phil
+key	• Purchase a mushroom spawn station from Oscar
+key	Use the mushroom spawn station to inocculate a grain bag
+key	Harvest the shrooms once fully grown
+key	Use
+key	Mix the shroom spawn into a mushroom bed
+key	Insert grain bag + spore syringe into slots
+key	I haven't had my fix in too long, I really need something right now bro. You got anything I can buy??
+key	Big ol' cast iron skillet. Great for cooking and beating the shit out of people (but not at the same time).
+key	Howdy, I'm Marco. If you're looking for a fresh paint job, or need your car towed, I'm the fella for the job.
+key	Enter price...
+key	What do you have for sale?
+key	Hey there, I'm Ray - Hyland Point's best real estate agent. Come talk to me if you're looking to purchase something.
+key	You can see all the available listings on the whiteboard to your left.
+key	If you want to drive through here, I'll need to search your vehicle.
+key	You need to park your car nearby for me to search it.
+key	I'm feining for something! You got anything I can buy??
+key	I haven't had my fix in too long, I really need something right now. You got anything I can buy??
+blank	
+comment	###PAWNSHOP###
+blank	
+key	Howdy, buddy. You need somethin'?
+key	I'd like to sell something
+key	Insert items for appraisal (legal items only)
+key	Let me think...
+key	r:"How does \$(\d{1,3}(?:,\d{3})*) sound?"
+key	r:"I can give you \$(\d{1,3}(?:,\d{3})*)"
+key	Lemme think...
+key	r:"How's \$(\d{1,3}(?:,\d{3})*)?"
+key	r:"I can do \$(\d{1,3}(?:,\d{3})*). We got a deal?"
+key	r:"How 'bout \$(\d{1,3}(?:,\d{3})*)?"
+key	Deal. See ya next time buddy.
+key	r:"How 'bout \$(\d{1,3}(?:,\d{3})*)?"
+key	r:"Let's call it \$(\d{1,3}(?:,\d{3})*). Deal?"
+key	Mick's Temper
+key	ACCEPT
+key	COUNTER
+key	Accept the offer or counter
+key	Aight, you got a deal
+key	That's a negative, partner.
+key	Quit wasting my time!
+key	I'm done with you. No deal.
+key	MICK DOESN'T WANT TO DO BUSINESS WITH YOU RIGHT NOW.
+blank	
+comment	###bleuball's###
+blank	
+key	Good day, what might I be able to do for you?
+key	Wooden Sign
+key	Metal Sign
+key	Wall-Mounted Shelf
+key	Coffre-fort
+key	Antique Wall Lamp
+key	Modern Wall Lamp
+key	Grandfather Clock
+key	Ol Man Jimmy's
+key	Château La Peepee
+key	Silver Watch
+key	Gold Watch
+key	Silver Chain
+key	Gold Chain
+key	Gold Bar
+key	Artwork (Beach Day)
+key	Artwork (Menace)
+key	Artwork (Offer)
+key	Artwork (Lines)
+key	Artwork (Rapscallion)
+key	Artwork (Millie)
+key	Golden Toilet
+key	Toilet (Pre-owned)
+key	1 of 1
+key	Your Message Here
+key	Out of stock
+key	A wall-mounted wooden sign that you can write on.
+key	A wall-mounted metal sign that you can write on.
+key	A 2-tier wall-mounted shelf which you can place items on.
+key	A big metal safe to store all your fancy stuff in.
+key	An antique lamp that can be placed on walls. Can't be used to grow plants, but it's great for seeing stuff.
+key	A minimalist lamp that can be placed on walls. Can't be used to grow plants, but it's great for seeing stuff.
+key	Antique grandfather clock made of walnut wood and trimmed with gold.
+key	Aged Tennessee Whisky of the finest quality.
+key	Extremely rare Château La Peepee 1969 Cabernet Sauvignon.
+key	Fancy French Champagne in a gold-plated bottle.
+key	Solid silver wrist watch to tastefully display your mild affluence.
+key	Solid gold wrist watch to tastefully display your wealth.
+key	Absolute necessity for a budget baller.
+key	Absolute necessity for a baller.
+key	A bar of solid gold. Extremely heavy and valuable.
+key	A fun day at the beach for everyone.
+key	Some people just can't be reasoned with...
+key	It's always nice to help a friend in need.
+key	What does it all mean?
+key	This guy seems enthusiastic.
+key	A very good girl.
+key	Gold-plated toilet for the most discerning shitter.
+key	A ceramic toilet for disposing of waste matter.
+key	Huh!?
+key	Hiya there, can I help you with something?
+key	I'd like to browse your stock
+key	Thank you!
+key	Order won't fit in inventory
+key	Apply PGR
+key	r:Cover soil with PGR (.*)
+key	Already contains PGR
+key	Apply Speed Grow
+key	r:Cover soil with Speed Grow (.*)
+key	Already contains Speed Grow
+key	Apply Fertilizer
+key	r:Cover soil with Fertilizer (.*)
+key	Already contains Fertilizer
+key	Only open after 6PM
+key	View Cart (3 items)
+key	Does not match type requirement
+key	Supplier Meeting
+key	Yes?
+key	Alright fine
+key	Hey!
+key	Mix Already Exists
+key	You are providing more items than required.
+key	Skate park
+key	What's your problem?
+key	Owww...
+key	Stand still - you're under arrest.
+key	Cheers dog
+key	Come on come on!
+key	Yes!!!
+key	Inventory full
+key	(Hold) Dump Contents
+key	The deal is off. This is not what I wanted.
+key	Nope man
+key	r:Pick up $(\d{1,3}(?:,\d{3})*)
+key	Pick up Cuke
+key	Oh no!
+key	Yikes!
+key	The hell bro?
+key	Mornin` dude
+key	Not interested, sorry
+key	Brown apartment block
+key	Behind auto shop
+key	What the hell?
+key	What!?
+key	Shit!
+key	Holy hell!
+key	Ouch!
+key	Damn!
+key	Goddamn!
+key	Get away!
+key	Crap!
+key	Oof!
+key	Woah!
+key	Holy shit!
+key	Dude!
+key	Woah man...
+key	Thanks, we're done.
+key	The hell?
+key	Bro...
+key	Not again...
+key	Drag 20x product into input slots
+key	r:"^Insert <color\=#FFC73D>(\d+x)</color> coca leaves and <color\=#FFC73D>(\d+x)</color> gasoline$"
+key	Use Cauldron
+key	Use Brick Press
+key	You're welcome friend. If you need special equipment or supplies, Oscar has what you need.
+key	You've reached your ATM daily deposit limit. If you want to convert more cash to online balance, you'll need to start laundering cash through a business.
+key	INVENTORY FULL
+key	Classic double-kick popsicle skateboard. Use it to get around faster than on-foot.
+key	Cruiser skateboard designed for high-speed, straight line motion. Not particularly agile.
+key	Tasteful gold-plated skateboard. High top speed but slow acceleration.
+key	r:"<color\=#16F01C>$(\d{1,3}(?:,\d{3})*)</color> Laundered"
+key	r:"<color\=#16F01C>\$(\d{1,3}(?:,\d{3})*)</color> Laundered"
+key	sr:"^Select items to order from (.+)$"
+key	Thanks. By the way, my friend Shirley can hook you up with pseudo. I've passed your number on to her.
+key	You can now order <color\=#88CBFF>pseudo</color> from Shirley. Pseudo is the main precursor ingredient for <color\=#88CBFF>methamphetamine</color>.
+key	Heyo, I'm Shirley. I work in the pharmaceutical business, and heard you got a nasty cough...
+key	If you're in need of some pseudo, I'm your gal. Send me a message and we'll figure something out
+key	Hey, I'm Sal. You need Coca seeds? You speak to me.
+key	Send me a message if you want to order a drop.
+key	You can pay off your debt by placing cash in my stash. It's on the west face of the warehouse.
+key	You can pay off your debt by placing cash in my stash. It's behind the Church.
+key	You can pay off your debt by placing cash in my stash. It's behind the downtown Gas-Mart.
+key	If you're wanting to get into the art of cultivating magic mushrooms, you're in luck!
+key	Spores, grain bags, substrate - you need it, just let me know.
+key	Shirley Watts's Stash
+key	Salvador Moreno's Stash
+key	r:"^You owe Shirley Watts <color\=#54E717>$(\d{1,3}(?:,\d{3})*)</color>. Insert cash and exit stash to pay off your debt$"
+key	r:"^You owe Salvador Moreno <color\=#54E717>$(\d{1,3}(?:,\d{3})*)</color>. Insert cash and exit stash to pay off your debt$"
+key	View Salvador Moreno's stash
+key	View Shirley Watts's stash
+key	COOK
+key	Ready to begin cooking
+key	Open oven door
+key	Pour liquid into tray
+key	Close oven door
+key	Start oven
+key	Place items onto tray
+key	Ready to collect product
+key	Use hammer to break up the product
+key	COLLECT
+key	Use Mixing Station Mk2
+key	Use Lab Oven
+key	Use Chemistry Station
+key	Place cookable item in ingredient slot
+key	Access coffee table
+key	Unlock this supplier by reaching 'friendly' with one of their connections.
+key	Damn, that's pretty nice. You'll hear from me soon
+key	How's it goin' my man?
+key	I'd like to get a tattoo
+key	Thanks, we're done.
+key	Come on come on!
+key	Post Office (Owned)
+key	Nevermind!
+key	TOO LONG!! Nevermind
+key	My vehicle is stuck
+key	Thanks buddy
+key	Alright then, I've moved it just outside. Try not to do that again...
+key	Damn it fine. What time?
+key	Hold on
+key	One moment please
+key	Wait! You're under arrest
+key	What's wrong with you?
+key	Damn!
+key	Holy hell!
+key	Holy shit!
+key	Are you blind??
+key	Aim
+key	Cock/Fire
+key	assault with a deadly weapon
+key	discharge of a firearm in a public place
+key	Revolver Cylinder
+key	Cheapass 6-shot revolver probably made by communists in the 70s. Needs to be manually cocked before each shot.
+key	Big sharp machete.
+key	Contains 6 rounds for the Revolver.
+key	Oscar says thanks
+key	STOP
+key	r:"^([0-9]+) mins left$"
+key	7-round magazine for the M1911 handgun.
+key	r:"^Drag (\d+x) product into input slots
+key	r:"^\$([0-9]+)M$"
+key	r:"^\$([0-9]+)K$"
+key	Combine ingredients in beaker
+key	r:Stir mixture (.*)
+key	Lower boiling flask
+key	Pour mixture into boiling flask
+key	Raise boiling flask above burner
+key	r:Start burner (.*)
+key	Cooking in progress...
+key	We Need To Cook
+key	Unfavourable Agreements
+key	Read the message from the unknown contact
+key	Meet the stranger at the parking lot next to Taco Ticklers
+key	You wanted to meet?
+key	Ah, it's you... I'm Thomas. I believe we share a similar line of work.
+key	I'd like to apologise for the minor altercation we had earlier involving your RV. We have a rather successful operation here in Hyland Point, and we're not keen on sharing the market.
+key	Go ahead
+key	However, I'd like to extend an offer. You will sell us product on an ongoing basis; 2-3 times per week. Large quantities and wholesale prices.
+key	Additionally, you will refrain from dealing with customers outside of Northtown and Westville. The rest of Hyland Point is our territory - end of story.
+key	What's in it for me?
+key	In return, we will not blow up any more of your property, and will not harass you in any way. You're free to continue operating in your corner of the market, as long as you uphold your end of the deal.
+key	How much will you pay me?
+key	Certainly not market prices - that's for sure. About half of what you'd usually get. We've got to make money somehow, don't we?
+key	Anything else?
+key	How much product do you need?
+key	10-15g a few times a week. Once we know you're reliable, the quantity will increase.
+key	[AGREE TO DEAL]
+key	Good choice. You keep that product coming, stay out of our territory, and we'll get along just fine. You'll be hearing from us soon.
+key	And by the way, step out of line in any way, and you're done for. Take care...
+key	[REFUSE DEAL]
+key	Maybe I wasn't clear - you WILL be working with us. And if you don't, we're going to make your life very, very difficult. Is that clear?
+key	Fine, you've got a deal.
+key	Crystal clear. Now piss off.
+key	Very well - see you around...
+blank	
+key	I have a business proposition I would like to discuss with you. Meet me at the parking lot next to Taco Ticklers. I'll be in the black SUV.
+key	You're not going to get too far if you're only pushing weed. Time to move onto something a bit harder.
+key	Oscar will sell everything you need to make meth, with the exception of <color\=#4CB0FF>pseudo</color>. For that, you're gonna need to hook yourself up with a supplier.
+key	I don't know any pseudo suppliers, so you're on your own for this one. There ought to be someone in <color\=#4CB0FF>Westville</color> that can get you what you need.
+key	Open up your contacts app and look for a supplier in Westville. Keep unlocking customers in that region, and you'll get their attention in no time.
+key	• Unlock the pseudo supplier in Westville (see contacts app for more info)
+key	• Purchase a chemistry station from Oscar
+key	• Purchase a lab oven from Oscar
+key	• Message Shirley about buying some pseudo
+key	• Purchase phosphorus from Oscar
+key	• Purchase acid from Oscar
+key	Unlock the pseudo supplier in Westville (see contacts app for more info)
+key	Purchase a chemistry station from Oscar
+key	Purchase a lab oven from Oscar
+key	Message Shirley about buying some pseudo
+key	Purchase phosphorus from Oscar
+key	Purchase acid from Oscar
+key	No, not right now
+key	Thanks for shopping with Oscar
+key	Hey there
+key	No thanks bro
+blank	
+key	You've been a good customer - I'll start doing in-person meetings with you now if you want to buy larger quantities.
+key	Send me a message when you want to meet.
+key	If you're looking to get real serious, I can deliver seeds straight to any of your properties. Just use your deliveries app to place an order, and I'll get it to you in no time.
+key	Heyo - if you're looking to streamline, I'm now doing deliveries. Use your deliveries app to place an order and I'll get it to you ASAP.
+key	Goddamn, that's nice!! I'll message you later
+key	Greetings. You can now get your supplies delivered directly to your properties. Use the deliveries app on your phone to place an order.
+key	Select a destination
+key	Selected destination has no loading docks
+key	Nah, not for me dog
+key	I don't think so...
+key	Not interested
+key	SAMPLE ALREADY OFFERED TODAY
+key	Ew, no.
+key	One moment bro...
+key	Not yet
+key	Mornin' dude
+key	Heyo
+key	Argh! That's nasty
+key	Ok...
+key	Come on, I need it now!
+key	Ready yet??
+key	Ready??
+key	Please tell me you're ready...
+key	Goddammit!!
+key	Piss off!
+key	Oh shit!
+key	I don't think so...
+key	Stop!
+key	Thanks. Hey, I know a guy called Salvador who can hook you up with coca seeds. I've given your number to him.
+key	You can now order <color\=#88CBFF>coca seeds</color> from Salvador. Coca plants yield <color\=#88CBFF>coca leaves</color>, which are the main precursor ingredient for <color\=#88CBFF>cocaine</color>.
+key	r:Click and hold over leaves to harvest (.)/(.)
+key	r:Click leaves to harvest (.)/(.)
+key	Good doin' business
+key	Use Drying Rack
+key	Combine leaves and gasoline in cauldron
+key	Start cauldron
+key	Powerful stimulant commonly snorted for a euphoric but short-lived high.
+key	r:Pour product into mould (.)/(.)
+key	Rotate handle quickly to press product
+key	Hold still - you are under arrest!
+key	No Recipe Specified
+key	Pretty good. I'll message you soon
+key	Cheers. My friend Molly Presley is a dealer and might be able to help you move your stuff. You should go speak to them.
+key	Baseball Bat
+key	Pump Shotgun
+key	Short-barrel pump shotgun. Deadly at close range.
+key	Shotgun Shell
+key	A single 12-gauge shotgun shell.
+key	In use by workers
+key	Hey! I really need some of your stuff right now... you got anything?
+key	Hey, you've been great to work with so I'm willing to start doing in-person meetings with you. At a meeting, you buy as much pseudo as you can carry - no more order limits.
+comment	//Hé, tu as été génial à travailler avec moi, je suis prêt à commencer à faire des réunions en personne. Lors d'une réunion, tu achètes autant de pseudo que tu peux - plus de limites.
+key	Just send me a text if you'd like to meet.
+key	r:"Owned Vehicle\n(.+)$"
+key	Bin is full
+key	No issues.
+key	I'll be done shortly
+key	sr:"(.+) Trunk$"
+key	Stay here while I search your vehicle
+blank	
+comment	##Entrepôt##
+blank	
+key	Oh yeah, boss man told me about you. Come in.
+key	Melee weapons - blunt and sharp, and of course, firearms. Ammo too. I get more stuff in stock every now and then.
+key	Are these weapons legal?
+key	Yeahhhh, more or less. Most of them are probably not completely non-illegal… what're you asking' for anywho?
+key	sr:"That'll be <color\=#54E717>$(\d{1,3}(?:,\d{3}))</color> for the (.+). We got a deal, partner?"
+key	I'm looking for some weaponry.
+key	Evenin' partner, what can I do you for?
+key	Good idea my friend. What are you after?
+key	Ammo
+key	Ranged
+key	Melee
+key	Fat Cum
+key	I'm looking for some weaponry.
+key	Machete
+key	Frying Pan
+key	Here's the ranged weapons, let me know what tickles your fancy.
+key	M1911
+key	M1911 handgun. A true American classic.
+key	Revolver
+key	Here's my range of ammo, what sort do you need?
+key	M1911 Magazine
+key	Revolver Ammo
+key	Howdy buddy. If you’re looking for protection, you’ve come to the right place.
+key	What do you sell?
+key	Here's my selection of melee weapons, let me know what catches your eye.
+key	sr:"^That'll be <color\=#54E717>$(\d{1,3}(?:,\d{3}))</color> for the (.+). We got a deal, partner?"
+key	Alright then. You know where to find me if you change your mind.
+key	Thank you partner.
+key	Hello there, you smell nice...
+key	Piss off
+key	Hehe nothing... just Oscar being friendly. If you need special equipment or supplies, Oscar has what you need.
+key	What sort of stuff do you sell?
+key	Oscar sells special equipment and supplies.
+key	Yeah okay thanks...
+key	Evenin' there, what can I do for ya?
+key	A common ingredient used in a chemistry station.
+key	Common chemical ingredient in powder form. Used in matches and meth.
+key	A special metal pot with moisture-preserving functionality. Soil will lose moisture 40% slower.
+key	General-purpose chemistry station used for mixing and cooking.
+key	Special-purpose laboratory oven for cooking/drying out substances.
+key	Hang up organic items (weed, coca leaves) here to improve their quality.
+key	Industrial brick press used to squish stuff into bricks.
+key	Industrial cauldron used for boiling a lot of stuff at once.
+key	An upgraded model of the mixing station with automatic ingredient insertion, and faster mix times.
+key	Fancy hand woven fabric pot that keeps roots ventilated. Boosts plant growth speed by 15%, but also increases moisture drain by 30%.
+key	Very fancy full-spectrum grow light. Stimulates plant growth 30% faster than halogen. Must be placed on a suspension rack.
+key	Open safe
+key	Safe
+key	You the new guy in town?
+key	Probably
+key	Haha very cute. I’m Manny. I’m the local fixer. You looking to hire workers, you talk to me.
+key	How much does it cost to hire someone?
+key	Depends on what sort of talent you need. Cleaners and Packagers are pretty cheap, Botanists a bit more, and Chemists are the most expensive.
+key	Evening. What do you need?
+key	Nothing
+key	I want to hire an employee
+key	I can help you with that. What sort of employee are you looking for?
+key	Cleaner (picking up trash, emptying trash cans)
+key	Botanist (planting, plant maintenance, harvesting)
+key	Handler (packaging, moving items)
+key	Chemist (chemistry station, lab oven, cauldron, mixing station)
+key	Where do you want them? Keep in mind you'll have to provide a bed for this employee.
+key	sr:"^That'll be a <color\=#54E717>$(\d{1,3}(?:,\d{3})?)</color> signing free, and the employee's daily wage will be <color\=#54E717>$(\d{1,3}(?:,\d{3}))</color>.$"
+key	Cheers. I'll send your new employee over to your property now. I'm also giving you a clipboard, which you can use to manage your employees and equipment.
+key	Cheers. I'll send your new employee over to your property now.
+key	r:EMPLOYEE LIMIT REACHED (.*)\/(.*)
+comment	##Salariés##
+key	Employees
+key	Cleaners
+key	• Pick up trash\n\n• Bag full trash \n  cans\n\n• Dispose of full \n  trash bags
+key	Handlers
+key	• Package product\n\n• Transport items\n  between stations,\n  storage racks,\n  loading bays, etc.
+key	Botanists
+key	• Sow seeds\n\n• Water plants\n\n• Apply additives\n\n• Harvest plants\n\n• Use drying racks
+key	Chemists
+key	• Use chemistry \n  stations\n\n• Use lab ovens\n\n• Use cauldrons\n\n• Use mixing stations
+key	Daily wage:
+blank	
+key	That'll be a <color\=#54E717>$1,000</color> signing free, and the employee's daily wage will be <color\=#54E717>$200</color>.
+key	That'll be a <color\=#54E717>$1,000</color> signing free, and the employee's daily wage will be <color\=#54E717>$200</color>.
+key	That'll be a <color\=#54E717>$1,000</color> signing free, and the employee's daily wage will be <color\=#54E717>$200</color>.
+key	That'll be a <color\=#54E717>$1,000</color> signing free, and the employee's daily wage will be <color\=#54E717>$200</color>.
+blank	
+key	Where you do want them? Keep in mind you'll have to provide a bed for this employee.
+key	Good. I'm Manny. I'm the local fixer. You looking to hire workers, you talk to me.
+key	Management Clipboard
+key	Clipboard used to manage equipment and employees.
+key	Deselect All
+key	Select/Deselect
+key	Nothing selected
+key	Botanist
+key	Manage Botanist
+key	Assigned Pots
+key	Supplies
+key	Access locker
+key	Manage Storage
+key	Rename
+key	Assigned
+key	Learn how to manage botanists.
+key	Use the management clipboard to assign the botanist to a bed
+key	Use the management clipboard to assign the botanist to a locker
+key	Use the management clipboard to assign the cleaner to a locker
+key	Use the management clipboard to assign the chemist to a locker
+key	Use the management clipboard to assign the handler to a locker
+key	Assign a supplies source to the botanist
+key	Assign a pot or grow tent to the botanist
+key	Set the pot/grow tent destination.
+key	Place cash in the briefcase on the botanist's bed
+key	Learn how to manage chemists.
+key	Use the management clipboard to assign the chemist to a bed
+key	Learn how to manage cleaners.
+key	Use the management clipboard to assign the cleaner to a bed
+key	Assign a trash can to the cleaner
+key	Place cash in the briefcase on the cleaner's bed
+key	Learn how to manage packagers.
+key	Use the management clipboard to assign the packager to a bed
+key	Assign a packaging station to the packager.
+key	Place cash in the briefcase on the packager's bed
+key	r:Pots/Drying Racks (.*)
+key	Select
+key	Select Supplies Source
+key	Select an object or employee to manage it
+key	(Hold) Select Multiple
+key	Assign Pots/Drying Racks
+key	r:Assign Pots/Drying Racks (.*)
+key	Manage Packaging Station
+key	Manage Mixing Station
+key	Manage Pot
+key	r:Manage (\d+x) Packaging Station
+key	r:Manage (\d+x) Mixing Station
+key	r:Manage (\d+x) Pot
+key	Assign bed
+key	Open briefcase
+key	Briefcase
+key	r:"^Assigned to (.+)$"
+key	r:"^(.+)'s Briefcase$"
+key	r:"^(.+) will draw his daily wage of <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color> from this briefcase.$"
+key	r:"^(.+) will draw her daily wage of <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color> from this briefcase.$"
+key	r:"^(.+) will draw his daily wage of <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color> from this locker$"
+key	r:"^(.+) will draw her daily wage of <color\=#54E717>\$(\d{1,3}(?:,\d{3})*)</color> from this locker$"
+key	r:"^(.+) Locker$"
+key	Any
+key	^Harvested product will be automatically moved to the destination by the assigned botanist
+key	Additive 3
+key	Additive 2
+key	Additive 1
+key	Seed
+key	Select destination
+key	^Output will be automatically moved to the destination by the assigned chemist
+key	^Mixing station must contain at least this many product/mixers before mixing starts
+key	Threshold
+key	^Output will be automatically moved to the destination by the assigned packager
+key	Cleaner
+key	Manage Cleaner
+key	Assigned Trash Cans
+key	r:Assigned Trash Cans (.*)\/(.*)
+key	Assign Trash Cans
+key	r:Assign Trash Cans (.*)\/(.*)
+key	Handler
+key	Manage Handler
+key	Assigned Packaging Stations
+key	Jesse Obama
+key	Add New
+key	Select a single instance to use this
+key	Multi-editing not supported
+key	Source
+key	To
+key	From
+key	Routes
+key	r:Assigned Stations (.*)\/(.*)
+key	Select source
+key	Assign Packaging Stations
+key	r:Assign Packaging Stations (.*)\/(.*)
+key	Manage Chemist
+key	Chemist
+key	Assigned Stations
+key	Assign Stations
+key	r:Assign Stations (.*)\/(.*)
+blank	
+key	Your services are no longer required.
+key	Why aren't you working?
+key	I need to transfer you to another property
+key	Hi boss
+key	Sorry boss, I need to be assigned a bed before I can get to work.
+key	How do I assign your bed?
+key	Ok
+key	You can use your management clipboard for that.
+key	Oh okay... I'll finish my current task and leave after that. Are you sure you want me to stop working for you?
+key	Sorry boss, my shift ends at 4AM.
+key	Sorry boss, I haven't been paid to work today.
+key	How do I pay you?
+key	You can place cash in the briefcase on my bed.
+key	There is a pot ready for sowing, but I don't have any seeds for it.
+key	How can I fix this?
+key	Make sure I have the right seeds in my supplies stash.
+key	There's nothing for me to do right now.
+key	I need one of my assigned stations to have enough product and packaging to get to work.
+key	I haven't been assigned any stations.
+key	You can use your management clipboards to assign stations to me.
+key	Set the pot/grow tent destination
+key	I'd like to pawn something
+blank	
+comment	##Couleurs##
+key	(White)
+key	(HotPink)
+key	(BrightPink)
+key	(Magenta)
+key	(Purple)
+key	(DeepPurple)
+key	(Navy)
+key	(DeepBlue)
+key	(Blue)
+key	(SkyBlue)
+key	(Cyan)
+key	(DarkGreen)
+key	(LightGreen)
+key	(Lime)
+key	(Yellow)
+key	(Beige)
+key	(Coral)
+key	(Brown)
+key	(Tan)
+key	(Orange)
+key	(Crimson)
+key	(Red)
+key	(LightRed)
+key	(Black)
+key	(Charcoal)
+key	(DarkGrey)
+key	(LightGrey)
+key	White
+key	HotPink
+key	BrightPink
+key	Magenta
+key	Purple
+key	DeepPurple
+key	Navy
+key	DeepBlue
+key	Blue
+key	SkyBlue
+key	Cyan
+key	DarkGreen
+key	LightGreen
+key	Lime
+key	Yellow
+key	Beige
+key	Coral
+key	Brown
+key	Tan
+key	Orange
+key	Crimson
+key	Red
+key	LightRed
+key	Black
+key	Charcoal
+key	DarkGrey
+key	LightGrey
+key	Dull Red
+blank	
+comment	##Vêtements##
+key	Bucket Hat
+key	V-Neck Shirt
+key	Button-Up Shirt (Rolled)
+key	VNeck
+key	V-Neck Shirt
+key	Shirt with a v-shaped neck.
+key	sr:"Vest (.+)$"
+key	Vest
+key	Warm chest, cold arms.
+key	sr:"T-Shirt (.+)$"
+key	T-Shirt
+key	It's a t-shirt.
+key	TacticalVest
+key	sr:"Tactical Vest (.+)$"
+key	Very tough looking vest. It doesn't actually block bullets, though.
+key	SpeedDealerShades
+key	sr:"Speed Dealer Shades (.+)$"
+key	Shady looking shades.
+key	sr:"Sneakers (.+)$"
+key	Sneakers
+key	Laced sneakers.
+key	SmallRoundGlasses
+key	sr:"Small Round Glasses (.+)$"
+key	For when you only want to use 20% of your vision.
+key	sr:"Skirt (.+)$"
+key	Skirt
+key	Tubular fabric.
+key	Saucepan
+key	It's stylish AND functional!
+key	sr:"Sandals (.+)$"
+key	Sandals
+key	Very stylish and versatile footwear.
+key	RectangleFrameGlasses
+key	sr:"Rectangle Frame Glasses (.+)$"
+key	Rectangle frame glasses.
+key	PorkpieHat
+key	sr:"Porkpie Hat (.+)$"
+key	A must-have for an aspiring kingpin.
+key	sr:"Overalls (.+)$"
+key	Overalls
+key	Pants that go over your shoulders.
+key	LongSkirt
+key	sr:"Long Skirt (.+)$"
+key	Long tubular fabric. A truly racy garment if you're Mormon.
+key	LegendSunglasses
+key	sr:"Legend Sunglasses (.+)$"
+key	Sunglasses that can only be worn by legends.
+key	sr:"Shorts Jeans (.+)$"
+key	Shorts Jeans
+key	Abhorrent abomination.
+key	sr:"Jeans (.+)$"
+key	Jeans
+key	The classic pant.
+key	sr:"Gloves (.+)$"
+key	Gloves
+key	Gloves.
+key	sr:"Flats (.+)$"
+key	Flats
+key	Flats, typically worn by women, but you can also hear them as a man too.
+key	FlatCap
+key	sr:"Flat Cap (.+)$"
+key	A cap that somebody drove over.
+key	FlannelShirt
+key	sr:"Flannel Shirt (.+)$"
+key	The shirt of choice for internet music critics.
+key	FingerlessGloves
+key	sr:"Fingerless Gloves (.+)$"
+key	Fingerless gloves.
+key	DressShoes
+key	sr:"Dress Shoes (.+)$"
+key	Fancy shiny dress shoes.
+key	CowboyHat
+key	sr:"Cowboy Hat (.+)$"
+key	Rootin' tootin' cowboy hat.
+key	CombatBoots
+key	sr:"Combat Boots (.+)$"
+key	Big ol heavy duty stompers.
+key	CollarJacket
+key	sr:"Collar Jacket (.+)$"
+key	Jacket with an upturned collar.
+key	ChefHat
+key	sr:"Chef Hat (.+)$"
+key	Traditional headwear for a Chef. Perfect for concealing a rodent in.
+key	CargoPants
+key	sr:"Cargo Pants (.+)$"
+key	Cargo pants with lots of pockets (decorative pockets).
+key	sr:"Cap (.+)$"
+key	Cap
+key	Classic and timeless cap.
+key	ButtonUp_Rolled
+key	sr:"Button-Up Shirt (Rolled) (.+)$"
+key	A button-up shirt featuring permanently rolled sleeves.
+key	ButtonUp
+key	sr:"Button-Up Shirt (.+)$"
+key	Sophisticated choice for covering up your disgusting body.
+key	BucketHat
+key	sr:"Bucket Hat (.+)$"
+key	Not actually shaped like a bucket.
+key	sr:"Blazer (.+)$"
+key	Blazer
+key	Blazer/sports jacket/suit - who knows the difference.
+key	sr:"Belt (.+)$"
+key	Belt
+key	Very useful for holding up your pants.
+key	sr:"Apron (.+)$"
+key	Apron
+key	Apron.
+blank	
+comment	##TOP TATTOO##
+blank	
+key	Heart
+key	Web
+key	Weed
+key	Peace
+key	Alien
+key	Sword
+key	Bird
+key	Egg
+key	Dead face
+key	Teardrop
+key	Forehead cross
+key	Tribal
+blank	
+blank	
+key	r:(.*), Behind Thompson construction and demolition
+key	r:(.*), Behind Sauerkraut Supreme Pizzeria
+key	r:(.*), Basketball court
+key	r:(.*), Behind Taco Ticklers
+key	r:(.*), Next to barbershop
+key	r:(.*), Next to Bud's Bar
+key	r:(.*), In front of motel
+key	r:(.*), Behind Hyland Range
+key	r:(.*), Shipping containers near Sauerkraut Supreme
+key	r:(.*), North waterfront
+key	r:(.*), Under west bridge
+key	r:(.*), Behind the western Gas Mart
+key	r:(.*), Construction site
+key	r:(.*), Next to the statue in the west park
+key	r:(.*), Behind the construction site
+key	r:(.*), Gazebo
+key	r:(.*), Behind bank
+key	r:(.*), Alleyway behind Top Tattoo
+key	r:(.*), Grey docks building
+key	r:(.*), Behind fire station
+key	r:(.*), Western wharf
+key	r:(.*), Behind medical practice
+key	r:(.*), Outside brown apartment block room #2
+key	r:(.*), Alleyway behind grocery store
+key	r:(.*), On the east-exterior wall of Taco Ticklers
+key	r:(.*), On the west wharf
+key	r:(.*), On the wharf west of the warehouse
+key	r:(.*), Behind the auto shop
+key	r:(.*), South Overpass
+key	r:(.*), Taco Ticklers exterior wall
+key	r:(.*), Behind Randy's bait & tackle
+key	r:(.*), Behind diner
+key	r:(.*), Brick warehouse at the docks
+key	r:(.*), Behind the motel office
+key	r:(.*), Next to Medical Center
+key	r:(.*), Graveyard
+key	r:(.*), Next to parking garage
+key	r:(.*), Wharf near french restaurant
+key	r:(.*), Behind the shipping containers at the docks
+key	r:(.*), Behind Ray's Realty
+key	r:(.*), Behind Thrifty Threads
+key	r:(.*), Residential park
+key	r:(.*), Behind green house
+key	r:(.*), Behind the casino
+key	r:(.*), Behind casino
+key	r:(.*), Alleyway next to HAM legal services
+key	r:(.*), Behind the Post Office
+key	r:(.*), Behind the dealership
+key	r:(.*), Next to the courthouse
+key	r:(.*), Behind Handy Hanks's
+key	r:(.*), Central canal
+key	r:(.*), In the parking garage next to the casino
+key	r:(.*), Next to the destroyed RV
+key	r:(.*), at the residential park
+key	r:(.*), in the alleyway next to HAM legal services
+key	r:(.*), outside the brick warehouse at the docks
+key	r:(.*)Docks, outside the brick warehouse at the docks
+key	r:(.*), at the grey building in the docks
+key	r:(.*), in the alleyway behind the grocery store
+key	r:(.*), it in the alleyway behind the grocery store
+key	r:(.*), in Downtown, behind the diner.

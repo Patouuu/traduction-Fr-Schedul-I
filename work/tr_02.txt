@@ -1,0 +1,300 @@
+1|Feuille de route avant la sortie
+2|Lundi 10\nCoop et livraisons\n\nLundi 17\nCasino\n\nSamedi 22\nBoutique, déco murale, prêteur sur gages\n\nLundi 24 - Sortie !\n\n\n
+3|Ceci est une version bêta du jeu : les sauvegardes peuvent être corrompues. \nNe charge aucune sauvegarde à laquelle tu tiens.
+4|Seul l'hôte peut faire ça
+5|Appuie sur une touche...
+6|Entrée
+7|Suggestions
+8|=
+9|Encore un jour au paradis
+10|OU
+11|+ $1 autres
+12|Bugs
+13|Additif
+14|Merci d'avoir joué à la version de pré-sortie de Schedule I.\n\nJe peaufine encore tout pour la sortie, alors désolé si tu tombes sur des bugs ou des trucs pas clairs.\n\nSi tu as un problème ou une question, n'hésite pas à m'envoyer un e-mail à \n<color=#00ADEF>tyler@tvgs-games.com</color>\n\n- Tyler,\n  Développeur de Schedule I
+15|Schedule I - Pré-sortie
+16|Ajoute-le à ta liste de souhaits sur
+17|Sortie le <color=#7FFD63>24 mars</color> \n\n
+18|• Plus de drogues et d'ingrédients\n• Plus de 8 propriétés à acheter\n• Des employés (chimistes, botanistes, etc.)\n• Armes à feu et armes de mêlée\n• Accès à toute la carte\n• Véhicules\n• Commerces à acheter\n• Blanchiment d'argent\n• Plus de 70 PNJ/clients\n• Équipement et outils améliorés\n• Personnalisation complète du perso\n• Et plein d'autres trucs !
+19|Contenu du jeu complet\n
+20|Rejoindre en local (client)
+21|Prévu pour janvier 2025
+22|Multijoueur
+23|Dernière sauvegarde il y a $1 minutes
+24|Dernière sauvegarde il y a $1 minute
+25|Dernière sauvegarde il y a $1 secondes
+26|Dernière sauvegarde il y a $1 seconde
+27|$1 secondes depuis la dernière sauvegarde
+28|Il y a $1 jours
+29|Il y a $1 jour
+30|Nouveau client débloqué !
+31|Bug
+32|Gains des dealers
+33|Glisse le produit dans les emplacements
+34|DÉBALLER
+35|Schedule I sort en <color=#5DD642>mars 2025.</color> \n\nSi cette démo t'a plu, pense à ajouter à ta liste de souhaits le <color=#000000>                                      <size=0>.</size>\n\n<color=#5DD642>Contenu du jeu complet</color>\n
+36|Nouveau mélange découvert !
+37|Appuie sur ~ (tilde) pour afficher/masquer
+38|Satisfaction
+39|Visage
+40|Pilosité faciale
+41|Hauteur des sourcils
+42|Mobilier
+43|Rangement
+44|Deal conclu avec Jimmy Bimbo
+45|Tout
+46|Pose les produits attendus ici.
+47|Jean
+48|Casquette plate
+49|Rien à faire pour l'instant...
+50|Choisir l'heure du deal
+51|Tu peux conclure le deal à n'importe quel moment dans le créneau
+52|Albert Hoover (fournisseur de weed)
+53|Contre-offre
+54|Effets
+55|Marijuana
+56|=
+57|Supermarché
+58|Mairie
+59|Carrosserie
+60|Canal
+61|Accueil\ndu motel
+62|Entrepôt
+63|Pont
+64|Immeuble\nmarron
+65|Chantier
+66|Pseudo
+67|Utilise le sécateur pour récolter
+68|Utiliser le robinet
+69|Clique et maintiens sur le robinet pour remplir ($1 %)
+70|$1 % de croissance
+71|Jeter
+72|Retour en arrière dans 30 s
+73|Contient une plante
+74|Éteindre
+75|Allumer
+76|Ouvrir
+77|Utiliser la station d'emballage
+78|Ouvrir le rangement
+79|Étagère de rangement moyenne
+80|Sortir
+81|SORTIR
+82|$1 L
+83|Un sécateur. Indispensable pour récolter les plantes.
+84|Contient de l'eau.
+85|Contient un peu d'eau. Sert à humidifier les bacs à champignons.
+86|Grand casier en métal, peut être attribué à un employé ou servir de rangement.
+87|Table pliante en plastique.
+88|Du bon gros cash.
+89|Récolter
+90|Tourner le pot
+91|Aide aux commandes
+92|CONTINUER
+93|Si tu te demandes comment faire un truc, \nil y a souvent une aide aux commandes en bas à gauche.
+94|Clique sur les têtes pour récolter $1/$2
+95|Clique et maintiens sur les têtes pour récolter $1/$2
+96|=
+97|=
+98|=
+99|ACHETER
+100|Glisse le produit + l'emballage dans les emplacements
+101|EMBALLER
+102|Emballe toute la weed à la station d'emballage
+103|Pas de plante dans ce pot
+104|(Maintenir) Fumer
+105|Pas de terreau
+106|De l'OG Kush à l'ancienne. Un high équilibré et relaxant, avec de légers effets physiques.
+107|Un petit sachet en plastique. Contient 1 unité de n'importe quel produit.
+108|Mets le produit dans l'emballage
+109|Glisser plusieurs
+110|Interagir / Glisser
+111|Clique sur le sachet pour le fermer
+112|Mets l'emballage dans la trémie
+113|<color=#A0A0A0FF>Aucun achat récent</color>
+114|Total dépensé <color=#A0A0A0>(semaine)</color>
+115|Produit le plus acheté <color=#A0A0A0>(semaine)</color>
+116|Glisse l'OG Kush dans ton inventaire
+117|Prends l'arrosoir sur l'étagère
+118|Remplis l'arrosoir à l'évier et arrose l'autre plant de weed
+119|Remplir l'arrosoir
+120|Clique et maintiens sur le robinet pour remplir l'arrosoir
+121|Verser de l'eau
+122|Pendant que tu glisses un objet, appuie sur <color=#88CBFF>A</color> ou <color=#88CBFF>D</color> pour le tourner.
+123|Tourner l'objet tenu
+124|Déplacer
+125|Verse de l'eau sur la cible
+126|Appuie sur <color=#88CBFF>Tab</color> pour ouvrir ton téléphone.
+127|Réponds à tes clients dans l'appli Messages
+128|Gare la voiture
+129|Va en ville
+130|Inactive
+131|Va parler à Oncle Nelson dehors
+132|Active
+133|Terminée
+134|Voir sur la carte
+135|Ouais
+136|Exigences moyennes.
+137|Oui
+138|Fidèle
+139|Tu peux conclure les deals à n'importe quel moment dans le créneau choisi. Pour l'instant, choisis celui du matin.
+140|$1, derrière la station-service
+141|$1, maison bleue
+142|$1, derrière le prêteur sur gages
+143|$1, derrière le Crimson Canary
+144|$1, quai de l'entrepôt ouest
+145|derrière la station-service
+146|devant la maison bleue
+147|derrière le prêteur sur gages
+148|Changer la quantité
+149|Moyen
+150|Débloque ce client en lui filant un échantillon gratuit. Regarde ta carte pour voir à peu près où il traîne.
+151|Va parler à Oncle Nelson
+152|Salut gamin, viens me voir quand t'auras fini tout ce que t'as à faire dans le camping-car.
+153|Salut mon grand, belle journée, hein ?
+154|Carrément
+155|Si tu vas en ville faire quelques deals, tu pourrais me ramener un truc ?
+156|J'ai une affaire avec des gars qui logent au motel. Dis-leur que tu viens chercher le colis de Nelson. T'as rien à payer.
+157|[ESPACE]
+158|Si t'as besoin de matos pour toi, mets-le sur ma note.
+159|Merci mon grand. Prends mon pick-up si tu veux.
+160|Monter dans le véhicule
+161|Ouvrir le coffre
+162|Coffre
+163|Va parler à $1
+164|T'as la came ?
+165|[Conclure le deal]
+166|$1 paie <color=#50E65A>$2 $</color> pour :
+167|Séparer les objets
+168|Pour déplacer une quantité perso, fais glisser un objet avec <color=#62BDFF>clic droit</color> et utilise la <color=#62BDFF>molette</color> pour changer la quantité.
+169|Pose les produits attendus ici
+170|Merci bien
+171|Deal conclu avec $1
+172|Bonjour
+173|CE CLIENT A DÉJÀ CONCLU UN DEAL RÉCEMMENT
+174|Tu veux acheter un truc ? [Proposer un deal]
+175|Tu veux acheter un truc ?
+176|Frapper
+177|Salut
+178|Bonjour
+179|Acheter un Cuke
+180|T'es prêt ?
+181|Merci !
+182|Prêt ?
+183|Véhicule
+184|C'est le dernier véhicule que tu as conduit.\nIl doit être à moins de 20 mètres.
+185|Pas mal du tout. Chelsey pourrait être intéressée. Tu devrais aller lui parler.
+186|Merci. Va voir Chelsey, je pense que ta came va lui plaire
+187|Merci. Va voir Benji Coleman, il pourra peut-être t'aider à écouler ta came.
+188|Ce dealer est prêt à être embauché. Va le voir et paie sa prime d'embauche pour le recruter.
+189|Ouvre l'appli Contacts
+190|Utiliser le distributeur
+191|Ça te dit, un échantillon gratuit ?
+192|Donner un échantillon gratuit
+193|Effets préférés de $1 :
+194|Pose un produit ici pour que $1 le goûte
+195|Voyons voir...
+196|Waouh, c'est de la bonne, je t'envoie un message
+197|Proposer un deal
+198|Pose le produit ici
+199|Merci. Mon pote $1 pourrait aimer ta came. Va le voir
+200|Merci. Hé, mon pote $1 pourrait être intéressé par ta came. Tu devrais aller lui parler.
+201|Merci bien. Va peut-être voir $1. Je pense que ta came va lui plaire
+202|Bon après-midi
+203|Deux secondes...
+204|Oh, pas mal du tout ! Je te recontacte
+205|Voici ton <color=#88CBFF>réseau de contacts</color>. Tu peux y voir tous tes clients et clients potentiels.
+206|Tu as débloqué $1 comme cliente. Elle va maintenant t'envoyer des propositions de deals.
+207|Tu as débloqué $1 comme client. Il va maintenant t'envoyer des propositions de deals.
+208|Donne un échantillon à Chelsey près du cabinet du médecin
+209|Tu te fais fouiller
+210|Achète 2 sacs de terreau à la quincaillerie
+211|Le moyen le plus rapide de débloquer de nouveaux clients, c'est de filer un <color=#88CBFF>échantillon gratuit</color> à un pote d'un client existant.
+212|Chaque client a ses préférences en type de drogue et en effets.
+213|Le contact d'Oncle Nelson au motel
+214|Il est temps d'agrandir ta clientèle : prends du matos et va parler au contact d'Oncle Nelson au motel.
+215|Montant à retirer
+216|ANNULER
+217|DÉPOSER $1
+218|RETIRER $1
+219|MAX $1
+220|Montant à déposer
+221|J'AI FINI
+222|6 h - 18 h
+223|RETOUR AU MENU
+224|Tu as déposé $1
+225|Réussi !
+226|Patiente pendant le traitement de la transaction
+227|Traitement...
+228|Salut l'ami, qu'est-ce que je te sers ?
+229|Je voudrais acheter un truc
+230|Tu sais où je peux trouver une clé des égouts ?
+231|Hmm... Oscar en a vu une qui traînait quelque part dans <color=#62BDFF>Uptown</color>, je crois...
+232|Oh ! Et je me souviens avoir entendu que <color=#62BDFF>le blond avec la veste</color> en a une ! Désolé, Oscar n'est pas très doué avec les noms. J'espère que ça t'aide.
+233|Total : <color=#5AB95AFF>$1</color>
+234|Terreau de base pour faire pousser des trucs.
+235|Offre une surface propre pour emballer le produit.
+236|Engrais 100 % naturel qui améliore la qualité de tes plantes.
+237|Petite tente de culture avec éclairage et pot intégrés. Les plantes poussent plus vite, mais plus petites.
+238|Sert à suspendre les lampes de culture au-dessus des pots.
+239|Le régulateur de croissance (PGR) augmente le rendement de tes plantes, au prix de la qualité.
+240|Une lampe de culture LED toute simple. Émet une lumière violette qui fait pousser les plantes 15 % plus vite que l'halogène. Doit être posée sur un support suspendu.
+241|Lampe de culture halogène simple et pas chère. Doit être posée sur un support suspendu.
+242|Un bocal en verre transparent pour garder diverses substances. Contient 5 unités de n'importe quel produit.
+243|Pot en plastique fragile fabriqué en Chine.
+244|Un lit simple et douillet pour piquer un somme.
+245|Fait pousser la plante de 50 % d'un coup, mais réduit sa qualité.
+246|$1x $2
+247|Solde en ligne insuffisant. Passe à un distributeur pour déposer du liquide.
+248|Merci l'ami !
+249|Va parler au contact d'Oncle Nelson au motel
+250|Bouge pas. Tu te fais fouiller
+251|FOUILLE CORPORELLE EN COURS
+252|L'agent va fouiller ton inventaire de <color=#62BDFF>gauche à droite</color>.\n\n<color=#62BDFF>Clique et maintiens</color> sur un objet pour le <color=#62BDFF>planquer</color>. Tu ne peux planquer qu'un objet à la fois.
+253|Agent
+254|C'est bon, t'es clean. T'as eu de la chance cette fois. Mais je sais que toi et ton oncle, vous trafiquez un truc dans ce ranch.
+255|T'as intérêt à surveiller tes arrières : cette ville va pas tolérer des racailles comme toi bien longtemps...
+256|La loi sera ton principal obstacle. Tu devras faire face aux patrouilles, aux fouilles, aux barrages routiers, aux couvre-feux et plus encore.
+257|Va parler au contact de Nelson
+258|Qu'est-ce que tu veux ?
+259|Je viens chercher le colis de Nelson
+260|Ah ouais ? Et tu comptes le payer ?
+261|C'est déjà payé
+262|Non, ça l'est pas. En fait, le vieux Nelson nous doit déjà un sacré paquet de thunes...
+263|Heureusement pour toi, il a tenu parole jusqu'ici. Mais dis-lui qu'il a intérêt à régler sa note très vite...
+264|J'ai aussi besoin de graines de weed
+265|T'as des couilles aujourd'hui, hein ? OK, mais si Nelson paie pas, c'est toi le prochain sur la liste.
+266|Retourne voir Oncle Nelson
+267|Bonsoir, alors, ça s'est passé comment en ville ?
+268|Nickel. J'ai ton colis, mais ces gars étaient vachement nerveux
+269|Ah ouais ? T'inquiète pas pour eux. Je vais régler ça avec eux bientôt. Merci d'être allé le chercher.
+270|Bon, je te laisse bosser. À demain, gamin.
+271|Plante une graine de weed dans le pot vide
+272|Verser le terreau
+273|Clique et glisse pour ouvrir le sac de terreau
+274|Clique et glisse pour ouvrir le sac
+275|Verser dans le pot ($1 %)
+276|Verse le terreau dans le pot $1
+277|Le pot est déjà plein
+278|Déjà plein
+279|Mets le produit + l'emballage dans les emplacements
+280|Semer la graine
+281|Clique sur le bouchon pour l'enlever
+282|Mets la graine dans le trou
+283|Clique sur les mottes de terre pour enterrer la graine $1/$2
+284|Contient déjà une graine
+285|Arrose la graine
+286|Va te coucher quand t'es prêt
+287|$1, jour $2
+288|Lundi
+289|Mardi
+290|Mercredi
+291|Jeudi
+292|Vendredi
+293|Samedi
+294|Dimanche
+295|Retourne au ranch
+296|Barbe de trois jours
+297|Vêtements
+298|Valider
+299|Joueur
+300|Sourcils
