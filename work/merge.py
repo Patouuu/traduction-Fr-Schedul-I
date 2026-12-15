@@ -24,6 +24,8 @@ for kf in sorted(glob.glob(os.path.join(here, 'keys_*.txt'))):
             problems.append(f'paquet {idx} ligne {i} manquante: {k[:60]}')
             continue
         t = got[i]
+        if t == '-':
+            continue
         if t == '=':
             t = k
             if k.startswith(('r:', 'sr:')):
@@ -60,6 +62,9 @@ for ln in open(os.path.join(here, 'skeleton.txt'), encoding='utf-8').read().spli
         out.append(t)
     elif t in trans:
         out.append(f'{t}={trans.pop(t)}')
+if trans:
+    out += ['', '##Ajouts by Patouuu (textes du jeu 0.4.7 absents avant)##', '']
+    out += [f'{k}={v}' for k, v in trans.items()]
 open(out_path, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 print('\n'.join(problems) if problems else 'Aucun problème.')
 print('->', out_path)

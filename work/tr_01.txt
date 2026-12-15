@@ -145,7 +145,7 @@
 145|Bac de jardin carré. Parfait pour faire pousser des champignons.
 146|Station d'inoculation
 147|Fournit un environnement stérile pour inoculer des sacs de grains avec des seringues de spores.
-148|Ajouter au panier
+148|Ajouter
 149|Terreau
 150|Doit être rempli de terreau
 151|Engrais

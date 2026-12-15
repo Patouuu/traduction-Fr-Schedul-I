@@ -1,0 +1,829 @@
+level0	Required file 'Game.json' is missing. Save file cannot be loaded.
+level0	Schedule I was unable to verify file write access; this might result in errors when saving. This is usually due to Windows blocking file writing permissions.\n\nIf saving still seems to be working fine, you can ignore this.
+level0	This is a beta version of the game - save files may get corrupted. \nDon't load any saves that are important to you UNLESS you have a backup copy.\n\nYou can use the 'export' buttons above to create a backup copy of your save.
+level0	Warning: This will overwrite the current save in slot 2 (Organisation Name)
+level0	What do you want to see in the next major Schedule I update?
+level1	Aight, you got a deal. 
+level1	Audio Source (Brandenburg No4-1 MUFFLED, Ambient)
+level1	Audio Source (Can drop, FX)
+level1	Audio Source (Electric motor loop, FX)
+level1	Audio Source (Electric motor start, FX)
+level1	Audio Source (Electric motor stop, FX)
+level1	Audio Source (Gas torch burn looped, FX)
+level1	Audio Source (Gearhead MUFFLED, Ambient)
+level1	Audio Source (Hillbilly Swing MUFFLED, Ambient)
+level1	Audio Source (Intercom buzz, FX)
+level1	Audio Source (Jazz Brunch MUFFLED, Ambient)
+level1	Audio Source (Light switch off, FX)
+level1	Audio Source (Light switch on, FX)
+level1	Audio Source (Locker door close, FX)
+level1	Audio Source (Locker door open, FX)
+level1	Audio Source (Metal Squeak, FX)
+level1	Audio Source (Modern Jazz Samba, Ambient)
+level1	Audio Source (Note insert, FX)
+level1	Audio Source (Phone vibrate single, Ambient)
+level1	Audio Source (Police siren loop fixed, FX)
+level1	Audio Source (Printer loop, FX)
+level1	Audio Source (Radio static, Voice)
+level1	Audio Source (Running water loop, FX)
+level1	Audio Source (Sunshine ver 2 MUFFLED, Ambient)
+level1	Audio Source (Take the Lead MUFFLED, Ambient)
+level1	Audio Source (Urban noise loop FIXED, Ambient)
+level1	Audio Source (Vending machine hum, FX)
+level1	Audio Source (Water splash, FX)
+level1	Audio Source (Whiskey on the Mississippi MUFFLED, Ambient)
+level1	Audio Source (big-dog-bark-distant-113701, Ambient)
+level1	Audio Source (big-dog-barking-112717, Ambient)
+level1	Audio Source (city-quiet-tone-ambience-23100, Ambient)
+level1	Audio Source (distant-ambulance-siren-6108, Ambient)
+level1	Audio Source (distant-gunshot-95790, Ambient)
+level1	Audio Source (door-knock-3, FX)
+level1	Audio Source (gun-shots-from-a-distance-11-96409, Ambient)
+level1	Audio Source (helicopter-26452, Ambient)
+level1	Audio Source (jet-overhead-72101, Ambient)
+level1	Audio Source (level-up-191997, UI)
+level1	Audio Source (motor-loop-3-83478, FX)
+level1	Audio Source (relaxing-jazz-podcast-coffee-shop-music MUFFLED, Ambient)
+level1	Audio Source (siren-in-nyc-27650, Ambient)
+level1	Audio Source (small-forest-stream-river-brook-nature-loop-111169, Ambient)
+level1	Come back when you're serious!
+level1	Conversate (Chloe, Peggy, (Corner)) (8:45 PM - 10:00 PM)
+level1	Conversate (Donna, Sam (Skatepark)) (4:30 PM - 6:00 PM)
+level1	Conversate (Jerry, Geraldine (Construction site)) (3:45 PM - 5:30 PM)
+level1	Conversate (Lisa, Elizabeth) (2:00 PM - 3:25 PM)
+level1	Conversate (Mayor, Harold) (5:05 PM - 6:30 PM)
+level1	Conversate (Mayor, Harold) (5:20 PM - 6:30 PM)
+level1	Deal, good doin' business.
+level1	Deposit some cash at an ATM.
+level1	Drive to car park (Construction parking) (9:00 AM)
+level1	Drive to car park (Corporate plaza parking lot) (6:00 AM)
+level1	Drive to car park (Corporate plaza parking lot) (9:00 AM)
+level1	Drive to car park (Corporate plaza parking lot) (9:30 AM)
+level1	Drive to car park (Dealership Parking Lot) (10:20 AM)
+level1	Drive to car park (Dealership Parking Lot) (3:30 PM)
+level1	Drive to car park (Dealership Parking Lot) (4:45 AM)
+level1	Drive to car park (Fast food parking lot) (6:15 AM)
+level1	Drive to car park (Hanson house parking) (10:00 PM)
+level1	Drive to car park (Hanson house parking) (10:30 PM)
+level1	Drive to car park (Hanson house parking) (6:00 PM)
+level1	Drive to car park (Hanson house parking) (8:00 PM)
+level1	Drive to car park (Holt house parking) (9:20 PM)
+level1	Drive to car park (Kennedy House Parking) (10:00 PM)
+level1	Drive to car park (Knight house parking) (6:30 PM)
+level1	Drive to car park (Knight house parking) (8:30 PM)
+level1	Drive to car park (Medical center parking lot) (1:45 PM)
+level1	Drive to car park (Medical center parking lot) (4:10 PM)
+level1	Drive to car park (Mick's house parking) (10:30 PM)
+level1	Drive to car park (Pizzeria parking lot) (6:05 PM)
+level1	Drive to car park (Thompson house parking) (8:45 PM)
+level1	Drive to car park (West parking lot) (1:00 PM)
+level1	Drive to car park (Wilkinson house parking) (10:30 PM)
+level1	Drive to car park (Wilkinson house parking) (6:00 PM)
+level1	Drive to car park (chemicalplantbase) (7:45 AM)
+level1	Fine, but you're raking me over here.
+level1	Fulfill your ongoing obligation to the Benzies Cartel.
+level1	Get out of here.
+level1	Get over here you cheapskate!
+level1	Hey, it’s Ray. If you’re looking to purchase any properties or businesses in town - I’m your guy. Come down to Ray’s Realty (just south of town hall) to see our available listings.  
+level1	How does <AMOUNT> sound?
+level1	I can do <AMOUNT>. We got a deal?
+level1	I'm gonna beat your ass!
+level1	If enabled, the product mixing algorithm \nwill be randomized using this save file's seed. \nThis will not affect your existing mixes.
+level1	It is 4AM - go to sleep to progress to tomorrow
+level1	Jerry, Geraldine (Construction site)
+level1	Learn how to grow magic mushrooms.
+level1	Let's call it <AMOUNT>. Deal?
+level1	Location-based action (Afternoon smoke point) (4:00 PM - 8:00 PM)
+level1	Location-based action (Afternoon spot) (4:50 PM - 7:15 PM)
+level1	Location-based action (Afternoon stand point) (4:45 PM - 7:25 PM)
+level1	Location-based action (Afternoon wharf point) (4:00 PM - 7:00 PM)
+level1	Location-based action (Alley stand point) (4:30 PM - 7:00 PM)
+level1	Location-based action (Arms dealer) (5:01 AM - 5:00 AM)
+level1	Location-based action (Bar stand point) (3:00 PM - 5:00 AM)
+level1	Location-based action (Barrels stand point) (2:20 AM - 3:45 AM)
+level1	Location-based action (Behind Bank) (12:30 PM - 4:00 PM)
+level1	Location-based action (Bus stop) (11:05 AM - 2:10 PM)
+level1	Location-based action (Bush spot) (10:05 PM - 12:30 AM)
+level1	Location-based action (Cashier Stand Point) (1:30 PM - 10:00 PM)
+level1	Location-based action (Cashier Stand Point) (7:12 AM - 12:30 PM)
+level1	Location-based action (Casino stand point) (7:15 PM - 8:50 PM)
+level1	Location-based action (Casino) (7:30 PM - 10:00 PM)
+level1	Location-based action (Central stand point) (11:15 AM - 1:30 PM)
+level1	Location-based action (CentralSmokeSpot) (4:30 PM - 6:30 PM)
+level1	Location-based action (Coffee point) (11:20 AM - 1:00 PM)
+level1	Location-based action (Dealer stand point) (2:30 PM - 5:00 AM)
+level1	Location-based action (Dealer stand point) (3:30 PM - 5:00 AM)
+level1	Location-based action (Docks walk point) (8:00 PM - 9:00 PM)
+level1	Location-based action (Docks) (7:00 PM - 9:00 PM)
+level1	Location-based action (Drink point) (9:00 AM - 11:50 AM)
+level1	Location-based action (Fire spot) (8:00 AM - 9:15 AM)
+level1	Location-based action (Fixer) (5:01 AM - 5:00 AM)
+level1	Location-based action (Gas mart stand point) (1:20 PM - 2:30 PM)
+level1	Location-based action (Gas mart stand point) (9:15 AM - 10:30 AM)
+level1	Location-based action (Gas station smoke point) (10:30 AM - 12:00 PM)
+level1	Location-based action (Lunch spot) (12:40 PM - 2:50 PM)
+level1	Location-based action (Lunch stand point) (3:30 PM - 4:15 PM)
+level1	Location-based action (Morning drink point) (6:20 AM - 7:12 AM)
+level1	Location-based action (Morning drink spot) (6:45 AM - 7:50 AM)
+level1	Location-based action (Morning smoke point) (9:00 AM - 10:00 AM)
+level1	Location-based action (Morning stand point) (10:00 AM - 12:10 PM)
+level1	Location-based action (Morning stand point) (12:20 PM - 2:00 PM)
+level1	Location-based action (Morning stand point) (5:30 AM - 8:45 AM)
+level1	Location-based action (Morning stand point) (9:00 AM - 10:30 AM)
+level1	Location-based action (Morning wharf point) (5:00 AM - 6:30 AM)
+level1	Location-based action (Morning wharf stand point) (8:40 AM - 10:30 AM)
+level1	Location-based action (Near skate park) (8:30 PM - 10:00 PM)
+level1	Location-based action (Night stand point) (8:20 PM - 11:15 PM)
+level1	Location-based action (No destination set) (5:01 AM - 5:00 AM)
+level1	Location-based action (North spot) (2:10 PM - 6:25 PM)
+level1	Location-based action (NorthSmokeSpot) (10:00 AM - 12:30 PM)
+level1	Location-based action (Oscar) (5:01 AM - 5:00 AM)
+level1	Location-based action (Outside arcade) (6:00 PM - 6:45 PM)
+level1	Location-based action (Outside cafe) (7:50 AM - 8:40 AM)
+level1	Location-based action (Outside caravan) (9:25 AM - 10:30 AM)
+level1	Location-based action (Outside dealership) (2:45 PM - 5:30 PM)
+level1	Location-based action (Outside fast food ) (11:00 AM - 12:30 PM)
+level1	Location-based action (Outside parking garage) (9:00 AM - 2:00 PM)
+level1	Location-based action (Outside shop stand point) (6:00 PM - 8:00 PM)
+level1	Location-based action (Outside slop shop) (6:00 PM - 8:05 PM)
+level1	Location-based action (Pawn shop stand point) (8:00 AM - 10:00 AM)
+level1	Location-based action (Plaza stand point) (2:00 PM - 3:30 PM)
+level1	Location-based action (Post office point) (2:30 PM - 3:20 PM)
+level1	Location-based action (Sewer king stand point) (6:00 AM - 5:59 AM)
+level1	Location-based action (Shipping container stand point) (8:50 PM - 9:50 PM)
+level1	Location-based action (Shop point) (11:50 AM - 1:15 PM)
+level1	Location-based action (Shop stand point) (10:00 AM - 1:50 PM)
+level1	Location-based action (Smoke point 1) (8:00 AM - 9:15 AM)
+level1	Location-based action (Smoke point 2) (11:30 AM - 12:45 PM)
+level1	Location-based action (Smoke point) (11:20 AM - 12:10 PM)
+level1	Location-based action (Smoke point) (1:15 PM - 3:00 PM)
+level1	Location-based action (Smoke point) (3:50 PM - 5:40 PM)
+level1	Location-based action (Smoke point) (6:00 PM - 7:20 PM)
+level1	Location-based action (Smoke point) (6:00 PM - 7:30 PM)
+level1	Location-based action (Smoke point) (6:00 PM - 8:00 PM)
+level1	Location-based action (Smoke point) (6:40 PM - 8:00 PM)
+level1	Location-based action (Smoke point) (7:45 PM - 9:00 PM)
+level1	Location-based action (Smoke spot) (5:30 PM - 9:20 PM)
+level1	Location-based action (SmokePoint) (6:00 PM - 7:00 PM)
+level1	Location-based action (Stand point) (11:00 AM - 3:00 PM)
+level1	Location-based action (Stand point) (11:00 PM - 12:55 AM)
+level1	Location-based action (Stand point) (11:55 AM - 1:00 PM)
+level1	Location-based action (Stand point) (12:50 PM - 1:50 PM)
+level1	Location-based action (Stand point) (3:00 PM - 5:10 PM)
+level1	Location-based action (Stand point) (3:30 PM - 5:00 PM)
+level1	Location-based action (Stand point) (6:45 PM - 8:05 PM)
+level1	Location-based action (Stand point) (7:05 AM - 9:15 AM)
+level1	Location-based action (Stand point) (7:30 AM - 9:00 AM)
+level1	Location-based action (Stand point) (8:20 AM - 9:30 AM)
+level1	Location-based action (Stand point) (9:15 AM - 10:45 AM)
+level1	Location-based action (StandPoint) (11:30 AM - 1:00 PM)
+level1	Location-based action (Store side walk point) (6:00 PM - 7:00 PM)
+level1	Location-based action (Taco ticklers spot) (12:30 AM - 2:00 AM)
+level1	Location-based action (Town Square Idle Point) (4:00 PM - 8:30 PM)
+level1	Location-based action (Town Square Idle Point) (6:00 AM - 7:50 AM)
+level1	Location-based action (West stand point) (10:30 AM - 11:15 AM)
+level1	Location-based action (Wharf stand point) (6:30 PM - 8:30 PM)
+level1	Location-based action (Wharf stand point) (7:10 AM - 10:00 AM)
+level1	Location-based action (Wharf stand point) (8:10 AM - 9:20 AM)
+level1	Location-based action (Wharf walk point) (6:00 AM - 7:45 AM)
+level1	Location-based action (Work stand point) (5:30 AM - 6:05 PM)
+level1	Location-based dialogue (Gas mart worker point) (4:50 AM - 6:00 PM)
+level1	Location-based dialogue (Gas mart worker point) (5:30 PM - 6:00 AM)
+level1	Location-based dialogue (Gas station worker stand point) (5:10 PM - 6:00 AM)
+level1	Location-based dialogue (Gas station worker stand point) (6:00 AM - 6:00 PM)
+level1	Location-based dialogue (Shop stand point) (5:00 AM - 6:00 PM)
+level1	Location-based dialogue (StandPoint) (4:50 AM - 6:00 PM)
+level1	Location-based dialogue (StandPoint) (5:00 AM - 6:00 PM)
+level1	Location-based dialogue (StandPoint) (5:00 AM - 8:00 PM)
+level1	Location-based dialogue (StandPoint) (5:45 AM - 8:00 PM)
+level1	Location-based dialogue (Standpoint) (4:50 AM - 6:00 PM)
+level1	Location-based dialogue (Standpoint) (6:15 AM - 6:05 PM)
+level1	Location-based dialogue (Work point) (5:40 AM - 6:00 PM)
+level1	Location-based dialogue (Work stand point) (5:00 AM - 6:00 PM)
+level1	Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+level1	No can do, buddy.
+level1	Okay - you caught me in a generous mood.
+level1	Relevant inputs are displayed in the bottom-left corner.
+level1	Select amount to bet, then press 'ready'
+level1	Son of a bitch!
+level1	Stay in Building (Apartment Buiding) (1:30 AM - 11:45 AM)
+level1	Stay in Building (Apartment Buiding) (7:30 PM - 4:15 AM)
+level1	Stay in Building (Apartment Buiding) (8:00 PM - 5:00 AM)
+level1	Stay in Building (Apartment Buiding) (8:00 PM - 6:00 AM)
+level1	Stay in Building (Apartment Buiding) (8:05 PM - 5:40 AM)
+level1	Stay in Building (Apartment Buiding) (9:00 PM - 6:00 AM)
+level1	Stay in Building (Arcade) (6:45 PM - 11:00 PM)
+level1	Stay in Building (Benji's Motel Room) (12:00 AM - 12:00 AM)
+level1	Stay in Building (Beth's Room) (7:15 PM - 6:45 AM)
+level1	Stay in Building (Brad's Tent) (12:00 AM - 12:00 AM)
+level1	Stay in Building (Bud's Bar) (3:00 PM - 2:00 AM)
+level1	Stay in Building (Bud's Bar) (6:05 PM - 10:30 PM)
+level1	Stay in Building (Bud's Bar) (6:15 PM - 9:40 PM)
+level1	Stay in Building (Bud's Bar) (9:30 PM - 1:00 AM)
+level1	Stay in Building (Bud's Bar) (9:50 PM - 3:00 AM)
+level1	Stay in Building (Caravan) (7:00 PM - 9:25 AM)
+level1	Stay in Building (Carl's House) (5:00 AM - 11:00 AM)
+level1	Stay in Building (Charles' House) (4:00 PM - 11:00 PM)
+level1	Stay in Building (Charles' House) (6:00 AM - 1:00 PM)
+level1	Stay in Building (Chemical Plant A) (3:00 PM - 5:30 PM)
+level1	Stay in Building (Chemical Plant A) (7:45 AM - 11:50 AM)
+level1	Stay in Building (Chinese Restaurant) (4:30 AM - 4:29 AM)
+level1	Stay in Building (Church) (12:00 PM - 1:50 PM)
+level1	Stay in Building (Church) (4:10 PM - 10:30 AM)
+level1	Stay in Building (Community Center) (12:20 PM - 3:45 PM)
+level1	Stay in Building (Community Center) (1:00 PM - 4:10 PM)
+level1	Stay in Building (Community Center) (1:40 PM - 4:00 PM)
+level1	Stay in Building (Community Center) (1:50 PM - 6:15 PM)
+level1	Stay in Building (Community Center) (4:00 PM - 6:30 PM)
+level1	Stay in Building (Community Center) (7:30 AM - 10:30 AM)
+level1	Stay in Building (Community Center) (7:35 AM - 8:10 AM)
+level1	Stay in Building (Community Center) (9:20 AM - 1:20 PM)
+level1	Stay in Building (Courthouse) (11:10 AM - 1:20 PM)
+level1	Stay in Building (Courthouse) (12:50 PM - 2:20 PM)
+level1	Stay in Building (Dan's Hardware Upstairs) (1:00 AM - 5:45 AM)
+level1	Stay in Building (Docks Industrial Building) (12:30 PM - 4:30 PM)
+level1	Stay in Building (Docks Industrial Building) (2:20 PM - 5:50 PM)
+level1	Stay in Building (Docks Industrial Building) (5:30 AM - 5:00 AM)
+level1	Stay in Building (Docks Industrial Building) (6:00 AM - 11:30 AM)
+level1	Stay in Building (Docks Industrial Building) (7:10 PM - 8:15 AM)
+level1	Stay in Building (Docks Industrial Building) (7:15 PM - 10:00 PM)
+level1	Stay in Building (Docks Industrial Building) (8:00 PM - 7:45 AM)
+level1	Stay in Building (Docks Shipping Container) (11:45 PM - 11:20 AM)
+level1	Stay in Building (Fire station) (1:50 PM - 6:00 PM)
+level1	Stay in Building (Fire station) (5:15 AM - 11:40 AM)
+level1	Stay in Building (Fish Warehouse) (10:00 AM - 2:35 PM)
+level1	Stay in Building (Fish Warehouse) (2:00 PM - 4:45 PM)
+level1	Stay in Building (Fish Warehouse) (7:00 PM - 7:50 AM)
+level1	Stay in Building (George and Molly's House) (2:00 AM - 8:00 AM)
+level1	Stay in Building (HAM Legal) (1:40 PM - 3:30 PM)
+level1	Stay in Building (HAM Legal) (2:20 PM - 3:30 PM)
+level1	Stay in Building (Holt House) (4:25 PM - 7:00 PM)
+level1	Stay in Building (Holt House) (9:20 PM - 5:30 AM)
+level1	Stay in Building (Hyland Bank) (11:30 AM - 2:40 PM)
+level1	Stay in Building (Hyland Bank) (12:40 PM - 6:40 PM)
+level1	Stay in Building (Hyland Bank) (4:00 PM - 5:30 PM)
+level1	Stay in Building (Hyland Bank) (7:00 PM - 8:00 PM)
+level1	Stay in Building (Hyland Bank) (7:20 PM - 7:55 PM)
+level1	Stay in Building (Hyland Bank) (8:00 PM - 11:00 PM)
+level1	Stay in Building (Hyland Medical Doctor's Office) (12:10 PM - 3:30 PM)
+level1	Stay in Building (Jane's Caravan) (12:00 AM - 12:00 AM)
+level1	Stay in Building (Jerry's Tent) (3:00 AM - 9:50 AM)
+level1	Stay in Building (Jessi's Room) (9:00 PM - 11:00 AM)
+level1	Stay in Building (Kennedy House) (10:00 PM - 7:00 AM)
+level1	Stay in Building (Kennedy House) (5:25 PM - 10:30 PM)
+level1	Stay in Building (Kennedy House) (7:15 PM - 5:15 AM)
+level1	Stay in Building (Knight House) (6:30 PM - 6:00 AM)
+level1	Stay in Building (Knight House) (6:40 PM - 10:00 AM)
+level1	Stay in Building (Kyle and Austin's House) (10:00 PM - 6:20 AM)
+level1	Stay in Building (Kyle and Austin's House) (11:00 PM - 7:30 AM)
+level1	Stay in Building (Kyle and Austin's House) (11:59 PM - 6:20 AM)
+level1	Stay in Building (Kyle and Austin's House) (7:15 PM - 4:50 AM)
+level1	Stay in Building (Leos' Shipping Container) (12:00 AM - 12:00 AM)
+level1	Stay in Building (Les Ordures Puantes) (5:40 PM - 1:30 AM)
+level1	Stay in Building (Les Ordures Puantes) (6:00 PM - 9:58 PM)
+level1	Stay in Building (Les Ordures Puantes) (8:00 PM - 10:45 PM)
+level1	Stay in Building (Les Ordures Puantes) (8:00 PM - 12:00 AM)
+level1	Stay in Building (Mayor's House) (5:00 AM - 11:30 AM)
+level1	Stay in Building (Mayor's House) (5:00 AM - 9:20 AM)
+level1	Stay in Building (Mayor's House) (6:30 PM - 9:00 AM)
+level1	Stay in Building (Mick's House) (10:30 PM - 6:15 AM)
+level1	Stay in Building (Mick's House) (6:15 PM - 7:10 AM)
+level1	Stay in Building (Modern Mansion) (5:40 PM - 8:20 AM)
+level1	Stay in Building (Motel Office) (12:00 PM - 4:30 PM)
+level1	Stay in Building (Motel Office) (6:00 AM - 5:59 AM)
+level1	Stay in Building (Motel Office) (8:00 PM - 9:15 AM)
+level1	Stay in Building (NPC Hiding Building) (6:00 AM - 5:59 AM)
+level1	Stay in Building (Nightclub) (6:35 PM - 1:40 AM)
+level1	Stay in Building (No building set) (12:00 AM - 11:59 PM)
+level1	Stay in Building (No building set) (6:00 AM - 5:59 AM)
+level1	Stay in Building (North Warehouse) (3:00 AM - 11:00 AM)
+level1	Stay in Building (North Warehouse) (7:50 PM - 9:00 AM)
+level1	Stay in Building (North apartments) (11:55 PM - 8:45 AM)
+level1	Stay in Building (North apartments) (8:45 PM - 8:45 AM)
+level1	Stay in Building (Overpass Building) (1:00 AM - 10:50 AM)
+level1	Stay in Building (Overpass Building) (5:00 AM - 10:45 AM)
+level1	Stay in Building (Overpass Building) (5:30 PM - 8:30 PM)
+level1	Stay in Building (Overpass Building) (6:35 PM - 7:05 AM)
+level1	Stay in Building (Overpass Building) (8:05 PM - 7:25 AM)
+level1	Stay in Building (Overpass Building) (9:00 PM - 7:20 AM)
+level1	Stay in Building (Peter's Room) (8:45 PM - 9:15 AM)
+level1	Stay in Building (Pillville) (1:20 PM - 6:35 PM)
+level1	Stay in Building (Pillville) (4:15 PM - 6:40 PM)
+level1	Stay in Building (Pillville) (8:45 AM - 9:30 AM)
+level1	Stay in Building (Pillville) (9:15 AM - 11:20 AM)
+level1	Stay in Building (Police Station) (6:30 PM - 8:30 PM)
+level1	Stay in Building (Randy's Bait & Tackle) (4:00 PM - 10:20 AM)
+level1	Stay in Building (Randy's Bait & Tackle) (6:30 AM - 11:00 AM)
+level1	Stay in Building (Randy's Bait & Tackle) (7:00 PM - 5:00 AM)
+level1	Stay in Building (Randy's Bait & Tackle) (9:30 AM - 12:40 PM)
+level1	Stay in Building (Sauerkraut Supreme) (11:00 PM - 1:00 AM)
+level1	Stay in Building (Sauerkraut Supreme) (11:30 AM - 2:45 PM)
+level1	Stay in Building (Sauerkraut Supreme) (2:50 PM - 9:00 PM)
+level1	Stay in Building (Sauerkraut Supreme) (4:00 PM - 7:15 PM)
+level1	Stay in Building (Sauerkraut Supreme) (6:00 PM - 7:00 PM)
+level1	Stay in Building (Sauerkraut Supreme) (6:25 PM - 8:20 PM)
+level1	Stay in Building (Sauerkraut Supreme) (7:20 AM - 12:50 PM)
+level1	Stay in Building (Sauerkraut Supreme) (8:00 PM - 9:30 PM)
+level1	Stay in Building (Sherman House) (7:30 PM - 8:00 AM)
+level1	Stay in Building (Shooting Range) (1:00 PM - 2:30 PM)
+level1	Stay in Building (Slop Shop) (10:00 PM - 11:59 PM)
+level1	Stay in Building (Slop Shop) (10:50 AM - 11:55 AM)
+level1	Stay in Building (Slop Shop) (11:00 PM - 11:55 PM)
+level1	Stay in Building (Slop Shop) (1:20 PM - 3:00 PM)
+level1	Stay in Building (Slop Shop) (2:15 PM - 3:30 PM)
+level1	Stay in Building (Slop Shop) (2:20 PM - 5:30 PM)
+level1	Stay in Building (Slop Shop) (2:50 PM - 5:10 PM)
+level1	Stay in Building (Slop Shop) (5:00 PM - 8:45 PM)
+level1	Stay in Building (Slop Shop) (6:00 PM - 7:15 PM)
+level1	Stay in Building (Slop Shop) (7:25 PM - 9:50 PM)
+level1	Stay in Building (Slop Shop) (9:30 AM - 1:30 PM)
+level1	Stay in Building (South Overpass Building) (12:35 AM - 1:20 AM)
+level1	Stay in Building (South Overpass Building) (5:25 PM - 8:45 AM)
+level1	Stay in Building (South Overpass Building) (7:45 PM - 5:30 AM)
+level1	Stay in Building (Stevenson House) (10:00 PM - 6:00 AM)
+level1	Stay in Building (Stevenson House) (10:30 PM - 5:30 AM)
+level1	Stay in Building (Stevenson House) (6:00 PM - 6:00 AM)
+level1	Stay in Building (Stevenson House) (8:00 PM - 7:00 AM)
+level1	Stay in Building (Supermarket) (11:00 AM - 4:00 PM)
+level1	Stay in Building (Supermarket) (12:20 PM - 1:00 PM)
+level1	Stay in Building (Supermarket) (1:10 PM - 3:50 PM)
+level1	Stay in Building (Supermarket) (2:00 PM - 4:30 PM)
+level1	Stay in Building (Supermarket) (2:00 PM - 6:00 PM)
+level1	Stay in Building (Supermarket) (6:00 PM - 8:45 PM)
+level1	Stay in Building (Supermarket) (6:05 PM - 7:45 PM)
+level1	Stay in Building (Supermarket) (6:30 PM - 9:30 PM)
+level1	Stay in Building (Supermarket) (7:45 AM - 12:30 PM)
+level1	Stay in Building (Supermarket) (9:15 AM - 11:30 AM)
+level1	Stay in Building (Supermarket) (9:30 AM - 1:40 PM)
+level1	Stay in Building (Tall Tower) (1:50 PM - 5:05 PM)
+level1	Stay in Building (Tall Tower) (2:50 PM - 4:50 PM)
+level1	Stay in Building (Tall Tower) (3:30 PM - 6:30 PM)
+level1	Stay in Building (Tall Tower) (3:30 PM - 6:45 PM)
+level1	Stay in Building (Tall Tower) (6:30 PM - 9:20 PM)
+level1	Stay in Building (Tall Tower) (7:25 AM - 12:20 PM)
+level1	Stay in Building (Tall Tower) (7:50 AM - 12:40 PM)
+level1	Stay in Building (Tall Tower) (8:30 PM - 9:15 AM)
+level1	Stay in Building (Tall Tower) (8:45 AM - 12:00 PM)
+level1	Stay in Building (Tall Tower) (9:00 AM - 2:00 PM)
+level1	Stay in Building (The Crimson Canary) (3:00 PM - 5:00 AM)
+level1	Stay in Building (The Crimson Canary) (4:10 PM - 1:20 AM)
+level1	Stay in Building (The Crimson Canary) (6:00 PM - 7:45 PM)
+level1	Stay in Building (The Crimson Canary) (8:30 PM - 1:30 AM)
+level1	Stay in Building (The Piss Hut) (10:30 AM - 11:00 PM)
+level1	Stay in Building (The Piss Hut) (11:00 AM - 12:20 PM)
+level1	Stay in Building (The Piss Hut) (11:45 AM - 1:10 PM)
+level1	Stay in Building (The Piss Hut) (1:00 PM - 3:00 PM)
+level1	Stay in Building (The Piss Hut) (3:00 PM - 4:00 PM)
+level1	Stay in Building (The Piss Hut) (6:30 PM - 8:30 PM)
+level1	Stay in Building (The Piss Hut) (7:00 PM - 8:00 PM)
+level1	Stay in Building (The Piss Hut) (7:30 PM - 8:45 PM)
+level1	Stay in Building (The Piss Hut) (7:50 PM - 10:35 PM)
+level1	Stay in Building (The Piss Hut) (8:20 PM - 10:05 PM)
+level1	Stay in Building (The Piss Hut) (9:00 PM - 11:00 PM)
+level1	Stay in Building (Thompson Construction & Demo) (11:50 AM - 4:30 PM)
+level1	Stay in Building (Thompson House) (11:00 PM - 9:30 AM)
+level1	Stay in Building (Thompson House) (8:45 PM - 9:00 AM)
+level1	Stay in Building (Town hall) (11:20 AM - 2:15 PM)
+level1	Stay in Building (Town hall) (11:40 AM - 12:45 PM)
+level1	Stay in Building (Town hall) (3:20 PM - 6:00 PM)
+level1	Stay in Building (Town hall) (3:30 PM - 5:20 PM)
+level1	Stay in Building (Town hall) (9:00 AM - 2:30 PM)
+level1	Stay in Building (Upscale Apartments) (10:45 PM - 4:50 AM)
+level1	Stay in Building (Upscale Apartments) (4:10 PM - 10:20 AM)
+level1	Stay in Building (Upscale Apartments) (5:30 PM - 8:30 PM)
+level1	Stay in Building (Upscale Apartments) (6:00 PM - 5:00 AM)
+level1	Stay in Building (Upscale Apartments) (6:00 PM - 7:30 AM)
+level1	Stay in Building (Upscale Apartments) (7:55 PM - 4:50 AM)
+level1	Stay in Building (Upscale Apartments) (8:00 PM - 4:50 AM)
+level1	Stay in Building (Upscale Apartments) (8:30 PM - 6:00 AM)
+level1	Stay in Building (Webster House) (10:50 AM - 1:00 PM)
+level1	Stay in Building (Webster House) (8:00 PM - 5:00 AM)
+level1	Stay in Building (Wei's Cabin) (12:00 AM - 12:00 AM)
+level1	Stay in Building (Wilkinson House) (10:30 PM - 4:45 AM)
+level1	Stay in Building (Wilkinson House) (6:00 PM - 4:45 AM)
+level1	Sunflower.Misc.ModularSwitch, Assembly-CSharp
+level1	Sunflower.Money.ATM, Assembly-CSharp
+level1	Sunflower.UI.ATM.ATMInterface, Assembly-CSharp
+level1	Sunflower.UI.NewMixScreen, Assembly-CSharp
+level1	Thank you, come again!
+level1	Thanks for choosing Handy Hanks!
+level1	Thanks for shopping at Handy Hanks!
+level1	Thanks for your purchase!
+level1	That ain't gonna work for me buddy.
+level1	That's a deal. Thanks partner.
+level1	This is a shop.
+level1	This is the vehicle you last drove. \nMust be within 20 meters.
+level1	Yeah I can do that.
+level1	Yeah alright. I suppose I can do that.
+level1	Yeah, alright. You drive a hard bargain, buddy.
+level1	You've got a deal.
+level1	You've received a message from someone offering you a 'deal'. Suspicious, but worth investigating. 
+level1	You've severely weakened the Benzies, but they'll continue to pester you until they're defeated. Time to take out the trash.
+level2	Audio Source (Chill Wave RADIO, Music)
+level2	Audio Source (Pot of liquid boil loop, FX)
+level2	Location-based action (Corner stand point) (11:31 AM - 1:05 PM)
+level2	Location-based action (Outside clinic stand point) (10:31 AM - 2:00 PM)
+level2	Location-based action (SmokePoint) (12:00 AM - 11:00 PM)
+level2	Location-based action (SmokePoint) (12:00 AM - 9:10 AM)
+level2	Location-based action (SmokePoint) (12:00 PM - 2:00 PM)
+level2	Location-based action (Store stand point) (9:00 AM - 4:01 PM)
+level2	Location-based dialogue (Stand point) (12:00 AM - 11:00 PM)
+level2	Stay in Building (Barbershop) (9:00 AM - 12:30 PM)
+level2	Stay in Building (Clothing Store) (12:00 AM - 9:00 AM)
+level2	Stay in Building (Clothing Store) (3:00 PM - 11:00 PM)
+level2	Stay in Building (Gas Mart) (9:10 AM - 2:00 PM)
+level2	Stay in Building (Les Ordures Puantes) (2:00 PM - 11:00 PM)
+level2	Stay in Building (Medical clinic) (1:00 AM - 3:00 PM)
+level2	Stay in Building (Medical clinic) (2:00 PM - 11:00 PM)
+level2	Stay in Building (Pawn shop) (12:30 PM - 11:00 PM)
+level2	Stay in Building (Police station) (12:00 AM - 11:31 AM)
+level2	Stay in Building (Police station) (1:05 PM - 11:00 PM)
+level2	Sunflower.UI.VehicleModMenu, Assembly-CSharp
+level2	The compass at the top of your screen will show the location of all your tracked quests.
+level2	This mix is already known!\nUse mixing station to create this mix.
+level2	You've unlocked Chelsey as a customer. She will now start sending you deal offers.
+resources.assets	Audio Source (Cork pop, FX)
+resources.assets	Audio Source (Metal light ding, FX)
+resources.assets	Audio Source (Scissor snip, FX)
+resources.assets	Audio Source (Twig Crunch, FX)
+resources.assets	Hey dumbass, maybe don't leave your stuff lying around!
+resources.assets	Makes the user hungry.
+resources.assets	Makes the user unbearably smelly.
+resources.assets	Thanks for the free stuff, \nbozo
+resources.assets	Weakens the effects of gravity on the user.
+resources.assets	Your donation \nis much appreciated!
+sharedassets0.assets	<Employee> will draw their daily wage from this briefcase.
+sharedassets0.assets	After consumption, the user is only able to run.
+sharedassets0.assets	After consumption, the user will become a ginger.
+sharedassets0.assets	Aged Tennessee whiskey of the finest quality.
+sharedassets0.assets	Agreed. I'll be <LOCATION> for the next 6 hours.
+sharedassets0.assets	Alright dude. What time?
+sharedassets0.assets	Another day of rain...
+sharedassets0.assets	Antique lamp that can be placed on walls. Can't be used to grow plants, but it's great for seeing stuff.
+sharedassets0.assets	Antiseptic mouthwash for minty fresh breath.
+sharedassets0.assets	Any required materials will be automatically retrieved from here
+sharedassets0.assets	Audio Source (Can open, FX)
+sharedassets0.assets	Audio Source (Gentle running water LOOPED, FX)
+sharedassets0.assets	Audio Source (Liquid fill, FX)
+sharedassets0.assets	Audio Source (Liquid stirring, FX)
+sharedassets0.assets	Audio Source (Oven ding, FX)
+sharedassets0.assets	Audio Source (Pour water onto surface, FX)
+sharedassets0.assets	Audio Source (Quick click fixed, FX)
+sharedassets0.assets	Audio Source (Safe door close, FX)
+sharedassets0.assets	Audio Source (Safe door open, FX)
+sharedassets0.assets	Audio Source (Sand pour, FX)
+sharedassets0.assets	Audio Source (Scissor cut single, FX)
+sharedassets0.assets	Audio Source (Skateboard rolling, FX)
+sharedassets0.assets	Audio Source (Slurping, FX)
+sharedassets0.assets	Audio Source (oven door close, FX)
+sharedassets0.assets	Audio Source (oven door open, FX)
+sharedassets0.assets	Audio Source (oven door shut, FX)
+sharedassets0.assets	Audio Source (oven run loop, FX)
+sharedassets0.assets	Ay bro you got <PRODUCT>? I'll pay <PRICE> for it
+sharedassets0.assets	Ayo dawg, if you got <PRODUCT> I'll pay <PRICE> for it. Deal?
+sharedassets0.assets	Baby Blue methamphetamine variant in liquid form. Use a lab oven to bake it into solid form.
+sharedassets0.assets	Bag of sterilized grain with an injection port. Inject with mushroom spores to begin the cultivation process.
+sharedassets0.assets	Bar of solid gold. Extremely heavy and valuable.
+sharedassets0.assets	Basic plant trimmers. Essential for harvesting plants.
+sharedassets0.assets	Big bag of smelly stuff that mushrooms love to grow in.
+sharedassets0.assets	Big fancy conference table. You can place stuff on it. 
+sharedassets0.assets	Big jug of ethically sourced horse semen.
+sharedassets0.assets	Big metal dumpster you can place items in. Automatically empties whenever you sleep.
+sharedassets0.assets	Big metal locker. Can be assigned to employees or used for general storage.
+sharedassets0.assets	Big metal safe to store all your fancy stuff in.
+sharedassets0.assets	Big ol' cast-iron skillet. Great for cooking and for beating the shit out of people (but not at the same time).
+sharedassets0.assets	Big ol' heavy-duty stompers.
+sharedassets0.assets	Biker Crank methamphetamine variant in liquid form. Use a lab oven to bake it into solid form.
+sharedassets0.assets	Black rubber floor mat measuring 1 by 1 tiles.
+sharedassets0.assets	Black rubber floor mat measuring 2 by 2 tiles.
+sharedassets0.assets	Black rubber floor mat measuring 4 by 4 tiles.
+sharedassets0.assets	Blazer, sports jacket, suit jacket - who knows the difference?
+sharedassets0.assets	Botanists can be assigned:\n- Pots\n- Drying racks\n- Mushroom beds\n- Mushroom spawn stations
+sharedassets0.assets	Botanists will grab any required items (soil, seeds, additives, etc) from this object.
+sharedassets0.assets	Button-up shirt with permanently rolled sleeves.
+sharedassets0.assets	Calling off the agreement with the Benzies is irreversible. \n\nThey will immediately become hostile towards you.
+sharedassets0.assets	Cap that somebody drove over.
+sharedassets0.assets	Causes a cloud of fog to form around the user.
+sharedassets0.assets	Causes balding in the user.
+sharedassets0.assets	Causes the user to explode shortly after consumption.
+sharedassets0.assets	Causes the user to fart and shit uncontrollably.
+sharedassets0.assets	Causes the user's eyes to emit light.
+sharedassets0.assets	Causes total organ failure shortly after consumption.
+sharedassets0.assets	Causes unpredictable movement and slight visual impairment in the user.
+sharedassets0.assets	Ceramic toilet for disposing of waste matter.
+sharedassets0.assets	Cheap-ass revolver, probably made by communists in the 70s. Needs to be manually cocked before each shot.
+sharedassets0.assets	Cheers dog. My friend <NAME> might like your stuff. Go check them out
+sharedassets0.assets	Cheers. My friend <NAME> is a dealer and might be able to help you move your stuff. You should go speak to them.
+sharedassets0.assets	Cheers. My friend <NAME> might like your stuff. Go check them out
+sharedassets0.assets	Chemists can be assigned:\n- Chemistry stations\n- Lab ovens\n- Cauldrons\n- Mixing stations
+sharedassets0.assets	Classic double-kick popsicle skateboard. Use it to get around faster than on foot.
+sharedassets0.assets	Clean off cartel graffiti to reduce the Benzies' influence.
+sharedassets0.assets	Clear glass jar for keeping various substances in. Holds more product than a baggie.
+sharedassets0.assets	Come down to the office if you'd like to discuss more.
+sharedassets0.assets	Come on dog, what the hell is this?
+sharedassets0.assets	Come on man, I really need something
+sharedassets0.assets	Come on, I really need something
+sharedassets0.assets	Common ingredient used in a chemistry station.
+sharedassets0.assets	Compressed brick of product. Holds far more than a jar.
+sharedassets0.assets	Considerably increases the size of the user's head and neck.
+sharedassets0.assets	Consumption results in an instant seizure.
+sharedassets0.assets	Consumption results in the user's eyes turning blue.
+sharedassets0.assets	Contains rounds for the revolver.
+sharedassets0.assets	Cozy single bed to slumber in.
+sharedassets0.assets	Cruiser skateboard designed for high-speed, straight-line motion. Not particularly agile.
+sharedassets0.assets	Damages the user's liver and induces vomiting.
+sharedassets0.assets	Damn dog that's pretty good, I'll message you
+sharedassets0.assets	Damn, that's some good shit. You'll hear from me soon
+sharedassets0.assets	Dealers keep getting robbed? Give them a weapon to defend themselves with.
+sharedassets0.assets	Do I know you?
+sharedassets0.assets	Don't leave items attended for too long in dead drops, otherwise they might be stolen...
+sharedassets0.assets	Each time you rank up, you can purchase another Spray Paint can at a gas station.
+sharedassets0.assets	Eh, I don't think so loco
+sharedassets0.assets	Electric plant trimmers. Simply click and drag to harvest.
+sharedassets0.assets	Electrifies the user, causing arcs of electricity to be emitted, zapping anyone nearby.
+sharedassets0.assets	Enum(Depth Bias, 0, View Bias, 1)
+sharedassets0.assets	Everything's better in gold.
+sharedassets0.assets	Ew. Get out of here!
+sharedassets0.assets	Extra long-lasting soil that survives even more plantings before expiring.
+sharedassets0.assets	Fancy French champagne in a gold-plated bottle.
+sharedassets0.assets	Fancy hand-woven fabric pot that keeps roots ventilated. Boosts plant growth speed, but also increases moisture drain.
+sharedassets0.assets	Finally some good stuff! Maybe go talk to <NAME>. I think they'd like your product
+sharedassets0.assets	Flat disk with two small arms used to indicate the time.
+sharedassets0.assets	Flats, typically worn by women, but men can wear them too.
+sharedassets0.assets	Focuses the user's mind.
+sharedassets0.assets	Full-size retro jukebox. Can play a variety of groovy songs.
+sharedassets0.assets	Fun day at the beach for everyone.
+sharedassets0.assets	Get away from me!
+sharedassets0.assets	Get out of here...
+sharedassets0.assets	Glass methamphetamine variant in liquid form. Use a lab oven to bake it into solid form.
+sharedassets0.assets	Got it. I'll be <LOCATION> for the next 6 hours.
+sharedassets0.assets	Gotta get out of this rain...
+sharedassets0.assets	Grain bag that has been inoculated with a spore syringe. Ready to be combined with mushroom substrate in a mushroom bed.
+sharedassets0.assets	HEY! I really need some of your stuff right now... you got anything?!
+sharedassets0.assets	Hand-woven Persian rug. It really ties the room together.
+sharedassets0.assets	Handlers can be assigned:\n- Packaging stations\n- Brick presses
+sharedassets0.assets	Handlers will attempt to move items from each \n'source' object to it's corresponding 'destination'.
+sharedassets0.assets	Hello, I liked that sample you gave me. Can I get <PRODUCT>? I can pay <PRICE>
+sharedassets0.assets	Hello, I'm after <PRODUCT>. I can pay <PRICE> for it.
+sharedassets0.assets	Hey - ready to take a gander?
+sharedassets0.assets	Hey - ready to take a peek at the supplies?
+sharedassets0.assets	Hey bro! I really need some of your stuff right now... you got anything?
+sharedassets0.assets	Hey dog, I need <PRODUCT>. I'll pay <PRICE>. Deal?
+sharedassets0.assets	Hey man! I'm really in need right now. Please tell me you've got something I can buy..?
+sharedassets0.assets	Hey, I need <PRODUCT>. I'll pay <PRICE>. Deal?
+sharedassets0.assets	Hey, buddy - got an exciting opportunity for you. The lovely Hyland Manor is up for sale! 
+sharedassets0.assets	Hey, can I get <PRODUCT>? I'll pay <PRICE>
+sharedassets0.assets	Hey, have you got <PRODUCT>? I'll pay <PRICE> for it
+sharedassets0.assets	Hey, if you got <PRODUCT> I'll pay <PRICE> for it. Deal?
+sharedassets0.assets	Hey, my friend recommended you. Can I get <PRODUCT>? I'll pay <PRICE>.
+sharedassets0.assets	Hey, my friend said you were selling some good stuff. Could I get <PRODUCT>? I'll pay <PRICE> for it.
+sharedassets0.assets	Hey, that sample was some good stuff. Could I get <PRODUCT>? I'll pay <PRICE> for it.
+sharedassets0.assets	Hey, you gave me a sample earlier. Very nice stuff. Can I get <PRODUCT>? I'll pay <PRICE>.
+sharedassets0.assets	Hi. My friend said you were selling. Could I get <PRODUCT>? I can pay <PRICE>
+sharedassets0.assets	High-quality pseudoephedrine in tablet form. A common precursor for meth.
+sharedassets0.assets	How do I assign a supplies source?
+sharedassets0.assets	How do I assign pots?
+sharedassets0.assets	How do I assign your locker?
+sharedassets0.assets	How do I select a seed for each pot?
+sharedassets0.assets	How do I specify the destination for each pot?
+sharedassets0.assets	Huge metal storage closet with loads of item slots.
+sharedassets0.assets	I HATE the rain!
+sharedassets0.assets	I guess that's fine bro. When?
+sharedassets0.assets	I kinda like the rain...
+sharedassets0.assets	I'm after <PRODUCT>. I can pay <PRICE> for it Deal??
+sharedassets0.assets	I'm now doing deliveries. Place an order through the deliveries app and I'll get it to your door as quick as I can.
+sharedassets0.assets	Imbues a bioluminescence on the user.
+sharedassets0.assets	Improvised yet powerful explosive device.
+sharedassets0.assets	Increases the size of the user's head.
+sharedassets0.assets	Increases the users energy.
+sharedassets0.assets	Induces a slight calmness in the user.
+sharedassets0.assets	Induces hallucinations and unpredictable behaviour in the user.
+sharedassets0.assets	Induces heavy sleepiness in the user.
+sharedassets0.assets	Induces mild euphoric in the user.
+sharedassets0.assets	Induces paranoia in the user.
+sharedassets0.assets	Instantly advances the plant's growth, but reduces its quality.
+sharedassets0.assets	Inverts the user's gender.
+sharedassets0.assets	Inverts the user's skin color.
+sharedassets0.assets	It recently suffered some minor damage - a gas leak, or electrical fault, or something like that. But it's undergone a full renovation and is in pristine condition ready for a new owner! 
+sharedassets0.assets	It smells as good as it looks!
+sharedassets0.assets	It's a T-shirt.
+sharedassets0.assets	Jerry can full of gasoline.
+sharedassets0.assets	Large metal storage closet with lots of item slots.
+sharedassets0.assets	Large multi-tier storage rack with lots of item slots.
+sharedassets0.assets	Location-based dialogue (No destination set) (5:01 AM - 5:00 AM)
+sharedassets0.assets	Long-lasting soil that survives multiple plantings before expiring.
+sharedassets0.assets	Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean ornare gravida felis, sit amet suscipit velit malesuada ut. Mauris scelerisque malesuada velit, rhoncus maximus lacus tempor molestie.
+sharedassets0.assets	Magazine for the M1911 handgun.
+sharedassets0.assets	Make sure you are providing the right quality product to your dealers for their assigned customers.
+sharedassets0.assets	Man, it's rainy as hell
+sharedassets0.assets	Medium metal storage closet with a decent number of item slots.
+sharedassets0.assets	Medium multi-tier storage rack with a decent number of item slots.
+sharedassets0.assets	Metal cabinet for storing documents in.
+sharedassets0.assets	Methamphetamine in liquid form. Use a lab oven to bake it into solid form.
+sharedassets0.assets	Mild over-the-counter painkiller.
+sharedassets0.assets	Minimalist lamp that can be placed on walls. Can't be used to grow plants, but it's great for seeing stuff.
+sharedassets0.assets	Most plants will grow faster in warm temperatures.
+sharedassets0.assets	Much appreciated mulatto. Maybe go talk to <NAME>. I think they'd like your product
+sharedassets0.assets	Much appreciated. Maybe go talk to <NAME>. I think they'd like your product
+sharedassets0.assets	Must-have for an aspiring kingpin.
+sharedassets0.assets	My assigned pots must have a selected seed so I know what to plant in each pot.
+sharedassets0.assets	My friend Albert can hook you up with weed seeds. I've passed your number on to him.
+sharedassets0.assets	Nah man this Isn't what I asked for...
+sharedassets0.assets	Need me <PRODUCT>! I'll pay <PRICE> yeah??
+sharedassets0.assets	Nevermind man, this isnt what I wanted
+sharedassets0.assets	No worries, here you are.
+sharedassets0.assets	Not gonna happen brody. I'll get it somewhere else
+sharedassets0.assets	Not gonna happen!! I'll get it somewhere else bitch
+sharedassets0.assets	Not loving this rain, bro
+sharedassets0.assets	Not what I asked for. The deal is off.
+sharedassets0.assets	Not what I like, sorry
+sharedassets0.assets	OK FINE! What time????
+sharedassets0.assets	Oh shit that's good stuff homie, I'll text you
+sharedassets0.assets	Ok bro. What time?
+sharedassets0.assets	Okay - which property should I transfer to?
+sharedassets0.assets	Okay. I'll be <LOCATION> for the next 6 hours.
+sharedassets0.assets	Old key used to access the sewers under Hyland Point.
+sharedassets0.assets	Old wood with some wheels nailed to it. Not fancy, but it rolls.
+sharedassets0.assets	Old-school OG Kush. Offers a balanced, relaxing high with subtle physical effects.
+sharedassets0.assets	Oooh very nice! My friend <NAME> might like your stuff. Go check them out
+sharedassets0.assets	Option description.  Option description.  Option description.  Option description.  Option description. 
+sharedassets0.assets	Organic explosive compound. Common ingredient in military-grade explosives.
+sharedassets0.assets	Potent classic with intense sedating and euphoric effects.
+sharedassets0.assets	Potent, highly energizing strain that leaves you with a focused buzz.
+sharedassets0.assets	Provides a sterile environment to inoculate grain bags with spore syringes.
+sharedassets0.assets	Psychoactive magic mushroom. Induces strong hallucinogenic effects.
+sharedassets0.assets	Rainy one, ain't it?
+sharedassets0.assets	Rainy one, isn't it?
+sharedassets0.assets	Reduce cartel influence in Downtown to \n\n\nto unlock this region
+sharedassets0.assets	Reduce the Benzies' influence in a region by defeating ambushes, interrupting their deals, unlocking customers, and spraying graffiti. 
+sharedassets0.assets	Reduces the user's ability to maintain traction on the ground.
+sharedassets0.assets	Refreshing can of Cuke that leaves you feeling energized. It's heaven in a can.
+sharedassets0.assets	Regal elegance on a budget.
+sharedassets0.assets	Results in immediate weight gain.
+sharedassets0.assets	Select destination for chemistry station output
+sharedassets0.assets	Select destination for packaging station output
+sharedassets0.assets	Shirt of choice for internet music critics.
+sharedassets0.assets	Shirt with a V-shaped neck.
+sharedassets0.assets	Shoot me a text if you wanna meet up to buy supplies. You can purchase larger quantities in-person.
+sharedassets0.assets	Silences the users foot steps.
+sharedassets0.assets	Simple LED grow light. Emits a purple light that stimulates plant growth faster than halogen. Must be placed on a suspension rack.
+sharedassets0.assets	Single 12-gauge shotgun shell.
+sharedassets0.assets	Single Granddaddy Purple marijuana seed.
+sharedassets0.assets	Single Green Crack marijuana seed.
+sharedassets0.assets	Single OG Kush marijuana seed.
+sharedassets0.assets	Single Sour Diesel marijuana seed.
+sharedassets0.assets	Single coca seed. Grows into a coca plant, which provides coca leaves, which can be turned into something else starting with coca.
+sharedassets0.assets	Single leaf from a coca plant. The main ingredient in cocaine.
+sharedassets0.assets	Skateboard with big-ass wheels for off-road travel. Doesn't slow down when rolling over rough terrain.
+sharedassets0.assets	Slightly energizes the user.
+sharedassets0.assets	Small grow tent with a built-in light and pot. Plants grow faster but smaller.
+sharedassets0.assets	Small handheld flashlight for illuminating stuff.
+sharedassets0.assets	Small metal storage closet with a handful of item slots.
+sharedassets0.assets	Small multi-tier storage rack with a handful of item slots.
+sharedassets0.assets	Small plastic baggie for holding a small amount of product.
+sharedassets0.assets	Small plastic trash can that you can place items in. Automatically empties whenever you sleep.
+sharedassets0.assets	So you'd like to reassign me to <LOCATION>? I'll go there as soon as I finish my current task.
+sharedassets0.assets	Soft fabric headwear to keep your noggin warm.
+sharedassets0.assets	Solid gold wristwatch to tastefully display your wealth.
+sharedassets0.assets	Solid silver wristwatch to tastefully display your mild affluence.
+sharedassets0.assets	Some kind words from the Benzies family.
+sharedassets0.assets	Sorry boss, I haven't been assigned to any pots.
+sharedassets0.assets	Sorry boss, I need to be assigned a locker before I can get to work.
+sharedassets0.assets	Sorry boss, I'm missing the items required to perform any tasks on my assigned pots. If you haven't already, you can assign a supplies source where I'll automatically grab required items from.
+sharedassets0.assets	Sorry boss, none of my assigned pots need any work at the moment.
+sharedassets0.assets	Sorry homie, not my taste
+sharedassets0.assets	Special metal pot that preserves moisture. Soil loses moisture more slowly.
+sharedassets0.assets	Special-purpose laboratory oven for cooking or drying out substances.
+sharedassets0.assets	Spray paint for drawing graffiti.
+sharedassets0.assets	Spraying graffiti will give you XP and reduce cartel influence in that region.
+sharedassets0.assets	Square metal table. You can place stuff on it.
+sharedassets0.assets	Square wooden table. You can place stuff on it.
+sharedassets0.assets	Staff don't work for free! They will automatically draw their daily wage from their locker. If it's empty at the start of a new shift, they won't work.
+sharedassets0.assets	Standing floor lamp. Can be switched on and off.
+sharedassets0.assets	Stay in Building (Hanson Household) (10:00 PM - 5:00 AM)
+sharedassets0.assets	Stay in Building (Hanson Household) (6:00 PM - 5:00 AM)
+sharedassets0.assets	Stay in Building (Les Ordures Puantes) (6:00 PM - 10:00 PM)
+sharedassets0.assets	Sunflower.ObjectScripts.Bed, Assembly-CSharp
+sharedassets0.assets	Sunflower.UI.LaunderingInterface, Assembly-CSharp
+sharedassets0.assets	Sunflower.UI.Phone.Messages.MessagesApp, Assembly-CSharp
+sharedassets0.assets	Syringe containing mushroom spores suspended in sterile liquid. Must be injected into a grain bag to begin growing.
+sharedassets0.assets	Thank you my dude. You should go talk to <NAME> - I think they'll like your stuff
+sharedassets0.assets	Thank you. You should go talk to <NAME> - I think they'll like your stuff
+sharedassets0.assets	Thank you. You should go talk to <NAME> - they might be able to help you move your stuff.
+sharedassets0.assets	Thanks bro. Hey my friend <NAME> might be interested in your stuff. You should go talk to them.
+sharedassets0.assets	Thanks. Hey my friend <NAME> might be interested in your stuff. You should go talk to them.
+sharedassets0.assets	Thanks. Hey, my friend <NAME> is a dealer and can help you move your product. You should go speak to them.
+sharedassets0.assets	That'll be <PRICE> for the <NAME>. Sound good?
+sharedassets0.assets	The fuck is wrong with you?
+sharedassets0.assets	The hell is your problem?
+sharedassets0.assets	The hell was that?
+sharedassets0.assets	The job is done. The entry point is on the cliff face directly below the north side of the house.
+sharedassets0.assets	The peak of fungal fashion.
+sharedassets0.assets	The sun is too damn bright!
+sharedassets0.assets	There are plants ready for harvest, but they're missing a destination. Each pot must have a selected destination so I know where to move the harvested product.
+sharedassets0.assets	This is good shit. <NAME> might be interested. You should go talk to them.
+sharedassets0.assets	This isn't right. The deal is off.
+sharedassets0.assets	This isn't what I asked for! The deal is off.
+sharedassets0.assets	Traditional headwear for a chef. Perfect for concealing a rodent in.
+sharedassets0.assets	U got <PRODUCT>??? I'll pay <PRICE> for it. DEAL?
+sharedassets0.assets	Unusually large bean of mysterious origin.
+sharedassets0.assets	Upgraded mixing station with automatic ingredient insertion and faster mix times.
+sharedassets0.assets	Upgraded packaging station with a rotary packing tool. Allows for much faster packing of products.
+sharedassets0.assets	Uplifting yet easy-going strain with mild cerebral effects.
+sharedassets0.assets	Used to gather up trash, or to bag the contents of a trash can.
+sharedassets0.assets	Very fancy full-spectrum grow light. Stimulates plant growth much faster than halogen. Must be placed on a suspension rack.
+sharedassets0.assets	Very nice bro. <NAME> might be interested. You should go talk to them.
+sharedassets0.assets	Very nice. <NAME> might be interested. You should go talk to them.
+sharedassets0.assets	Very tough-looking vest. It doesn't actually block bullets, though.
+sharedassets0.assets	Wall-mounted metal sign that you can write on.
+sharedassets0.assets	Wall-mounted shelf that you can place items on.
+sharedassets0.assets	Wall-mounted wooden sign that you can write on.
+sharedassets0.assets	What are you talking about?
+sharedassets0.assets	What is this? The deal is off!
+sharedassets0.assets	What the hell man?
+sharedassets0.assets	Whats up bro, I'm after <PRODUCT>. I can pay <PRICE> for it.
+sharedassets0.assets	When activated, fills the adjacent pot or grow tent with soil.
+sharedassets0.assets	When activated, waters the adjacent pot or grow tent.
+sharedassets0.assets	When activated, waters the surrounding pots.
+sharedassets0.assets	While you're truced with the Benzies family, you can only sell to customers in Northtown or Westville.
+sharedassets0.assets	Who the hell are you?
+sharedassets0.assets	Workstation that contains the interface for laundering money. Must be placed at a business to work.
+sharedassets0.assets	Yeah, not what I'm after homie
+sharedassets0.assets	Yes thank you!!. Hey my friend <NAME> might be interested in your stuff. You should go talk to them.
+sharedassets0.assets	Yo homie, can I get <PRODUCT>? I'll pay <PRICE>
+sharedassets0.assets	You can place cash in my locker.
+sharedassets0.assets	You can rename stations, pots, storage racks, etc, using your management clipboard.
+sharedassets0.assets	You can set filters on item slots to tell employees which items can or can't go in a particular slot.
+sharedassets0.assets	You can use an AC unit to warm or cool an area.
+sharedassets0.assets	You can use your management clipboard on each pot to assign a seed to it.
+sharedassets0.assets	You can use your management clipboard on each pot to assign its destination.
+sharedassets0.assets	You got a problem?
+sharedassets0.assets	You got some good stuff! You should go talk to <NAME> - I think they'll like your stuff
+sharedassets0.assets	You need at least $10 in cash to begin laundering
+sharedassets0.assets	You think I'm stupid? Deal is off.
+sharedassets0.assets	Your employees (excluding dealers) will consume any bagged product that you place in their inventory.
+sharedassets0.assets	[LightningImpact] [System] Initialize Particle
+sharedassets0.assets	[WeatherLightningClouds] [System] Initialize Particle
+sharedassets0.assets	[WeatherLightningClouds] [System] Update Particle
+sharedassets1.assets	Albedo(RGB), Smoothness(A)
+sharedassets1.assets	Collect the dead drop.
+sharedassets1.assets	Copy. I'll message you when it's ready in about <TIME>.
+sharedassets1.assets	Enum(Off,0, MetallicGloss,1, Packed,2)
+sharedassets1.assets	Fine, have it your way. This town belongs to the Benzies, and you're no longer welcome. 
+sharedassets1.assets	Get over here, punk
+sharedassets1.assets	Gonna make you pay...
+sharedassets1.assets	Gonna mess you up...
+sharedassets1.assets	Good doing business with ya! Your new ride is waiting outside.
+sharedassets1.assets	Good. I’m Manny. I’m the local fixer. You looking to hire workers, you talk to me.
+sharedassets1.assets	Got it. I'll let you know when it's ready. Should be about <TIME>
+sharedassets1.assets	Got it. Where do you want them?
+sharedassets1.assets	Great. It'll be <PRICE> for the week, ok?
+sharedassets1.assets	Hehe Oscar was just joking. If you need special equipment or supplies, Oscar has what you need.
+sharedassets1.assets	Here you are - that'll work on any access door or manhole. Have fun down there, I guess...
+sharedassets1.assets	Hey boss, the Benzies tried to jump me but I backed those chumps down - they didn't get a thing from me.
+sharedassets1.assets	Hey there buddy, it's your favourite incarcerated Uncle! I had my boy sneak a phone in here up his ass for me, so I can give you some advice.
+sharedassets1.assets	Hey, I defended myself against some Benzies goons. No product or cash lost.
+sharedassets1.assets	Hey, that drop is ready <LOCATION>
+sharedassets1.assets	Hey, the Benzies just robbed me - they came outta nowhere and I wasn't able to defend myself. They got everything, sorry boss...
+sharedassets1.assets	Hopefully it stops raining soon...
+sharedassets1.assets	Hue, Saturation, Lightness Variation
+sharedassets1.assets	I see him skulking around the docks at night every now and then. He needs to go. You do that for me, and I'll wire up anything you need.
+sharedassets1.assets	I wanna help you, but I'll be out of a job if the mayor finds out. I'll need <PRICE> for it to be worth the risk.
+sharedassets1.assets	I'm still currently waiting on a payment of <DEBT>. Please deposit it into my stash box when you've got a chance.
+sharedassets1.assets	I've got a couple spare keys lying around, but you really shouldn't be down there unless you're on official city business...
+sharedassets1.assets	Just reminding you that you owe me <DEBT>. Please deposit the amount into my stash box when you're ready.
+sharedassets1.assets	Just what we needed!
+sharedassets1.assets	Let's set up another OG Kush plant. We've got the seed, now we just need a pot, suspension rack, grow light, and some soil.
+sharedassets1.assets	Oh yes very good! <PRICE> for room, yes?
+sharedassets1.assets	Rise and shine, buddy. Looks like those plants are coming along nicely, though they won't be ready for harvest until later today.
+sharedassets1.assets	So you'd like to purchase <BUSINESS>? Payments are made from your online balance.
+sharedassets1.assets	So you'd like to purchase <PROPERTY>? Payments are made from your online balance.
+sharedassets1.assets	So you'd like to purchase the <VEHICLE>?
+sharedassets1.assets	Some Benzies punks tried to rob me but I managed to fight them off - no product or cash lost, boss.
+sharedassets1.assets	Sorry boss, some Benzies goons just jumped me. I tried my best but they managed to take everything...
+sharedassets1.assets	Sorry, you don't have enough money for that model.
+sharedassets1.assets	The Benzies just sent some guys after me - I was outnumbered pretty badly and didn't have any weapons. They got everything, sorry boss...
+sharedassets1.assets	The damn Benzies just sent some guys after me - I backed them off but they managed to swipe some stuff. Sorry boss.
+sharedassets1.assets	The party lives on!
+sharedassets1.assets	The {GroupName} are coming to town...
+sharedassets1.assets	The {GroupName} has arrived.
+sharedassets1.assets	The {GroupName} have arrived.
+sharedassets1.assets	The {GroupName} is coming to town...
+sharedassets1.assets	This is not a meeting you want to miss. You've got 24 hours to get here. 
+sharedassets1.assets	This is the Benzies' town!
+sharedassets1.assets	Thomas and the last of his goons are holed up in Hyland Manor. It's a well-fortified old place, so attacking them head on is a death wish. Luckily, there might be another way...
+sharedassets1.assets	Those bitchass Benzies just tried to rob me - I fought them off but lost some stuff, sorry boss.
+sharedassets1.assets	We'll make enough money to pay those guys off, and then we can focus on getting some real operations started. 
+sharedassets1.assets	Welcome to the warehouse, everything you'll need in your criminal career can be found here.
+sharedassets1.assets	When you're ready please deposit <DEBT> into my stash box - your debt is still unpaid.
+sharedassets1.assets	White Oiled Timber Herringbone 1146 x 1188 mm normal
+sharedassets1.assets	White Oiled Timber Herringbone 1146 x 1188 mm texture
+sharedassets1.assets	Working on it. Should be ready in around <TIME>
+sharedassets1.assets	Yeahhhh, more or less. Most of them are probably not completely non-illegal… what’re you askin' for anywho?
+sharedassets1.assets	You have failed to deliver on time. We're halving your payment. You've got 24 hours to get the product to us, otherwise our agreement is over.
+sharedassets1.assets	You owe some cash to some mean fellas, and you've only got a few days before they catch up to ya. Lucky for you, I've got some experience in this field. 
+sharedassets1.assets	You've already got some equipment set up in the RV. Head over to the hardware store and grab the rest of the supplies for your first grow.
+sharedassets1.assets	You've got everything you need to run a proper business now, so I'll leave you to it. Good luck buddy.
+sharedassets1.assets	You’re welcome friend. If you need special equipment or supplies, Oscar has what you need.
+sharedassets2.assets	Evenin', how'd you get on in town?
+sharedassets2.assets	No it ain't. In fact, ol' Nellie already owes us some serious cash...

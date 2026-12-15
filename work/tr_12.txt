@@ -1,0 +1,410 @@
+1|Le fichier requis « Game.json » est manquant. Impossible de charger la sauvegarde.
+2|Schedule I n'a pas pu vérifier l'accès en écriture aux fichiers, ce qui peut causer des erreurs de sauvegarde. C'est généralement Windows qui bloque les permissions d'écriture.\n\nSi la sauvegarde a l'air de marcher quand même, tu peux ignorer ce message.
+3|Ceci est une version bêta du jeu : les sauvegardes peuvent être corrompues. \nNe charge aucune sauvegarde à laquelle tu tiens SAUF si tu en as une copie de secours.\n\nTu peux utiliser les boutons « exporter » ci-dessus pour créer une copie de secours de ta sauvegarde.
+4|Attention : cela va écraser la sauvegarde actuelle de l'emplacement 2 (nom de l'organisation)
+5|Qu'est-ce que tu veux voir dans la prochaine grosse mise à jour de Schedule I ?
+6|OK, marché conclu.
+7|Reviens quand tu seras sérieux !
+8|Marché conclu, un plaisir de faire affaire.
+9|Dépose du liquide à un distributeur.
+10|D'accord, mais là tu me plumes.
+11|Remplis ton engagement envers le cartel Benzies.
+12|Dégage d'ici.
+13|Ramène-toi, espèce de radin !
+14|Salut, c'est Ray. Si tu cherches à acheter des propriétés ou des commerces en ville, je suis ton homme. Passe chez Ray's Realty (juste au sud de la mairie) pour voir nos annonces.
+15|Qu'est-ce que tu dis de $1 ?
+16|Je peux faire $1. Marché conclu ?
+17|Je vais te défoncer !
+18|Si activé, l'algorithme de mélange des produits \nsera rendu aléatoire grâce à la graine de cette sauvegarde. \nÇa n'affectera pas tes mélanges existants.
+19|Il est 4 h : va dormir pour passer au lendemain
+20|-
+21|Apprends à faire pousser des champis magiques.
+22|Disons $1. Marché conclu ?
+23|-
+24|Pas possible, l'ami.
+25|OK, tu tombes bien, je suis d'humeur généreuse.
+26|Les commandes utiles s'affichent en bas à gauche.
+27|Choisis ta mise, puis appuie sur « Prêt »
+28|Fils de pute !
+29|-
+30|-
+31|-
+32|-
+33|Merci, à la prochaine !
+34|Merci d'avoir choisi Handy Hank's !
+35|Merci d'avoir fait tes achats chez Handy Hank's !
+36|Merci pour ton achat !
+37|Ça va pas le faire pour moi, l'ami.
+38|Marché conclu. Merci, l'ami.
+39|Ceci est une boutique.
+40|C'est le dernier véhicule que tu as conduit. \nIl doit être à moins de 20 mètres.
+41|Ouais, je peux faire ça.
+42|Ouais, OK. Je suppose que je peux faire ça.
+43|Ouais, d'accord. T'es dur en affaires, l'ami.
+44|Marché conclu.
+45|T'as reçu un message de quelqu'un qui te propose un « deal ». Louche, mais ça vaut le coup d'aller voir.
+46|T'as sérieusement affaibli les Benzies, mais ils vont continuer à te faire chier tant qu'ils seront pas vaincus. C'est l'heure de sortir les poubelles.
+47|-
+48|La boussole en haut de ton écran indique la position de toutes tes quêtes suivies.
+49|Ce mélange est déjà connu !\nUtilise la station de mélange pour le créer.
+50|Tu as débloqué Chelsey comme cliente. Elle va maintenant t'envoyer des propositions de deals.
+51|Hé crétin, évite de laisser traîner tes affaires !
+52|Donne faim.
+53|Rend la personne insupportablement puante.
+54|Merci pour les trucs gratos, \nbouffon
+55|Affaiblit les effets de la gravité sur la personne.
+56|Ton don \nest très apprécié !
+57|<Employee> prendra son salaire quotidien dans cette mallette.
+58|Après consommation, la personne ne peut plus que courir.
+59|Après consommation, la personne devient rousse.
+60|Whisky du Tennessee vieilli, de première qualité.
+61|Entendu. Je serai $1 pendant les 6 prochaines heures.
+62|OK mec. À quelle heure ?
+63|Encore une journée de pluie...
+64|Lampe ancienne à accrocher au mur. Sert à rien pour faire pousser des plantes, mais c'est top pour y voir clair.
+65|Bain de bouche antiseptique pour une haleine fraîche à la menthe.
+66|Les matériaux nécessaires seront récupérés ici automatiquement
+67|Wesh frérot, t'aurais $1 ? Je te file $2 pour ça
+68|Wesh mon reuf, si t'as $1 je te file $2 pour ça. Deal ?
+69|Variante Baby Blue de méthamphétamine sous forme liquide. Passe-la au four de labo pour la solidifier.
+70|Sac de grains stérilisés avec un port d'injection. Injecte des spores de champignons pour lancer la culture.
+71|Lingot d'or massif. Extrêmement lourd et précieux.
+72|Sécateur de base. Indispensable pour récolter les plantes.
+73|Gros sac de trucs qui puent, où les champignons adorent pousser.
+74|Grande table de conférence bien classe. Tu peux poser des trucs dessus.
+75|Gros bidon de sperme de cheval issu d'une filière éthique.
+76|Grosse benne en métal où tu peux mettre des objets. Se vide automatiquement quand tu dors.
+77|Grand casier en métal. Peut être attribué à un employé ou servir de rangement.
+78|Gros coffre-fort en métal pour ranger tous tes trucs de valeur.
+79|Une grosse poêle en fonte. Parfaite pour cuisiner et pour défoncer la gueule des gens (mais pas en même temps).
+80|De gros godillots bien costauds.
+81|Variante Biker Crank de méthamphétamine sous forme liquide. Passe-la au four de labo pour la solidifier.
+82|Tapis de sol en caoutchouc noir de 1 x 1 cases.
+83|Tapis de sol en caoutchouc noir de 2 x 2 cases.
+84|Tapis de sol en caoutchouc noir de 4 x 4 cases.
+85|Blazer, veste de sport, veste de costard : qui connaît la différence ?
+86|On peut assigner aux botanistes :\n- Des pots\n- Des séchoirs\n- Des bacs à champignons\n- Des stations d'inoculation
+87|Les botanistes prendront ici tout ce dont ils ont besoin (terreau, graines, additifs, etc.).
+88|Chemise boutonnée aux manches retroussées pour de bon.
+89|Rompre l'accord avec les Benzies est irréversible. \n\nIls deviendront immédiatement hostiles envers toi.
+90|Une casquette sur laquelle quelqu'un a roulé.
+91|Crée un nuage de brouillard autour de la personne.
+92|Rend la personne chauve.
+93|Fait exploser la personne peu après la consommation.
+94|Fait péter et chier la personne sans pouvoir se retenir.
+95|Fait briller les yeux de la personne.
+96|Provoque une défaillance totale des organes peu après la consommation.
+97|Provoque des mouvements imprévisibles et une légère baisse de la vue.
+98|Des toilettes en céramique pour évacuer tes déchets.
+99|Revolver de merde, sûrement fabriqué par des cocos dans les années 70. Doit être armé à la main avant chaque tir.
+100|Merci mon gars. Mon pote $1 pourrait aimer ta came. Va le voir
+101|Merci. Mon pote $1 est dealer, il pourra peut-être t'aider à écouler ta came. Tu devrais aller lui parler.
+102|Merci. Mon pote $1 pourrait aimer ta came. Va le voir
+103|On peut assigner aux chimistes :\n- Des stations de chimie\n- Des fours de labo\n- Des chaudrons\n- Des stations de mélange
+104|Skate popsicle classique à double kick. Pour te déplacer plus vite qu'à pied.
+105|Efface les graffitis du cartel pour réduire l'influence des Benzies.
+106|Bocal en verre transparent pour garder diverses substances. Contient plus de produit qu'un sachet.
+107|Passe au bureau si tu veux en discuter.
+108|Allez mec, c'est quoi ce bordel ?
+109|Allez mec, il me faut vraiment un truc
+110|Allez, il me faut vraiment un truc
+111|Ingrédient courant utilisé dans une station de chimie.
+112|Brique de produit compressé. Contient bien plus qu'un bocal.
+113|Grossit énormément la tête et le cou de la personne.
+114|Provoque une crise de convulsions immédiate.
+115|Les yeux de la personne deviennent bleus.
+116|Contient des balles pour le revolver.
+117|Lit simple et douillet pour piquer un somme.
+118|Cruiser conçu pour la vitesse en ligne droite. Pas très maniable.
+119|Abîme le foie de la personne et la fait vomir.
+120|Putain mec, c'est de la bonne, je t'envoie un message
+121|Putain, c'est de la bonne came. Je te recontacte bientôt
+122|Tes dealers se font sans arrêt braquer ? File-leur une arme pour se défendre.
+123|On se connaît ?
+124|Laisse pas des objets trop longtemps aux points de dépôt, sinon ils pourraient se faire voler...
+125|À chaque rang gagné, tu peux acheter une bombe de peinture de plus dans une station-service.
+126|Euh, je crois pas, mon gars
+127|Sécateur électrique. Clique et glisse pour récolter, c'est tout.
+128|Électrise la personne : elle envoie des arcs électriques qui grillent tout le monde autour.
+129|-
+130|Tout est mieux en or.
+131|Beurk. Dégage d'ici !
+132|Terreau extra longue durée qui tient encore plus de plantations avant d'être épuisé.
+133|Champagne français haut de gamme dans une bouteille plaquée or.
+134|Pot en tissu tissé main bien classe qui garde les racines aérées. Accélère la pousse, mais augmente aussi la perte d'humidité.
+135|Enfin de la bonne came ! Va peut-être voir $1. Je pense que ta came va lui plaire
+136|Disque plat avec deux petites aiguilles qui indiquent l'heure.
+137|Des ballerines, portées surtout par les femmes, mais les hommes peuvent aussi les porter.
+138|Concentre l'esprit de la personne.
+139|Juke-box rétro taille réelle. Joue plein de morceaux qui groovent.
+140|Une journée sympa à la plage pour tout le monde.
+141|Éloigne-toi de moi !
+142|Dégage d'ici...
+143|Variante Glass de méthamphétamine sous forme liquide. Passe-la au four de labo pour la solidifier.
+144|Compris. Je serai $1 pendant les 6 prochaines heures.
+145|Faut que je sorte de cette pluie...
+146|Sac de grains inoculé avec une seringue de spores. Prêt à être mélangé au substrat dans un bac à champignons.
+147|HÉ ! J'ai grave besoin de ta came, là... t'as quelque chose ?!
+148|Tapis persan tissé main. Il donne vraiment du cachet à la pièce.
+149|On peut assigner aux manutentionnaires :\n- Des stations d'emballage\n- Des presses à briques
+150|Les manutentionnaires essaieront de déplacer les objets de chaque \n« source » vers sa « destination ».
+151|Salut, j'ai aimé l'échantillon que tu m'as filé. Je peux avoir $1 ? Je peux payer $2
+152|Salut, je cherche $1. Je peux payer $2 pour ça.
+153|Salut, prêt à jeter un œil ?
+154|Salut, prêt à jeter un œil à la marchandise ?
+155|Hé frérot ! J'ai grave besoin de ta came, là... t'as quelque chose ?
+156|Hé mon gars, il me faut $1. Je paie $2. Deal ?
+157|Hé mec ! J'en ai grave besoin, là. Dis-moi que t'as un truc à me vendre..?
+158|Hé, il me faut $1. Je paie $2. Deal ?
+159|Salut l'ami, j'ai une super occasion pour toi. Le magnifique manoir de Hyland est à vendre !
+160|Hé, je peux avoir $1 ? Je paie $2
+161|Hé, t'aurais $1 ? Je te file $2 pour ça
+162|Hé, si t'as $1, je te file $2 pour ça. Deal ?
+163|Salut, un pote m'a parlé de toi. Je peux avoir $1 ? Je paie $2.
+164|Salut, un pote m'a dit que tu vendais de la bonne came. Je pourrais avoir $1 ? Je te file $2 pour ça.
+165|Salut, ton échantillon c'était de la bonne. Je pourrais avoir $1 ? Je te file $2 pour ça.
+166|Salut, tu m'as filé un échantillon tout à l'heure. Vraiment de la bonne. Je peux avoir $1 ? Je paie $2.
+167|Salut. Un pote m'a dit que tu vendais. Je pourrais avoir $1 ? Je peux payer $2
+168|Pseudoéphédrine en comprimés de haute qualité. Un précurseur courant de la meth.
+169|Comment j'assigne une source de fournitures ?
+170|Comment j'assigne des pots ?
+171|Comment j'assigne ton casier ?
+172|Comment je choisis une graine pour chaque pot ?
+173|Comment je choisis la destination de chaque pot ?
+174|Énorme armoire de rangement en métal avec un paquet d'emplacements.
+175|Je DÉTESTE la pluie !
+176|J'imagine que ça me va, frérot. Quand ?
+177|J'aime bien la pluie, moi...
+178|Je cherche $1. Je peux payer $2 pour ça. Deal ??
+179|Je fais maintenant des livraisons. Passe commande dans l'appli Livraisons et je te livre au plus vite.
+180|Rend la personne bioluminescente.
+181|Engin explosif artisanal, mais puissant.
+182|Grossit la tête de la personne.
+183|Augmente l'énergie de la personne.
+184|Apaise légèrement la personne.
+185|Provoque des hallucinations et un comportement imprévisible.
+186|Provoque une grosse somnolence.
+187|Provoque une légère euphorie.
+188|Rend la personne parano.
+189|Fait avancer la pousse de la plante d'un coup, mais réduit sa qualité.
+190|Inverse le sexe de la personne.
+191|Inverse la couleur de peau de la personne.
+192|Il a subi quelques petits dégâts récemment : une fuite de gaz, un court-circuit, un truc comme ça. Mais il a été entièrement rénové et il est comme neuf, prêt pour un nouveau propriétaire !
+193|Ça sent aussi bon que ça en a l'air !
+194|C'est un t-shirt.
+195|Jerrican plein d'essence.
+196|Grande armoire de rangement en métal avec plein d'emplacements.
+197|Grande étagère de rangement à plusieurs niveaux avec plein d'emplacements.
+198|Terreau longue durée qui tient plusieurs plantations avant d'être épuisé.
+199|-
+200|Chargeur pour le pistolet M1911.
+201|Vérifie que tu fournis la bonne qualité de produit à tes dealers pour leurs clients assignés.
+202|Putain, il pleut des cordes
+203|Armoire de rangement moyenne en métal avec un bon nombre d'emplacements.
+204|Étagère de rangement moyenne à plusieurs niveaux avec un bon nombre d'emplacements.
+205|Armoire en métal pour ranger des documents.
+206|Méthamphétamine sous forme liquide. Passe-la au four de labo pour la solidifier.
+207|Antidouleur léger en vente libre.
+208|Lampe minimaliste à accrocher au mur. Sert à rien pour faire pousser des plantes, mais c'est top pour y voir clair.
+209|La plupart des plantes poussent plus vite quand il fait chaud.
+210|Merci bien, mon pote. Va peut-être voir $1. Je pense que ta came va lui plaire
+211|Merci bien. Va peut-être voir $1. Je pense que ta came va lui plaire
+212|Indispensable pour tout futur parrain.
+213|Mes pots assignés doivent avoir une graine choisie, pour que je sache quoi planter dans chacun.
+214|Mon pote Albert peut te dégoter des graines de weed. Je lui ai filé ton numéro.
+215|Nan mec, c'est pas ce que j'ai demandé...
+216|Il me faut $1 ! Je paie $2, ça marche ??
+217|Laisse tomber mec, c'est pas ce que je voulais
+218|T'inquiète, tiens.
+219|Ça va pas le faire, mon gars. Je vais trouver ailleurs
+220|Ça va pas le faire !! Je vais trouver ailleurs, connard
+221|J'aime pas trop cette pluie, frérot
+222|C'est pas ce que j'ai demandé. Le deal est annulé.
+223|C'est pas mon truc, désolé
+224|BON OK ! À quelle heure ????
+225|Oh putain c'est de la bonne, poto, je t'envoie un texto
+226|OK frérot. À quelle heure ?
+227|D'accord. Je te mute dans quelle propriété ?
+228|OK. Je serai $1 pendant les 6 prochaines heures.
+229|Vieille clé qui donne accès aux égouts sous Hyland Point.
+230|Du vieux bois avec des roues clouées dessus. C'est pas classe, mais ça roule.
+231|De l'OG Kush à l'ancienne. Un high équilibré et relaxant, avec de légers effets physiques.
+232|Ooooh, pas mal du tout ! Mon pote $1 pourrait aimer ta came. Va le voir
+233|Composé explosif organique. Ingrédient courant des explosifs militaires.
+234|Un grand classique puissant, aux effets sédatifs et euphoriques intenses.
+235|Une variété puissante et hyper énergisante qui te laisse un buzz bien concentré.
+236|Fournit un environnement stérile pour inoculer des sacs de grains avec des seringues de spores.
+237|Champignon magique psychoactif. Provoque de puissants effets hallucinogènes.
+238|Sacrée journée de pluie, hein ?
+239|Sacrée journée de pluie, non ?
+240|Réduis l'influence du cartel à Downtown jusqu'à \n\n\npour débloquer cette zone
+241|Réduis l'influence des Benzies dans une zone en repoussant leurs embuscades, en faisant capoter leurs deals, en débloquant des clients et en taguant des graffitis.
+242|Réduit l'adhérence de la personne au sol.
+243|Une canette de Cuke rafraîchissante qui te donne un coup de boost. Le paradis en canette.
+244|L'élégance royale à petit prix.
+245|Fait prendre du poids immédiatement.
+246|Choisis la destination du résultat de la station de chimie
+247|Choisis la destination du résultat de la station d'emballage
+248|La chemise préférée des critiques musicaux d'internet.
+249|T-shirt avec un col en forme de V.
+250|Envoie-moi un texto si tu veux qu'on se voie pour acheter des fournitures. En personne, tu peux acheter de plus grosses quantités.
+251|Rend les pas de la personne silencieux.
+252|Lampe de culture LED toute simple. Émet une lumière violette qui fait pousser les plantes plus vite que l'halogène. Doit être posée sur un support suspendu.
+253|Une cartouche de calibre 12.
+254|Une graine de marijuana Granddaddy Purple.
+255|Une graine de marijuana Green Crack.
+256|Une graine de marijuana OG Kush.
+257|Une graine de marijuana Sour Diesel.
+258|Une graine de coca. Donne un plant de coca, qui donne des feuilles de coca, qu'on peut transformer en un autre truc qui commence par coca.
+259|Une feuille de plant de coca. L'ingrédient principal de la cocaïne.
+260|Skate avec des putains de grosses roues pour le tout-terrain. Ralentit pas sur les terrains accidentés.
+261|Donne un peu d'énergie à la personne.
+262|Petite tente de culture avec éclairage et pot intégrés. Les plantes poussent plus vite, mais plus petites.
+263|Petite lampe torche pour éclairer des trucs.
+264|Petite armoire de rangement en métal avec quelques emplacements.
+265|Petite étagère de rangement à plusieurs niveaux avec quelques emplacements.
+266|Petit sachet en plastique pour une petite quantité de produit.
+267|Petite poubelle en plastique où tu peux mettre des objets. Se vide automatiquement quand tu dors.
+268|Tu veux donc me muter à $1 ? J'y vais dès que j'ai fini ma tâche en cours.
+269|Bonnet en tissu doux pour garder ta caboche au chaud.
+270|Montre en or massif pour afficher ta richesse avec goût.
+271|Montre en argent massif pour afficher avec goût ta petite aisance.
+272|Quelques mots gentils de la part de la famille Benzies.
+273|Désolé patron, on m'a assigné aucun pot.
+274|Désolé patron, faut qu'on m'assigne un casier avant que je puisse bosser.
+275|Désolé patron, il me manque ce qu'il faut pour m'occuper de mes pots assignés. Si c'est pas déjà fait, tu peux m'assigner une source de fournitures où j'irai chercher le nécessaire automatiquement.
+276|Désolé patron, aucun de mes pots assignés n'a besoin de quoi que ce soit pour l'instant.
+277|Désolé poto, c'est pas mon délire
+278|Pot en métal spécial qui garde l'humidité. Le terreau sèche moins vite.
+279|Four de labo spécial pour cuire ou sécher des substances.
+280|Bombe de peinture pour taguer des graffitis.
+281|Taguer des graffitis te rapporte de l'XP et réduit l'influence du cartel dans la zone.
+282|Table carrée en métal. Tu peux poser des trucs dessus.
+283|Table carrée en bois. Tu peux poser des trucs dessus.
+284|Le personnel ne bosse pas gratos ! Ils prennent automatiquement leur paye du jour dans leur casier. S'il est vide au début d'un service, ils ne bossent pas.
+285|Lampadaire sur pied. Peut être allumé et éteint.
+286|-
+287|-
+288|-
+289|Seringue de spores de champignons dans un liquide stérile. À injecter dans un sac de grains pour lancer la pousse.
+290|Merci mon gars. Tu devrais aller voir $1, je pense que ta came va lui plaire
+291|Merci. Tu devrais aller voir $1, je pense que ta came va lui plaire
+292|Merci. Tu devrais aller voir $1, il pourra peut-être t'aider à écouler ta came.
+293|Merci frérot. Hé, mon pote $1 pourrait être intéressé par ta came. Tu devrais aller lui parler.
+294|Merci. Hé, mon pote $1 pourrait être intéressé par ta came. Tu devrais aller lui parler.
+295|Merci. Hé, mon pote $1 est dealer et peut t'aider à écouler ta came. Tu devrais aller lui parler.
+296|Ça fera $1 pour le $2. Ça te va ?
+297|Qu'est-ce qui va pas chez toi, putain ?
+298|C'est quoi ton problème, bordel ?
+299|C'était quoi ce bordel ?
+300|Le boulot est fait. L'entrée est dans la falaise, juste sous le côté nord de la maison.
+301|Le summum de la mode fongique.
+302|Ce putain de soleil est trop fort !
+303|Des plantes sont prêtes à être récoltées, mais elles n'ont pas de destination. Chaque pot doit avoir une destination, pour que je sache où mettre la récolte.
+304|C'est de la bonne came. $1 pourrait être intéressé. Tu devrais aller lui parler.
+305|Ça va pas. Le deal est annulé.
+306|C'est pas ce que j'ai demandé ! Le deal est annulé.
+307|Le couvre-chef traditionnel du chef. Parfait pour y planquer un rongeur.
+308|T'as $1 ??? Je te file $2 pour ça. DEAL ?
+309|Un haricot anormalement gros, d'origine mystérieuse.
+310|Station de mélange améliorée, avec insertion automatique des ingrédients et des mélanges plus rapides.
+311|Station d'emballage améliorée, avec un outil d'emballage rotatif. Permet d'emballer les produits bien plus vite.
+312|Une variété qui donne la pêche tout en restant posée, avec de légers effets cérébraux.
+313|Sert à ramasser les déchets ou à mettre le contenu d'une poubelle en sac.
+314|Lampe de culture spectre complet très haut de gamme. Fait pousser les plantes bien plus vite que l'halogène. Doit être posée sur un support suspendu.
+315|Pas mal du tout, frérot. $1 pourrait être intéressé. Tu devrais aller lui parler.
+316|Pas mal du tout. $1 pourrait être intéressé. Tu devrais aller lui parler.
+317|Un gilet qui a l'air bien costaud. Par contre, il arrête pas vraiment les balles.
+318|Panneau en métal à accrocher au mur, sur lequel tu peux écrire.
+319|Étagère murale sur laquelle tu peux poser des objets.
+320|Panneau en bois à accrocher au mur, sur lequel tu peux écrire.
+321|De quoi tu parles ?
+322|C'est quoi ça ? Le deal est annulé !
+323|C'est quoi ce bordel, mec ?
+324|Quoi de neuf frérot, je cherche $1. Je peux payer $2 pour ça.
+325|Une fois activé, remplit de terreau le pot ou la tente de culture d'à côté.
+326|Une fois activé, arrose le pot ou la tente de culture d'à côté.
+327|Une fois activé, arrose les pots autour.
+328|Tant que t'es en trêve avec la famille Benzies, tu peux vendre qu'aux clients de Northtown ou Westville.
+329|T'es qui, toi, putain ?
+330|Poste de travail avec l'interface de blanchiment d'argent. Doit être installé dans un commerce pour fonctionner.
+331|Ouais, c'est pas ce que je cherche, poto
+332|Oui merci !! Hé, mon pote $1 pourrait être intéressé par ta came. Tu devrais aller lui parler.
+333|Yo poto, je peux avoir $1 ? Je paie $2
+334|Tu peux mettre du liquide dans mon casier.
+335|Tu peux renommer les stations, pots, étagères, etc. avec ta tablette de gestion.
+336|Tu peux mettre des filtres sur les emplacements pour indiquer aux employés quels objets peuvent y aller ou non.
+337|Tu peux utiliser un climatiseur pour chauffer ou rafraîchir une zone.
+338|Tu peux utiliser ta tablette de gestion sur chaque pot pour lui assigner une graine.
+339|Tu peux utiliser ta tablette de gestion sur chaque pot pour lui assigner une destination.
+340|T'as un problème ?
+341|T'as de la bonne came ! Tu devrais aller voir $1, je pense que ta came va lui plaire
+342|Il te faut au moins 10 $ en liquide pour commencer à blanchir
+343|Tu me prends pour un con ? Le deal est annulé.
+344|Tes employés (sauf les dealers) consommeront tout produit en sachet que tu mets dans leur inventaire.
+345|-
+346|-
+347|-
+348|-
+349|Récupère le colis au point de dépôt.
+350|Reçu. Je t'envoie un message quand c'est prêt, dans environ $1.
+351|-
+352|Très bien, comme tu voudras. Cette ville appartient aux Benzies, et t'es plus le bienvenu.
+353|Ramène-toi, petite frappe
+354|Tu vas me le payer...
+355|Je vais te défoncer...
+356|Un plaisir de faire affaire avec toi ! Ta nouvelle caisse t'attend dehors.
+357|Bien. Moi c'est Manny. Je suis l'arrangeur du coin. Si tu veux embaucher des employés, c'est à moi qu'il faut parler.
+358|Compris. Je te préviens quand c'est prêt. Ça devrait prendre environ $1
+359|Compris. Tu les veux où ?
+360|Parfait. Ce sera $1 la semaine, ça te va ?
+361|Héhé, Oscar rigolait. Si t'as besoin de matos ou de fournitures spéciales, Oscar a ce qu'il te faut.
+362|Tiens, ça ouvre n'importe quelle porte d'accès ou bouche d'égout. Amuse-toi bien là-dessous, j'imagine...
+363|Hé patron, les Benzies ont essayé de me sauter dessus, mais j'ai fait reculer ces guignols : ils m'ont rien pris.
+364|Salut mon grand, c'est ton oncle préféré, celui qui est en taule ! J'ai demandé à un gars de me faire passer un téléphone planqué dans son cul, comme ça je peux te filer quelques conseils.
+365|Hé, je me suis défendu contre des sbires des Benzies. Aucune came ni aucun liquide perdu.
+366|Hé, le colis est prêt $1
+367|Hé, les Benzies viennent de me braquer : ils sont sortis de nulle part et j'ai pas pu me défendre. Ils ont tout pris, désolé patron...
+368|Pourvu qu'il arrête de pleuvoir bientôt...
+369|-
+370|Je le vois rôder aux docks la nuit de temps en temps. Faut qu'il dégage. Tu fais ça pour moi, et je te bricole tout ce que tu veux.
+371|Je veux bien t'aider, mais je perds mon boulot si le maire l'apprend. Il me faudra $1 pour que ça vaille le risque.
+372|J'attends toujours un paiement de $1. Dépose-le dans ma planque dès que tu peux.
+373|J'ai deux ou trois clés en rab qui traînent, mais t'as vraiment rien à faire là-dessous, sauf si c'est pour le boulot officiel de la ville...
+374|Petit rappel : tu me dois $1. Dépose le montant dans ma planque quand t'es prêt.
+375|Pile ce qu'il nous fallait !
+376|On va lancer un autre plant d'OG Kush. On a la graine, maintenant il nous faut juste un pot, un support suspendu, une lampe de culture et du terreau.
+377|Oh oui, très bien ! $1 pour la chambre, oui ?
+378|Debout là-dedans, mon grand. On dirait que les plantes poussent bien, mais elles seront pas prêtes à récolter avant cet après-midi.
+379|Tu veux donc acheter $1 ? Les paiements se font depuis ton solde en ligne.
+380|Tu veux donc acheter $1 ? Les paiements se font depuis ton solde en ligne.
+381|Tu veux donc acheter le $1 ?
+382|Des petites frappes des Benzies ont essayé de me braquer, mais je les ai repoussées : aucune came ni aucun liquide perdu, patron.
+383|Désolé patron, des sbires des Benzies viennent de me sauter dessus. J'ai fait de mon mieux, mais ils ont réussi à tout prendre...
+384|Désolé, t'as pas assez d'argent pour ce modèle.
+385|Les Benzies viennent d'envoyer des gars sur moi : ils étaient beaucoup plus nombreux et j'avais pas d'arme. Ils ont tout pris, désolé patron...
+386|Ces putains de Benzies viennent d'envoyer des gars sur moi : je les ai fait reculer, mais ils ont réussi à piquer des trucs. Désolé patron.
+387|La fête continue !
+388|Les $1 débarquent en ville...
+389|Le $1 est arrivé.
+390|Les $1 sont arrivés.
+391|Le $1 débarque en ville...
+392|C'est un rendez-vous à ne pas manquer. T'as 24 heures pour venir.
+393|C'est la ville des Benzies, ici !
+394|Thomas et ses derniers sbires se sont retranchés dans le manoir de Hyland. C'est une vieille baraque bien fortifiée, donc les attaquer de front, c'est du suicide. Heureusement, il y a peut-être un autre moyen...
+395|Ces enfoirés de Benzies viennent d'essayer de me braquer : je les ai repoussés, mais j'ai perdu des trucs, désolé patron.
+396|On va se faire assez de fric pour rembourser ces gars, et après on pourra se concentrer sur un vrai business.
+397|Bienvenue à l'entrepôt : tout ce qu'il te faut pour ta carrière de criminel se trouve ici.
+398|Quand t'es prêt, dépose $1 dans ma planque : ta dette n'est toujours pas réglée.
+399|-
+400|-
+401|Je m'en occupe. Ça devrait être prêt dans environ $1
+402|Ouaiiis, plus ou moins. La plupart sont sûrement pas complètement pas illégales… pourquoi tu demandes, au fait ?
+403|T'as pas livré à temps. On divise ta paye par deux. T'as 24 heures pour nous apporter la came, sinon notre accord est terminé.
+404|Tu dois du fric à des gars pas commodes, et t'as que quelques jours avant qu'ils te retrouvent. Heureusement pour toi, j'ai un peu d'expérience dans le domaine.
+405|T'as déjà du matos installé dans le camping-car. Va à la quincaillerie et prends le reste des fournitures pour ta première culture.
+406|T'as tout ce qu'il faut pour faire tourner un vrai business maintenant, alors je te laisse gérer. Bonne chance, mon grand.
+407|De rien, l'ami. Si t'as besoin de matos ou de fournitures spéciales, Oscar a ce qu'il te faut.
+408|Bonsoir, alors, ça s'est passé comment en ville ?
+409|Non, ça l'est pas. En fait, le vieux Nelson nous doit déjà un sacré paquet de thunes...
+410|Récupère la planque d'Oncle Nelson près du skatepark

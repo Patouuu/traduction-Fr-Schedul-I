@@ -1,0 +1,409 @@
+Required file 'Game.json' is missing. Save file cannot be loaded.
+Schedule I was unable to verify file write access; this might result in errors when saving. This is usually due to Windows blocking file writing permissions.\n\nIf saving still seems to be working fine, you can ignore this.
+This is a beta version of the game - save files may get corrupted. \nDon't load any saves that are important to you UNLESS you have a backup copy.\n\nYou can use the 'export' buttons above to create a backup copy of your save.
+Warning: This will overwrite the current save in slot 2 (Organisation Name)
+What do you want to see in the next major Schedule I update?
+Aight, you got a deal. 
+Come back when you're serious!
+Deal, good doin' business.
+Deposit some cash at an ATM.
+Fine, but you're raking me over here.
+Fulfill your ongoing obligation to the Benzies Cartel.
+Get out of here.
+Get over here you cheapskate!
+Hey, it’s Ray. If you’re looking to purchase any properties or businesses in town - I’m your guy. Come down to Ray’s Realty (just south of town hall) to see our available listings.  
+How does <AMOUNT> sound?
+I can do <AMOUNT>. We got a deal?
+I'm gonna beat your ass!
+If enabled, the product mixing algorithm \nwill be randomized using this save file's seed. \nThis will not affect your existing mixes.
+It is 4AM - go to sleep to progress to tomorrow
+Jerry, Geraldine (Construction site)
+Learn how to grow magic mushrooms.
+Let's call it <AMOUNT>. Deal?
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+No can do, buddy.
+Okay - you caught me in a generous mood.
+Relevant inputs are displayed in the bottom-left corner.
+Select amount to bet, then press 'ready'
+Son of a bitch!
+Sunflower.Misc.ModularSwitch, Assembly-CSharp
+Sunflower.Money.ATM, Assembly-CSharp
+Sunflower.UI.ATM.ATMInterface, Assembly-CSharp
+Sunflower.UI.NewMixScreen, Assembly-CSharp
+Thank you, come again!
+Thanks for choosing Handy Hanks!
+Thanks for shopping at Handy Hanks!
+Thanks for your purchase!
+That ain't gonna work for me buddy.
+That's a deal. Thanks partner.
+This is a shop.
+This is the vehicle you last drove. \nMust be within 20 meters.
+Yeah I can do that.
+Yeah alright. I suppose I can do that.
+Yeah, alright. You drive a hard bargain, buddy.
+You've got a deal.
+You've received a message from someone offering you a 'deal'. Suspicious, but worth investigating. 
+You've severely weakened the Benzies, but they'll continue to pester you until they're defeated. Time to take out the trash.
+Sunflower.UI.VehicleModMenu, Assembly-CSharp
+The compass at the top of your screen will show the location of all your tracked quests.
+This mix is already known!\nUse mixing station to create this mix.
+You've unlocked Chelsey as a customer. She will now start sending you deal offers.
+Hey dumbass, maybe don't leave your stuff lying around!
+Makes the user hungry.
+Makes the user unbearably smelly.
+Thanks for the free stuff, \nbozo
+Weakens the effects of gravity on the user.
+Your donation \nis much appreciated!
+<Employee> will draw their daily wage from this briefcase.
+After consumption, the user is only able to run.
+After consumption, the user will become a ginger.
+Aged Tennessee whiskey of the finest quality.
+Agreed. I'll be <LOCATION> for the next 6 hours.
+Alright dude. What time?
+Another day of rain...
+Antique lamp that can be placed on walls. Can't be used to grow plants, but it's great for seeing stuff.
+Antiseptic mouthwash for minty fresh breath.
+Any required materials will be automatically retrieved from here
+Ay bro you got <PRODUCT>? I'll pay <PRICE> for it
+Ayo dawg, if you got <PRODUCT> I'll pay <PRICE> for it. Deal?
+Baby Blue methamphetamine variant in liquid form. Use a lab oven to bake it into solid form.
+Bag of sterilized grain with an injection port. Inject with mushroom spores to begin the cultivation process.
+Bar of solid gold. Extremely heavy and valuable.
+Basic plant trimmers. Essential for harvesting plants.
+Big bag of smelly stuff that mushrooms love to grow in.
+Big fancy conference table. You can place stuff on it. 
+Big jug of ethically sourced horse semen.
+Big metal dumpster you can place items in. Automatically empties whenever you sleep.
+Big metal locker. Can be assigned to employees or used for general storage.
+Big metal safe to store all your fancy stuff in.
+Big ol' cast-iron skillet. Great for cooking and for beating the shit out of people (but not at the same time).
+Big ol' heavy-duty stompers.
+Biker Crank methamphetamine variant in liquid form. Use a lab oven to bake it into solid form.
+Black rubber floor mat measuring 1 by 1 tiles.
+Black rubber floor mat measuring 2 by 2 tiles.
+Black rubber floor mat measuring 4 by 4 tiles.
+Blazer, sports jacket, suit jacket - who knows the difference?
+Botanists can be assigned:\n- Pots\n- Drying racks\n- Mushroom beds\n- Mushroom spawn stations
+Botanists will grab any required items (soil, seeds, additives, etc) from this object.
+Button-up shirt with permanently rolled sleeves.
+Calling off the agreement with the Benzies is irreversible. \n\nThey will immediately become hostile towards you.
+Cap that somebody drove over.
+Causes a cloud of fog to form around the user.
+Causes balding in the user.
+Causes the user to explode shortly after consumption.
+Causes the user to fart and shit uncontrollably.
+Causes the user's eyes to emit light.
+Causes total organ failure shortly after consumption.
+Causes unpredictable movement and slight visual impairment in the user.
+Ceramic toilet for disposing of waste matter.
+Cheap-ass revolver, probably made by communists in the 70s. Needs to be manually cocked before each shot.
+Cheers dog. My friend <NAME> might like your stuff. Go check them out
+Cheers. My friend <NAME> is a dealer and might be able to help you move your stuff. You should go speak to them.
+Cheers. My friend <NAME> might like your stuff. Go check them out
+Chemists can be assigned:\n- Chemistry stations\n- Lab ovens\n- Cauldrons\n- Mixing stations
+Classic double-kick popsicle skateboard. Use it to get around faster than on foot.
+Clean off cartel graffiti to reduce the Benzies' influence.
+Clear glass jar for keeping various substances in. Holds more product than a baggie.
+Come down to the office if you'd like to discuss more.
+Come on dog, what the hell is this?
+Come on man, I really need something
+Come on, I really need something
+Common ingredient used in a chemistry station.
+Compressed brick of product. Holds far more than a jar.
+Considerably increases the size of the user's head and neck.
+Consumption results in an instant seizure.
+Consumption results in the user's eyes turning blue.
+Contains rounds for the revolver.
+Cozy single bed to slumber in.
+Cruiser skateboard designed for high-speed, straight-line motion. Not particularly agile.
+Damages the user's liver and induces vomiting.
+Damn dog that's pretty good, I'll message you
+Damn, that's some good shit. You'll hear from me soon
+Dealers keep getting robbed? Give them a weapon to defend themselves with.
+Do I know you?
+Don't leave items attended for too long in dead drops, otherwise they might be stolen...
+Each time you rank up, you can purchase another Spray Paint can at a gas station.
+Eh, I don't think so loco
+Electric plant trimmers. Simply click and drag to harvest.
+Electrifies the user, causing arcs of electricity to be emitted, zapping anyone nearby.
+Enum(Depth Bias, 0, View Bias, 1)
+Everything's better in gold.
+Ew. Get out of here!
+Extra long-lasting soil that survives even more plantings before expiring.
+Fancy French champagne in a gold-plated bottle.
+Fancy hand-woven fabric pot that keeps roots ventilated. Boosts plant growth speed, but also increases moisture drain.
+Finally some good stuff! Maybe go talk to <NAME>. I think they'd like your product
+Flat disk with two small arms used to indicate the time.
+Flats, typically worn by women, but men can wear them too.
+Focuses the user's mind.
+Full-size retro jukebox. Can play a variety of groovy songs.
+Fun day at the beach for everyone.
+Get away from me!
+Get out of here...
+Glass methamphetamine variant in liquid form. Use a lab oven to bake it into solid form.
+Got it. I'll be <LOCATION> for the next 6 hours.
+Gotta get out of this rain...
+Grain bag that has been inoculated with a spore syringe. Ready to be combined with mushroom substrate in a mushroom bed.
+HEY! I really need some of your stuff right now... you got anything?!
+Hand-woven Persian rug. It really ties the room together.
+Handlers can be assigned:\n- Packaging stations\n- Brick presses
+Handlers will attempt to move items from each \n'source' object to it's corresponding 'destination'.
+Hello, I liked that sample you gave me. Can I get <PRODUCT>? I can pay <PRICE>
+Hello, I'm after <PRODUCT>. I can pay <PRICE> for it.
+Hey - ready to take a gander?
+Hey - ready to take a peek at the supplies?
+Hey bro! I really need some of your stuff right now... you got anything?
+Hey dog, I need <PRODUCT>. I'll pay <PRICE>. Deal?
+Hey man! I'm really in need right now. Please tell me you've got something I can buy..?
+Hey, I need <PRODUCT>. I'll pay <PRICE>. Deal?
+Hey, buddy - got an exciting opportunity for you. The lovely Hyland Manor is up for sale! 
+Hey, can I get <PRODUCT>? I'll pay <PRICE>
+Hey, have you got <PRODUCT>? I'll pay <PRICE> for it
+Hey, if you got <PRODUCT> I'll pay <PRICE> for it. Deal?
+Hey, my friend recommended you. Can I get <PRODUCT>? I'll pay <PRICE>.
+Hey, my friend said you were selling some good stuff. Could I get <PRODUCT>? I'll pay <PRICE> for it.
+Hey, that sample was some good stuff. Could I get <PRODUCT>? I'll pay <PRICE> for it.
+Hey, you gave me a sample earlier. Very nice stuff. Can I get <PRODUCT>? I'll pay <PRICE>.
+Hi. My friend said you were selling. Could I get <PRODUCT>? I can pay <PRICE>
+High-quality pseudoephedrine in tablet form. A common precursor for meth.
+How do I assign a supplies source?
+How do I assign pots?
+How do I assign your locker?
+How do I select a seed for each pot?
+How do I specify the destination for each pot?
+Huge metal storage closet with loads of item slots.
+I HATE the rain!
+I guess that's fine bro. When?
+I kinda like the rain...
+I'm after <PRODUCT>. I can pay <PRICE> for it Deal??
+I'm now doing deliveries. Place an order through the deliveries app and I'll get it to your door as quick as I can.
+Imbues a bioluminescence on the user.
+Improvised yet powerful explosive device.
+Increases the size of the user's head.
+Increases the users energy.
+Induces a slight calmness in the user.
+Induces hallucinations and unpredictable behaviour in the user.
+Induces heavy sleepiness in the user.
+Induces mild euphoric in the user.
+Induces paranoia in the user.
+Instantly advances the plant's growth, but reduces its quality.
+Inverts the user's gender.
+Inverts the user's skin color.
+It recently suffered some minor damage - a gas leak, or electrical fault, or something like that. But it's undergone a full renovation and is in pristine condition ready for a new owner! 
+It smells as good as it looks!
+It's a T-shirt.
+Jerry can full of gasoline.
+Large metal storage closet with lots of item slots.
+Large multi-tier storage rack with lots of item slots.
+Long-lasting soil that survives multiple plantings before expiring.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean ornare gravida felis, sit amet suscipit velit malesuada ut. Mauris scelerisque malesuada velit, rhoncus maximus lacus tempor molestie.
+Magazine for the M1911 handgun.
+Make sure you are providing the right quality product to your dealers for their assigned customers.
+Man, it's rainy as hell
+Medium metal storage closet with a decent number of item slots.
+Medium multi-tier storage rack with a decent number of item slots.
+Metal cabinet for storing documents in.
+Methamphetamine in liquid form. Use a lab oven to bake it into solid form.
+Mild over-the-counter painkiller.
+Minimalist lamp that can be placed on walls. Can't be used to grow plants, but it's great for seeing stuff.
+Most plants will grow faster in warm temperatures.
+Much appreciated mulatto. Maybe go talk to <NAME>. I think they'd like your product
+Much appreciated. Maybe go talk to <NAME>. I think they'd like your product
+Must-have for an aspiring kingpin.
+My assigned pots must have a selected seed so I know what to plant in each pot.
+My friend Albert can hook you up with weed seeds. I've passed your number on to him.
+Nah man this Isn't what I asked for...
+Need me <PRODUCT>! I'll pay <PRICE> yeah??
+Nevermind man, this isnt what I wanted
+No worries, here you are.
+Not gonna happen brody. I'll get it somewhere else
+Not gonna happen!! I'll get it somewhere else bitch
+Not loving this rain, bro
+Not what I asked for. The deal is off.
+Not what I like, sorry
+OK FINE! What time????
+Oh shit that's good stuff homie, I'll text you
+Ok bro. What time?
+Okay - which property should I transfer to?
+Okay. I'll be <LOCATION> for the next 6 hours.
+Old key used to access the sewers under Hyland Point.
+Old wood with some wheels nailed to it. Not fancy, but it rolls.
+Old-school OG Kush. Offers a balanced, relaxing high with subtle physical effects.
+Oooh very nice! My friend <NAME> might like your stuff. Go check them out
+Organic explosive compound. Common ingredient in military-grade explosives.
+Potent classic with intense sedating and euphoric effects.
+Potent, highly energizing strain that leaves you with a focused buzz.
+Provides a sterile environment to inoculate grain bags with spore syringes.
+Psychoactive magic mushroom. Induces strong hallucinogenic effects.
+Rainy one, ain't it?
+Rainy one, isn't it?
+Reduce cartel influence in Downtown to \n\n\nto unlock this region
+Reduce the Benzies' influence in a region by defeating ambushes, interrupting their deals, unlocking customers, and spraying graffiti. 
+Reduces the user's ability to maintain traction on the ground.
+Refreshing can of Cuke that leaves you feeling energized. It's heaven in a can.
+Regal elegance on a budget.
+Results in immediate weight gain.
+Select destination for chemistry station output
+Select destination for packaging station output
+Shirt of choice for internet music critics.
+Shirt with a V-shaped neck.
+Shoot me a text if you wanna meet up to buy supplies. You can purchase larger quantities in-person.
+Silences the users foot steps.
+Simple LED grow light. Emits a purple light that stimulates plant growth faster than halogen. Must be placed on a suspension rack.
+Single 12-gauge shotgun shell.
+Single Granddaddy Purple marijuana seed.
+Single Green Crack marijuana seed.
+Single OG Kush marijuana seed.
+Single Sour Diesel marijuana seed.
+Single coca seed. Grows into a coca plant, which provides coca leaves, which can be turned into something else starting with coca.
+Single leaf from a coca plant. The main ingredient in cocaine.
+Skateboard with big-ass wheels for off-road travel. Doesn't slow down when rolling over rough terrain.
+Slightly energizes the user.
+Small grow tent with a built-in light and pot. Plants grow faster but smaller.
+Small handheld flashlight for illuminating stuff.
+Small metal storage closet with a handful of item slots.
+Small multi-tier storage rack with a handful of item slots.
+Small plastic baggie for holding a small amount of product.
+Small plastic trash can that you can place items in. Automatically empties whenever you sleep.
+So you'd like to reassign me to <LOCATION>? I'll go there as soon as I finish my current task.
+Soft fabric headwear to keep your noggin warm.
+Solid gold wristwatch to tastefully display your wealth.
+Solid silver wristwatch to tastefully display your mild affluence.
+Some kind words from the Benzies family.
+Sorry boss, I haven't been assigned to any pots.
+Sorry boss, I need to be assigned a locker before I can get to work.
+Sorry boss, I'm missing the items required to perform any tasks on my assigned pots. If you haven't already, you can assign a supplies source where I'll automatically grab required items from.
+Sorry boss, none of my assigned pots need any work at the moment.
+Sorry homie, not my taste
+Special metal pot that preserves moisture. Soil loses moisture more slowly.
+Special-purpose laboratory oven for cooking or drying out substances.
+Spray paint for drawing graffiti.
+Spraying graffiti will give you XP and reduce cartel influence in that region.
+Square metal table. You can place stuff on it.
+Square wooden table. You can place stuff on it.
+Staff don't work for free! They will automatically draw their daily wage from their locker. If it's empty at the start of a new shift, they won't work.
+Standing floor lamp. Can be switched on and off.
+Sunflower.ObjectScripts.Bed, Assembly-CSharp
+Sunflower.UI.LaunderingInterface, Assembly-CSharp
+Sunflower.UI.Phone.Messages.MessagesApp, Assembly-CSharp
+Syringe containing mushroom spores suspended in sterile liquid. Must be injected into a grain bag to begin growing.
+Thank you my dude. You should go talk to <NAME> - I think they'll like your stuff
+Thank you. You should go talk to <NAME> - I think they'll like your stuff
+Thank you. You should go talk to <NAME> - they might be able to help you move your stuff.
+Thanks bro. Hey my friend <NAME> might be interested in your stuff. You should go talk to them.
+Thanks. Hey my friend <NAME> might be interested in your stuff. You should go talk to them.
+Thanks. Hey, my friend <NAME> is a dealer and can help you move your product. You should go speak to them.
+That'll be <PRICE> for the <NAME>. Sound good?
+The fuck is wrong with you?
+The hell is your problem?
+The hell was that?
+The job is done. The entry point is on the cliff face directly below the north side of the house.
+The peak of fungal fashion.
+The sun is too damn bright!
+There are plants ready for harvest, but they're missing a destination. Each pot must have a selected destination so I know where to move the harvested product.
+This is good shit. <NAME> might be interested. You should go talk to them.
+This isn't right. The deal is off.
+This isn't what I asked for! The deal is off.
+Traditional headwear for a chef. Perfect for concealing a rodent in.
+U got <PRODUCT>??? I'll pay <PRICE> for it. DEAL?
+Unusually large bean of mysterious origin.
+Upgraded mixing station with automatic ingredient insertion and faster mix times.
+Upgraded packaging station with a rotary packing tool. Allows for much faster packing of products.
+Uplifting yet easy-going strain with mild cerebral effects.
+Used to gather up trash, or to bag the contents of a trash can.
+Very fancy full-spectrum grow light. Stimulates plant growth much faster than halogen. Must be placed on a suspension rack.
+Very nice bro. <NAME> might be interested. You should go talk to them.
+Very nice. <NAME> might be interested. You should go talk to them.
+Very tough-looking vest. It doesn't actually block bullets, though.
+Wall-mounted metal sign that you can write on.
+Wall-mounted shelf that you can place items on.
+Wall-mounted wooden sign that you can write on.
+What are you talking about?
+What is this? The deal is off!
+What the hell man?
+Whats up bro, I'm after <PRODUCT>. I can pay <PRICE> for it.
+When activated, fills the adjacent pot or grow tent with soil.
+When activated, waters the adjacent pot or grow tent.
+When activated, waters the surrounding pots.
+While you're truced with the Benzies family, you can only sell to customers in Northtown or Westville.
+Who the hell are you?
+Workstation that contains the interface for laundering money. Must be placed at a business to work.
+Yeah, not what I'm after homie
+Yes thank you!!. Hey my friend <NAME> might be interested in your stuff. You should go talk to them.
+Yo homie, can I get <PRODUCT>? I'll pay <PRICE>
+You can place cash in my locker.
+You can rename stations, pots, storage racks, etc, using your management clipboard.
+You can set filters on item slots to tell employees which items can or can't go in a particular slot.
+You can use an AC unit to warm or cool an area.
+You can use your management clipboard on each pot to assign a seed to it.
+You can use your management clipboard on each pot to assign its destination.
+You got a problem?
+You got some good stuff! You should go talk to <NAME> - I think they'll like your stuff
+You need at least $10 in cash to begin laundering
+You think I'm stupid? Deal is off.
+Your employees (excluding dealers) will consume any bagged product that you place in their inventory.
+[LightningImpact] [System] Initialize Particle
+[WeatherLightningClouds] [System] Initialize Particle
+[WeatherLightningClouds] [System] Update Particle
+Albedo(RGB), Smoothness(A)
+Collect the dead drop.
+Copy. I'll message you when it's ready in about <TIME>.
+Enum(Off,0, MetallicGloss,1, Packed,2)
+Fine, have it your way. This town belongs to the Benzies, and you're no longer welcome. 
+Get over here, punk
+Gonna make you pay...
+Gonna mess you up...
+Good doing business with ya! Your new ride is waiting outside.
+Good. I’m Manny. I’m the local fixer. You looking to hire workers, you talk to me.
+Got it. I'll let you know when it's ready. Should be about <TIME>
+Got it. Where do you want them?
+Great. It'll be <PRICE> for the week, ok?
+Hehe Oscar was just joking. If you need special equipment or supplies, Oscar has what you need.
+Here you are - that'll work on any access door or manhole. Have fun down there, I guess...
+Hey boss, the Benzies tried to jump me but I backed those chumps down - they didn't get a thing from me.
+Hey there buddy, it's your favourite incarcerated Uncle! I had my boy sneak a phone in here up his ass for me, so I can give you some advice.
+Hey, I defended myself against some Benzies goons. No product or cash lost.
+Hey, that drop is ready <LOCATION>
+Hey, the Benzies just robbed me - they came outta nowhere and I wasn't able to defend myself. They got everything, sorry boss...
+Hopefully it stops raining soon...
+Hue, Saturation, Lightness Variation
+I see him skulking around the docks at night every now and then. He needs to go. You do that for me, and I'll wire up anything you need.
+I wanna help you, but I'll be out of a job if the mayor finds out. I'll need <PRICE> for it to be worth the risk.
+I'm still currently waiting on a payment of <DEBT>. Please deposit it into my stash box when you've got a chance.
+I've got a couple spare keys lying around, but you really shouldn't be down there unless you're on official city business...
+Just reminding you that you owe me <DEBT>. Please deposit the amount into my stash box when you're ready.
+Just what we needed!
+Let's set up another OG Kush plant. We've got the seed, now we just need a pot, suspension rack, grow light, and some soil.
+Oh yes very good! <PRICE> for room, yes?
+Rise and shine, buddy. Looks like those plants are coming along nicely, though they won't be ready for harvest until later today.
+So you'd like to purchase <BUSINESS>? Payments are made from your online balance.
+So you'd like to purchase <PROPERTY>? Payments are made from your online balance.
+So you'd like to purchase the <VEHICLE>?
+Some Benzies punks tried to rob me but I managed to fight them off - no product or cash lost, boss.
+Sorry boss, some Benzies goons just jumped me. I tried my best but they managed to take everything...
+Sorry, you don't have enough money for that model.
+The Benzies just sent some guys after me - I was outnumbered pretty badly and didn't have any weapons. They got everything, sorry boss...
+The damn Benzies just sent some guys after me - I backed them off but they managed to swipe some stuff. Sorry boss.
+The party lives on!
+The {GroupName} are coming to town...
+The {GroupName} has arrived.
+The {GroupName} have arrived.
+The {GroupName} is coming to town...
+This is not a meeting you want to miss. You've got 24 hours to get here. 
+This is the Benzies' town!
+Thomas and the last of his goons are holed up in Hyland Manor. It's a well-fortified old place, so attacking them head on is a death wish. Luckily, there might be another way...
+Those bitchass Benzies just tried to rob me - I fought them off but lost some stuff, sorry boss.
+We'll make enough money to pay those guys off, and then we can focus on getting some real operations started. 
+Welcome to the warehouse, everything you'll need in your criminal career can be found here.
+When you're ready please deposit <DEBT> into my stash box - your debt is still unpaid.
+White Oiled Timber Herringbone 1146 x 1188 mm normal
+White Oiled Timber Herringbone 1146 x 1188 mm texture
+Working on it. Should be ready in around <TIME>
+Yeahhhh, more or less. Most of them are probably not completely non-illegal… what’re you askin' for anywho?
+You have failed to deliver on time. We're halving your payment. You've got 24 hours to get the product to us, otherwise our agreement is over.
+You owe some cash to some mean fellas, and you've only got a few days before they catch up to ya. Lucky for you, I've got some experience in this field. 
+You've already got some equipment set up in the RV. Head over to the hardware store and grab the rest of the supplies for your first grow.
+You've got everything you need to run a proper business now, so I'll leave you to it. Good luck buddy.
+You’re welcome friend. If you need special equipment or supplies, Oscar has what you need.
+Evenin', how'd you get on in town?
+No it ain't. In fact, ol' Nellie already owes us some serious cash...
