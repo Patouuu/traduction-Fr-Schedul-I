@@ -27,6 +27,11 @@ OutputBaseFilename=ScheduleI_FR_by_Patouuu_Setup
 Compression=lzma2/max
 SolidCompression=yes
 WizardStyle=modern
+DisableWelcomePage=no
+DisableFinishedPage=no
+WizardImageFile=images\wizard_164.bmp,images\wizard_410.bmp
+WizardSmallImageFile=images\small_55.bmp,images\small_138.bmp
+WizardImageStretch=yes
 UninstallDisplayName={#MyAppName} (by Patouuu)
 
 [Languages]
@@ -43,7 +48,7 @@ fr.FinishedLabel=La traduction FR by Patouuu est installée.%n%nLe premier lance
 Source: "ScheduleI_FR_by_Patouuu\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Run]
-Filename: "steam://rungameid/{#SteamAppId}"; Description: "Lancer Schedule I maintenant"; Flags: shellexec postinstall nowait skipifsilent; Check: IsFullGame
+Filename: "steam://rungameid/{code:RunAppId}"; Description: "Lancer Schedule I maintenant"; Flags: shellexec postinstall nowait skipifsilent; Check: KnownGame
 
 [UninstallDelete]
 Type: filesandordirs; Name: "{app}\MelonLoader"
@@ -51,19 +56,23 @@ Type: filesandordirs; Name: "{app}\AutoTranslator"
 
 [Code]
 const
-  GameFolder = 'Schedule I';
+  FullAppId = '3164500';   { Schedule I (jeu complet) }
+  DemoAppId = '3205720';   { Schedule I: Free Sample (démo) }
 
-{ Jeu complet ("Schedule I.exe") ou démo Free Sample : tout dossier qui contient
-  un exe "Schedule I*.exe" avec son dossier "_Data" à côté. }
+var
+  FullDir, DemoDir: String;
+  Scanned: Boolean;
+
+{ Un dossier de jeu Unity : un .exe avec son dossier "<nom>_Data" à côté
+  (marche pour le jeu complet comme pour la démo, quel que soit le nom de l'exe). }
 function IsGameDir(const Dir: String): Boolean;
 var
   FR: TFindRec;
   Base: String;
 begin
   Result := False;
-  if Dir = '' then Exit;
-  if FileExists(AddBackslash(Dir) + '{#GameExe}') then begin Result := True; Exit; end;
-  if FindFirst(AddBackslash(Dir) + 'Schedule I*.exe', FR) then
+  if (Dir = '') or (not DirExists(Dir)) then Exit;
+  if FindFirst(AddBackslash(Dir) + '*.exe', FR) then
   try
     repeat
       Base := Copy(FR.Name, 1, Length(FR.Name) - 4);
@@ -74,25 +83,7 @@ begin
   end;
 end;
 
-{ Cherche dans un dossier steamapps\common : d'abord "Schedule I", puis tout "Schedule I*" (démo). }
-function FindInCommon(const Common: String; var Dir: String): Boolean;
-var
-  FR: TFindRec;
-begin
-  Result := False;
-  if IsGameDir(Common + GameFolder) then begin Dir := Common + GameFolder; Result := True; Exit; end;
-  if FindFirst(Common + 'Schedule I*', FR) then
-  try
-    repeat
-      if ((FR.Attributes and FILE_ATTRIBUTE_DIRECTORY) <> 0) and IsGameDir(Common + FR.Name) then
-      begin Dir := Common + FR.Name; Result := True; Exit; end;
-    until not FindNext(FR);
-  finally
-    FindClose(FR);
-  end;
-end;
-
-{ Renvoie la valeur entre guillemets d'une ligne VDF du type  "path"  "D:\\SteamLibrary" }
+{ Valeur entre guillemets d'une ligne VDF/ACF :  "clé"  "valeur" }
 function VdfValue(Line: String): String;
 var
   i, q: Integer;
@@ -109,49 +100,102 @@ begin
   StringChangeEx(Result, '\\', '\', True);
 end;
 
-function FromUninstallKey(var Dir: String): Boolean;
+function FromUninstallKey(const AppId: String): String;
 var
-  Key: String;
+  Key, Dir: String;
 begin
-  Key := 'SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App {#SteamAppId}';
-  Result := RegQueryStringValue(HKLM32, Key, 'InstallLocation', Dir) and IsGameDir(Dir);
-  if (not Result) and IsWin64 then
-    Result := RegQueryStringValue(HKLM64, Key, 'InstallLocation', Dir) and IsGameDir(Dir);
+  Result := '';
+  Key := 'SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App ' + AppId;
+  if RegQueryStringValue(HKLM32, Key, 'InstallLocation', Dir) and IsGameDir(Dir) then
+    Result := Dir
+  else if IsWin64 and RegQueryStringValue(HKLM64, Key, 'InstallLocation', Dir) and IsGameDir(Dir) then
+    Result := Dir;
 end;
 
-function FromSteamLibraries(var Dir: String): Boolean;
+{ Lit steamapps\appmanifest_<AppId>.acf d'une bibliothèque et renvoie le dossier du jeu. }
+function FromManifest(const Lib, AppId: String): String;
 var
-  SteamPath, Cand: String;
   Lines: TArrayOfString;
   i: Integer;
+  Dir: String;
 begin
-  Result := False;
+  Result := '';
+  if LoadStringsFromFile(AddBackslash(Lib) + 'steamapps\appmanifest_' + AppId + '.acf', Lines) then
+    for i := 0 to GetArrayLength(Lines) - 1 do
+      if Pos('"installdir"', Lines[i]) > 0 then
+      begin
+        Dir := AddBackslash(Lib) + 'steamapps\common\' + VdfValue(Lines[i]);
+        if IsGameDir(Dir) then Result := Dir;
+        Exit;
+      end;
+end;
+
+procedure ScanSteam;
+var
+  SteamPath, Lib: String;
+  Lines: TArrayOfString;
+  Libs: array of String;
+  i, n: Integer;
+begin
+  if Scanned then Exit;
+  Scanned := True;
+  FullDir := FromUninstallKey(FullAppId);
+  DemoDir := FromUninstallKey(DemoAppId);
+  if (FullDir <> '') and (DemoDir <> '') then Exit;
+
   if not RegQueryStringValue(HKCU, 'Software\Valve\Steam', 'SteamPath', SteamPath) then
     if not RegQueryStringValue(HKLM32, 'SOFTWARE\Valve\Steam', 'InstallPath', SteamPath) then
       Exit;
   StringChangeEx(SteamPath, '/', '\', True);
 
-  if FindInCommon(AddBackslash(SteamPath) + 'steamapps\common\', Dir) then begin Result := True; Exit; end;
-
+  n := 1;
+  SetArrayLength(Libs, 1);
+  Libs[0] := SteamPath;
   if LoadStringsFromFile(AddBackslash(SteamPath) + 'steamapps\libraryfolders.vdf', Lines) then
     for i := 0 to GetArrayLength(Lines) - 1 do
       if Pos('"path"', Lines[i]) > 0 then
       begin
-        Cand := AddBackslash(VdfValue(Lines[i])) + 'steamapps\common\';
-        if FindInCommon(Cand, Dir) then begin Result := True; Exit; end;
+        n := n + 1;
+        SetArrayLength(Libs, n);
+        Libs[n - 1] := VdfValue(Lines[i]);
       end;
+
+  for i := 0 to n - 1 do
+  begin
+    Lib := Libs[i];
+    if FullDir = '' then FullDir := FromManifest(Lib, FullAppId);
+    if DemoDir = '' then DemoDir := FromManifest(Lib, DemoAppId);
+    { secours : dossiers aux noms habituels }
+    if (FullDir = '') and IsGameDir(AddBackslash(Lib) + 'steamapps\common\Schedule I') then
+      FullDir := AddBackslash(Lib) + 'steamapps\common\Schedule I';
+    if (DemoDir = '') and IsGameDir(AddBackslash(Lib) + 'steamapps\common\Schedule I Free Sample') then
+      DemoDir := AddBackslash(Lib) + 'steamapps\common\Schedule I Free Sample';
+  end;
 end;
 
 function GetGameDir(Param: String): String;
 begin
-  if FromUninstallKey(Result) then Exit;
-  if FromSteamLibraries(Result) then Exit;
-  Result := ExpandConstant('{autopf32}') + '\Steam\steamapps\common\' + GameFolder;
+  ScanSteam;
+  if FullDir <> '' then Result := FullDir
+  else if DemoDir <> '' then Result := DemoDir
+  else Result := ExpandConstant('{autopf32}') + '\Steam\steamapps\common\Schedule I';
 end;
 
-function IsFullGame: Boolean;
+function SameDir(const A, B: String): Boolean;
 begin
-  Result := FileExists(ExpandConstant('{app}\{#GameExe}'));
+  Result := (A <> '') and (CompareText(RemoveBackslashUnlessRoot(A), RemoveBackslashUnlessRoot(B)) = 0);
+end;
+
+{ Pour le bouton "Lancer le jeu" : lance la bonne version (complet ou démo). }
+function KnownGame: Boolean;
+begin
+  ScanSteam;
+  Result := SameDir(ExpandConstant('{app}'), FullDir) or SameDir(ExpandConstant('{app}'), DemoDir);
+end;
+
+function RunAppId(Param: String): String;
+begin
+  if SameDir(ExpandConstant('{app}'), DemoDir) then Result := DemoAppId else Result := FullAppId;
 end;
 
 function NextButtonClick(CurPageID: Integer): Boolean;
@@ -159,6 +203,6 @@ begin
   Result := True;
   if (CurPageID = wpSelectDir) and (not IsGameDir(WizardDirValue)) then
     Result := MsgBox('Schedule I est introuvable dans ce dossier.' + #13#10 +
-      'Ce n''est probablement pas le dossier du jeu.' + #13#10#13#10 +
+      'Ce n''est probablement pas le dossier du jeu (complet ou Free Sample).' + #13#10#13#10 +
       'Installer quand même ?', mbConfirmation, MB_YESNO) = IDYES;
 end;
