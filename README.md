@@ -67,5 +67,4 @@ Ensuite, lance Schedule I depuis Steam comme d'habitude.
 - **Traduction FR : Patouuu**
 - [MelonLoader](https://github.com/LavaGang/MelonLoader), le chargeur de mods (licence Apache 2.0)
 - [XUnity.AutoTranslator](https://github.com/bbepis/XUnity.AutoTranslator) pour l'affichage de la traduction (licence MIT)
-- Merci à **Luco** pour son ancien mod FR, qui a servi de base pour repérer les textes du jeu.
 - *Schedule I* est un jeu de **TVGS**. Ce mod est un projet de fan, non officiel et sans lien avec TVGS.
