@@ -2626,7 +2626,6 @@ Hmm...=Hmm...
 Mmm not bad at all... I'll message you=Mmm, pas mal du tout... Je t'envoie un message
 Thanks for shopping at Dan's Hardware.=Merci d'avoir fait tes courses chez Dan's Hardware.
 Contains items=Contient des objets
-r:"^<color\=#54E717>(+$\d+)</color> Curfew Bonus$"=<color\=#54E717>$1</color> bonus couvre-feu
 r:"^(\d+) mins remaining$"=$1 min restantes
 r:"^(\d+) mins restantes$"=$1 min restantes
 What can I do for you?=Qu'est-ce que je peux faire pour toi ?
@@ -3061,7 +3060,6 @@ Oscar says thanks=Oscar te dit merci
 STOP=STOP
 r:"^([0-9]+) mins left$"=$1 min restantes
 7-round magazine for the M1911 handgun.=Chargeur 7 coups pour le pistolet M1911.
-r:"^Drag (\d+x) product into input slots=Glisse $1 produits dans les emplacements d'entrée
 r:"^\$([0-9]+)M$"=$1 M$
 r:"^\$([0-9]+)K$"=$1 k$
 Combine ingredients in beaker=Mélange les ingrédients dans le bécher

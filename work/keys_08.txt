@@ -115,7 +115,7 @@ Hmm...
 Mmm not bad at all... I'll message you
 Thanks for shopping at Dan's Hardware.
 Contains items
-r:"^<color\=#54E717>(+$\d+)</color> Curfew Bonus$"
+r:"^<color\=#54E717>(\+\$\d+)</color> Curfew Bonus$"
 r:"^(\d+) mins remaining$"
 r:"^(\d+) mins restantes$"
 What can I do for you?

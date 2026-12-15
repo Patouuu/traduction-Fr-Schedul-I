@@ -244,7 +244,7 @@ Oscar says thanks
 STOP
 r:"^([0-9]+) mins left$"
 7-round magazine for the M1911 handgun.
-r:"^Drag (\d+x) product into input slots
+r:"^Drag (\d+x) product into input slots$"
 r:"^\$([0-9]+)M$"
 r:"^\$([0-9]+)K$"
 Combine ingredients in beaker

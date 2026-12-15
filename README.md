@@ -13,7 +13,10 @@ Marche avec le **jeu complet** et la **démo Free Sample**.
 | Version | Pour qui |
 |---|---|
 | `ScheduleI_FR_by_Patouuu_Setup.exe` | Le plus simple : il trouve le jeu et installe tout seul. |
-| `ScheduleI_FR_by_Patouuu_Portable.zip` | Sans installateur, donc sans l'alerte Windows : tu copies les fichiers toi-même. |
+| `ScheduleI_FR_by_Patouuu_Portable.zip` | Portable pour la **version payante** : pas d'installateur, donc pas d'alerte Windows. Tu copies les fichiers toi-même. |
+| `ScheduleI_FR_by_Patouuu_Portable_DEMO.zip` | Portable pour la **démo Free Sample**. |
+
+> L'installateur `.exe` choisit tout seul entre la version payante et la démo. Pour le `.zip`, prends celui qui correspond à ta version : la démo n'est pas construite comme le jeu payant.
 
 ## Installation avec le .exe (2 minutes)
 
@@ -54,7 +57,8 @@ Ensuite, lance Schedule I depuis Steam comme d'habitude.
 | Fichier | Rôle |
 |---|---|
 | `ScheduleI_FR_by_Patouuu_Setup.exe` | L'installateur automatique. |
-| `ScheduleI_FR_by_Patouuu_Portable.zip` | La version portable, à copier à la main. |
+| `ScheduleI_FR_by_Patouuu_Portable.zip` | Version portable pour le jeu payant. |
+| `ScheduleI_FR_by_Patouuu_Portable_DEMO.zip` | Version portable pour la démo. |
 | `traduction/Translate.txt` | Le fichier de traduction (format XUnity.AutoTranslator). |
 | `installateur/installer.iss` | Le script Inno Setup qui génère l'installateur. |
 

@@ -3,7 +3,10 @@
   VERSION PORTABLE (sans installateur)
 =====================================================
 
-Marche avec le jeu complet ET la démo "Free Sample".
+ATTENTION, prends le bon zip :
+  - ScheduleI_FR_by_Patouuu_Portable.zip       -> version PAYANTE (Schedule I)
+  - ScheduleI_FR_by_Patouuu_Portable_DEMO.zip  -> DÉMO (Schedule I: Free Sample)
+La démo et le jeu payant ne sont pas construits pareil : le mauvais zip = pas de traduction.
 
 INSTALLATION (1 minute)
 -----------------------

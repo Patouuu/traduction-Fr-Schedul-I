@@ -244,7 +244,7 @@
 244|STOP
 245|$1 min restantes
 246|Chargeur 7 coups pour le pistolet M1911.
-247|Glisse $1 produits dans les emplacements d'entrée
+247|Glisse $1 de produit dans les emplacements d'entrée
 248|$1 M$
 249|$1 k$
 250|Mélange les ingrédients dans le bécher

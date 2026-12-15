@@ -33,6 +33,8 @@ WizardImageFile=images\wizard_164.bmp,images\wizard_410.bmp
 WizardSmallImageFile=images\small_55.bmp,images\small_138.bmp
 WizardImageStretch=yes
 UninstallDisplayName={#MyAppName} (by Patouuu)
+; Le désinstalleur va dans ProgramData, pas dans le dossier du jeu
+UninstallFilesDir={commonappdata}\Schedule I - Traduction FR by Patouuu
 
 [Languages]
 Name: "fr"; MessagesFile: "compiler:Languages\French.isl"
@@ -45,7 +47,14 @@ fr.FinishedHeadingLabel=Installation terminée
 fr.FinishedLabel=La traduction FR by Patouuu est installée.%n%nLe premier lancement peut prendre 1 à 2 minutes : MelonLoader prépare ses fichiers, c'est normal.
 
 [Files]
-Source: "ScheduleI_FR_by_Patouuu\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+; Base commune (MelonLoader, version.dll, UserData, traduction)
+Source: "ScheduleI_FR_by_Patouuu\*"; DestDir: "{app}"; Excludes: "\Mods\*,\UserLibs\*"; Flags: ignoreversion recursesubdirs createallsubdirs
+; Jeu complet = IL2CPP (GameAssembly.dll présent)
+Source: "ScheduleI_FR_by_Patouuu\Mods\*"; DestDir: "{app}\Mods"; Check: IsIl2Cpp; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "ScheduleI_FR_by_Patouuu\UserLibs\*"; DestDir: "{app}\UserLibs"; Check: IsIl2Cpp; Flags: ignoreversion recursesubdirs createallsubdirs
+; Démo Free Sample = Mono (pas de GameAssembly.dll)
+Source: "mod_mono\Mods\*"; DestDir: "{app}\Mods"; Check: not IsIl2Cpp; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "mod_mono\UserLibs\*"; DestDir: "{app}\UserLibs"; Check: not IsIl2Cpp; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Run]
 Filename: "steam://rungameid/{code:RunAppId}"; Description: "Lancer Schedule I maintenant"; Flags: shellexec postinstall nowait skipifsilent; Check: KnownGame
@@ -168,9 +177,17 @@ begin
     { secours : dossiers aux noms habituels }
     if (FullDir = '') and IsGameDir(AddBackslash(Lib) + 'steamapps\common\Schedule I') then
       FullDir := AddBackslash(Lib) + 'steamapps\common\Schedule I';
+    if (DemoDir = '') and IsGameDir(AddBackslash(Lib) + 'steamapps\common\Schedule I Demo') then
+      DemoDir := AddBackslash(Lib) + 'steamapps\common\Schedule I Demo';
     if (DemoDir = '') and IsGameDir(AddBackslash(Lib) + 'steamapps\common\Schedule I Free Sample') then
       DemoDir := AddBackslash(Lib) + 'steamapps\common\Schedule I Free Sample';
   end;
+end;
+
+{ Version payante = IL2CPP ; démo Free Sample = Mono. }
+function IsIl2Cpp: Boolean;
+begin
+  Result := FileExists(ExpandConstant('{app}\GameAssembly.dll'));
 end;
 
 function GetGameDir(Param: String): String;
